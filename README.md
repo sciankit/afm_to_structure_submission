@@ -21,10 +21,11 @@ model weights and paper figures are not included.
 | The score ranks the true structure first on every reference molecule | TOAT 0.853, TOAT-Cl-2Br 0.824, H2Pc 0.842, each first in its pool of loop candidates |
 | Told only "C, H, N, O", the loop proposes TOAT in its first generation and ranks it first | [TOAT best vs truth](experiments/12_ridge_agent_loop/runs/TOAT/xhigh1_noq/best_vs_truth.png) |
 | On TOAT-Cl-2Br the loop finds the right core with halogens on the right three sites | best seed is TOAT with three Br, where the truth has two Br and one Cl |
+| Bold "jump" proposals get the search out of small edits | on meteorite molecule M4 the first jump generation raised the best score from 0.599 to 0.644 |
 | On meteorite molecule M1 the loop improves over generations and proposes linked ring units, like the published potential structure | best score 0.60 to 0.70 over four runs |
 
-No meteorite candidate here is claimed as an identification. Runs on M3 and M4 with the final model were still going
-when this was pushed.
+No meteorite candidate here is claimed as an identification. The M1, M3 and M4 runs with jumps were still going when
+this was pushed.
 
 ## Architecture
 
@@ -45,7 +46,7 @@ input folder (Δf and current maps at many heights, FT-ICR formula list)
         forward pass (code): 3D structure, relaxation, Δf simulation            src/exp12/forward.py
         score V0 (code): masked, high-passed correlation over pose and height   src/afm2struct/score.py
         comparison agent: mismatches of each new candidate, region by region     src/exp12/compare.py
-        review agent: next generation = best kept + 2 edits + 1 crossover + 1 mutation
+        review agent: next generation = best kept + 1 edit + 1 crossover + 2 jumps
 ```
 
 ### 1. Ingest
@@ -130,7 +131,11 @@ with adaptive thinking and the server-side refusal fallback.
 - **Comparison agent, once per new candidate.** Sees measured and simulated planes side by side and a 3×3 region table
   made by code (ridge length missing or extra, local correlation), and lists the mismatches by region.
 - **Review agent, once per generation.** Sees the ranked population, the comparisons and the operator history. Code
-  keeps the best candidate, and the agent writes two targeted edits, one crossover and one mutation.
+  keeps the best candidate, and the agent writes one targeted edit, one crossover and two jumps (`EXP12_JUMPS=1`). A
+  jump is a new ring skeleton, not an edit of any earlier candidate, with at least two more rings than the best,
+  laid out to cover the whole outline. Code rejects a jump whose Morgan fingerprint similarity (Tanimoto, radius 2)
+  to any earlier candidate is above 0.6, before it is simulated. Without the setting, the agent writes two edits,
+  one crossover and one mutation, as in the earlier runs.
 - **Code checks** every SMILES with RDKit, removes repeats, and flags formulas that are not on the FT-ICR list. If
   fewer than four valid children come back, code fills up with neighbours from the experiment 09 edit generator.
 - The loop stops after the set number of generations or at the cost cap. A stopped run resumes from its last finished
@@ -173,6 +178,17 @@ true structure's correlation rises at every height on all three reference molecu
 loop. Without charges the true structure ranks first on all three, and its lead over the best seed grows (TOAT −0.071
 to +0.028, TOAT-Cl-2Br +0.016 to +0.025, H2Pc +0.184 to +0.223).*
 
+**Jumps keep the search from settling.** With two edits and one mutation per generation, the M4 run spent four
+generations adding OH, ketone or phenyl groups to cores of the same size, and its best fitted only part of the bright
+region. In the first generation with jumps, an eight-ring fused fan raised the best from 0.599 to 0.644 and its
+overlap with the measured outline from 0.66 to 0.78. The 0.6 similarity limit was set on that run: adding one OH to
+the best gives 0.69, while the earlier mutations sit at 0.36 to 0.56.
+
+![M4: best score per generation, with jumps from generation 5](experiments/12_ridge_agent_loop/runs/M4/run1_noq/evolution.png)
+
+*M4, best score so far per generation (blue) and every candidate (grey). Generations 0 to 4 used two edits, a
+crossover and a mutation; jumps start at generation 5.*
+
 **Flat, but not only fused.** The 0.2 eV/Å² wall keeps rings joined by single bonds close to one plane, so the loop can
 test linked units against a flat-lying measurement as well as fused plates.
 
@@ -207,7 +223,7 @@ runs were scored with point charges on; the table gives the best structures resc
 |---|---|---|---|---|---|
 | 1 | Opus 5.5 | 5 | fused C28H20O | 0.661 | $2.12 |
 | 2 | Opus 5.5 | 5 | linked C22H18 | 0.592 | $1.62 |
-| 3 | Opus 5.5 | 8 of 10, continuing with the final model | linked C30H19N | rescoring in progress | $3.80 so far |
+| 3 | Opus 5.5 | 10 (generation 9 running with the final model and jumps) | linked C30H19N | 0.667 | $3.80 so far |
 | 4 | Fable 5.2 | 10 | bent fused plate with a furan ring, C29H22O | 0.698 | $11.11 |
 
 Once the agents were allowed rings joined by single bonds, runs 2 and 3 proposed phenyl or carbazole units linked to
@@ -262,14 +278,15 @@ git clone https://github.com/SINGROUP/ml-spm external/ml-spm
 .venv/bin/python -I evals/run.py                                 # T0 and T9, no Claude call
 .venv/bin/python -I scripts/check_forward_truth.py TOAT          # expect V0 0.853
 # the loop with the final model (needs ANTHROPIC_API_KEY in the environment; costs money)
-EXP12_RUN=run1 EXP12_MODEL=claude-opus-5-5 EXP12_CAP=10 EXP12_MAXGEN=5 EXP12_NOSTOP=1 EXP12_WALL=0.2 \
-  EXP12_LINKED=1 EXP12_V3=1 EXP12_NOQ=1 .venv/bin/python -I scripts/exp12_run.py loop M1
+EXP12_RUN=run1 EXP12_MODEL=claude-opus-5-5 EXP12_CAP=10 EXP12_MAXGEN=10 EXP12_NOSTOP=1 EXP12_WALL=0.2 \
+  EXP12_LINKED=1 EXP12_V3=1 EXP12_NOQ=1 EXP12_JUMPS=1 .venv/bin/python -I scripts/exp12_run.py loop M1
 .venv/bin/python -I scripts/exp12_run.py loop_report M1          # figures and summary.json
 ```
 
 Loop settings come from the environment: `EXP12_MODEL`, `EXP12_EFFORT`, `EXP12_CAP` (USD), `EXP12_MAXGEN`,
 `EXP12_WALL` (eV/Å²), `EXP12_LINKED=1` (allow rings joined by single bonds), `EXP12_V3=1` (Δf outline, no carbon cap),
-`EXP12_NOQ=1` (simulation without point charges, the final model), `EXP12_NOSTOP=1` and `EXP12_RUN` (run name).
+`EXP12_NOQ=1` (simulation without point charges, the final model), `EXP12_JUMPS=1` (one edit, one crossover and two
+jumps per generation), `EXP12_NOSTOP=1` and `EXP12_RUN` (run name).
 
 The raw scans come from the challenge organisers: the BNL data share given in the challenge description (expected under
 `eval_dataset/raw/bnlbox_KYHRaHm9jJLqWpr/`) and Zenodo record 18891055 (Frye-Jones et al.), expected under

@@ -104,7 +104,7 @@ class Comparison(BaseModel):
 
 
 class Child(BaseModel):
-    operator: Literal["edit", "crossover", "mutation"]
+    operator: Literal["edit", "crossover", "mutation", "jump"]
     parents: list[str] = Field(description="Candidate IDs, e.g. ['g1c3'] or two IDs for a crossover.")
     smiles: str
     reason: str
@@ -153,7 +153,7 @@ class Loop:
     def __init__(self, name: str, run: str, backend: str = "api", fake: dict | None = None,
                  wall_k: float | None = None, linked: bool = False, v3: bool = False,
                  model: str | None = None, cost_cap: float = COST_CAP, early_stop: bool = True,
-                 effort: str = "high", noq: bool = False):
+                 effort: str = "high", noq: bool = False, jumps: bool = False):
         self.name, self.backend, self.fake = name, backend, fake or {}
         self.cost_cap, self.early_stop, self.effort = cost_cap, early_stop, effort
         self.known = known_truth(name)            # None for a meteorite molecule
@@ -169,6 +169,10 @@ class Loop:
         self.dir = EXP / "runs" / name / run
         self.dir.mkdir(parents=True, exist_ok=True)
         self.noq = noq
+        # jumps (user, 17 Dec about 20:45, M4: "how can we have more drastic changes", chose "Bigger jumps"): each
+        # generation is elite + 1 edit + 1 crossover + 2 jumps, a jump being a new, larger ring skeleton; code
+        # rejects a jump with Morgan Tanimoto > 0.6 to any earlier candidate before it is simulated.
+        self.jumps = jumps
         self.F = Forward(name, wall_k, df_outline=v3, noq=noq)
         m = self.F.meas
         self.px, self.planes, self.offs = m.px, m.planes, self.F.offs
@@ -350,13 +354,40 @@ Mismatch reports for generation {gen}:
 
 A candidate whose footprint overlap is below 0.5 cannot become the best (it does not cover the molecule). \
 The best so far, {best['id']}, is kept as the elite. Plan the other 4 children of generation {gen + 1}: \
-2 targeted edits that fix the strongest mismatches (operator 'edit', one parent), 1 crossover that joins the \
-better parts of two candidates (operator 'crossover', two parents), 1 mutation that tries something the \
-population has not covered yet (operator 'mutation'). Each child must be a new, valid, neutral, flat SMILES, \
+{self.operator_text(best)} Each child must be a new, valid, neutral, flat SMILES, \
 {pref}. Do not repeat any SMILES above.{self.linked_text()}"""
         out = await self.call(review_agent, [text], f"g{gen}_review")
         self.log.append(dict(gen=gen, review_notes=out.notes))
         return [c.model_dump() for c in out.children]
+
+    def operator_text(self, best: dict) -> str:
+        if not self.jumps:
+            return ("2 targeted edits that fix the strongest mismatches (operator 'edit', one parent), 1 crossover that "
+                    "joins the better parts of two candidates (operator 'crossover', two parents), 1 mutation that tries "
+                    "something the population has not covered yet (operator 'mutation').")
+        nr = len(best["rings"])
+        return ("1 targeted edit that fixes the strongest mismatch (operator 'edit', one parent), 1 crossover that joins "
+                "the better parts of two candidates (operator 'crossover', two parents), and 2 jumps (operator 'jump', "
+                f"parents ['{best['id']}']). A jump is a new ring skeleton, not an edit of any candidate above, with at "
+                f"least {nr + 2} rings ({best['id']} has {nr}), laid out to cover the whole outline. The two jumps must "
+                "differ from each other in ring layout. Small changes so far have not moved the score much, so make the "
+                "jumps bold.")
+
+    def too_similar(self, smi: str, thr: float = 0.6) -> float | None:
+        """Highest Morgan Tanimoto of smi to any earlier candidate, if above thr (jumps only). Threshold 0.6, not the
+        0.8 first proposed: on the M4 population one added OH gives 0.69 and the earlier edits 0.39 to 0.83, so 0.8
+        would have stopped one child in 16."""
+        from rdkit import Chem, DataStructs
+        from rdkit.Chem import rdFingerprintGenerator
+        g = rdFingerprintGenerator.GetMorganGenerator(radius=2, fpSize=2048)
+        mol = Chem.MolFromSmiles(smi)
+        if mol is None:
+            return None
+        fp = g.GetFingerprint(mol)
+        sims = [DataStructs.TanimotoSimilarity(fp, g.GetFingerprint(Chem.MolFromSmiles(r["smiles"])))
+                for r in self.pop.values()]
+        m = max(sims, default=0.0)
+        return m if m > thr else None
 
     # ------------------------------------------------------------------ forward pass
     def evaluate(self, kids: list[dict], gen: int) -> list[str]:
@@ -368,6 +399,11 @@ population has not covered yet (operator 'mutation'). Each child must be a new, 
             if smi is None or smi in seen:
                 ch["rejected"] = "invalid" if smi is None else "duplicate"
                 self.log.append(dict(gen=gen, rejected=ch))
+                continue
+            if self.jumps and ch.get("operator") == "jump" and (sim := self.too_similar(smi)) is not None:
+                ch["rejected"] = f"jump too similar (Tanimoto {sim:.2f})"
+                self.log.append(dict(gen=gen, rejected=ch))
+                print(f"  rejected jump, Tanimoto {sim:.2f}: {smi}", flush=True)
                 continue
             t = time.time()
             rec = self.F(smi)
@@ -425,7 +461,7 @@ population has not covered yet (operator 'mutation'). Each child must be a new, 
                        wall_k=self.wall_k, linked=self.linked, v3=self.v3, formula_filter=self.flt,
                        effort=self.effort, known=bool(self.known),
                        elements=self.known["elements"] if self.known else None,
-                       outline=self.F.outline, forward_dir=self.F.dir.name, noq=self.noq, **(extra or {})),
+                       outline=self.F.outline, forward_dir=self.F.dir.name, noq=self.noq, jumps=self.jumps, **(extra or {})),
                   open(self.dir / "run.json", "w"), indent=1, default=str)
 
     async def run(self, max_gen: int = MAX_GEN):

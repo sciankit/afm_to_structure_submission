@@ -522,7 +522,8 @@ def main():
         L = Loop(a.name, run, wall_k=float(wall) if wall else None, linked=os.environ.get("EXP12_LINKED") == "1",
                  v3=os.environ.get("EXP12_V3") == "1", model=os.environ.get("EXP12_MODEL"),
                  cost_cap=float(os.environ.get("EXP12_CAP", "10")), early_stop=os.environ.get("EXP12_NOSTOP") != "1",
-                 effort=os.environ.get("EXP12_EFFORT", "high"), noq=os.environ.get("EXP12_NOQ") == "1")
+                 effort=os.environ.get("EXP12_EFFORT", "high"), noq=os.environ.get("EXP12_NOQ") == "1",
+                 jumps=os.environ.get("EXP12_JUMPS") == "1")
         hist, stop = asyncio.run(L.run(max_gen=int(os.environ.get("EXP12_MAXGEN", "10"))))
         print("stop:", stop, "cost $", round(L.cost, 2))
         for h in hist:

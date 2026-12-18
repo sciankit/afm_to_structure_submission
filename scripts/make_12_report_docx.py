@@ -148,6 +148,14 @@ def _noq_m1():
             out["run3"] = c["g2c2"]["V0"]
     except Exception:
         pass
+    if "run3" not in out:                     # run 3 is rescored inside its resume; its log has the value first
+        import re
+        try:
+            m = re.findall(r"g2c2 V0 [0-9.]+ -> ([0-9.]+)", open(EXP / "runs/M1_run3.log").read())
+            if m:
+                out["run3"] = float(m[-1])
+        except FileNotFoundError:
+            pass
     return out
 
 
@@ -190,8 +198,9 @@ numbered([
                                 "cross-correlation of high-passed measured and simulated Δf at four heights, at the "
                                 "best pose."),
     ("Evolve.", "A comparison agent lists each candidate's mismatches region by region. A review agent keeps the best "
-                "structure and writes two targeted edits, one crossover and one mutation. No prompt contains the "
-                "sealed paper structures."),
+                "structure and writes one targeted edit, one crossover and two jumps: new ring skeletons with at least "
+                "two more rings than the best, which code rejects if they are close copies of earlier candidates. No "
+                "prompt contains the sealed paper structures."),
 ])
 
 heading("Results")
@@ -207,7 +216,7 @@ table([
                                   "places the truth among the five generation-0 seeds of the loop.", "")])
 figure(FIG / "fig_first_guess.png", 5.0, "Figure 1:",
        "First guess (cyan atoms and bonds) on the closest Δf height of the three reference molecules, and on the "
-       "bond-ridge map of the meteorite molecule M1 (white). Scale bar 5 Å.", max_h=1.5)
+       "bond-ridge map of the meteorite molecule M1 (white). Scale bar 5 Å.", max_h=1.2)
 
 para([("Why the score works without point charges. ", "b"),
       ("At these tip heights the measured contrast follows the rings and bonds. Point charges add "
@@ -218,12 +227,16 @@ para([("Why the score works without point charges. ", "b"),
 para([("Loop on the reference molecules. ", "b"),
       ("Told only the elements, Opus 5.5 at xhigh effort proposed the exact TOAT structure among its five seeds, and "
        "the score ranks it first (0.853 against 0.825 for the next seed; Fig. 2). On TOAT-Cl-2Br the best seed has the TOAT "
-       "core with halogens on the three right sites, with Br where the truth has one Cl (0.799; Tanimoto 0.78). On "
-       "H2Pc no seed was a macrocycle, so that molecule needs more generations.", "")])
+       "core with halogens on the three right sites, with Br where the truth has one Cl (0.799; Tanimoto 0.78).", "")])
 
 figure(FIG / "fig_toat_found.png", 5.6, "Figure 2:",
        "TOAT from its elements. Left: the best seed at its fitted pose on the closest Δf height. Middle: its "
        "structure. Right: the reference structure, drawn after the run.", max_h=1.7)
+
+para([("Jumps on M4. ", "b"),
+      ("With two edits and one mutation per generation, four generations on the meteorite molecule M4 added small "
+       "groups to cores of the same size and reached 0.599. The first generation with jumps raised the best to 0.644 "
+       "with an eight-ring fused fan that covers more of the molecule (outline overlap 0.66 to 0.78).", "")])
 
 para([("Agent loop on M1. ", "b"),
       ("Once the prompt allowed rings joined by single bonds and a wall of 0.2 eV/Å² kept them flat, runs 2 and "
@@ -235,20 +248,19 @@ table([
     ["Run", "Model", "Gen.", "Best structure", "V0, charges on", "V0, final model", "Cost"],
     ["1", "Opus 5.5", "5", "fused C28H20O", "0.660", fmt("run1"), "$2.12"],
     ["2", "Opus 5.5", "5", "linked C22H18", "0.601", fmt("run2"), "$1.62"],
-    ["3", "Opus 5.5", "8*", "linked C30H19N", "0.668", fmt("run3"), "$3.80*"],
+    ["3", "Opus 5.5", "10*", "linked C30H19N", "0.668", fmt("run3"), "$3.80*"],
     ["4", "Fable 5.2", "10", "fused C29H22O", "0.698", fmt("run4"), "$11.11"],
 ], [0.4, 0.75, 0.45, 1.6, 1.05, 1.1, 0.7],
     note=[("Table 2: ", "b"), ("Agent-loop runs on M1, searched with point charges on; the best structure of each run "
-                               "rescored with the final model. * Run 3 continues with the final model.", "")])
+                               "rescored with the final model. * Run 3 continues with the final model and jumps.", "")])
 heading("Limits and next steps")
 para([("Limits. ", "b"),
       ("The ranking test uses pools of five and six candidates on the molecules the settings were chosen on. Each "
        "setting and each model ran once, and the reference runs stopped after generation 0.", "")])
 para([("Next steps. ", "b"),
-      ("(1) Run the reference molecules and M1 for ten generations with the final model; runs on M3 and M4 have "
-       "started. (2) Test the score on larger candidate pools. (3) Pass the best cores to our team's hrafm-search "
-       "(github.com/mpetro03/hrafm-search), which fits side groups site by site and found all three halogen sites of "
-       "TOAT-Cl-2Br.", "")])
+      ("(1) Finish the ten-generation runs with jumps on M1, M3 and M4, and run the reference molecules the same way. "
+       "(2) Test the score on larger candidate pools. (3) Pass the best cores to our team's hrafm-search "
+       "(github.com/mpetro03/hrafm-search), which fits side groups site by site.", "")])
 para([("Code and data. ", "b"),
       ("github.com/sciankit/afm_to_structure_submission, with a README on how the model works and is verified. The "
        "raw scans belong to the challenge organisers and are not redistributed. ", ""),

@@ -1,0 +1,1709 @@
+{
+ "molecule": "M4",
+ "cost_usd": 2.2288,
+ "population": {
+  "g0c1": {
+   "id": "g0c1",
+   "gen": 0,
+   "smiles": "c1ccc(-c2ccc3ccc4cccc5ccc2c3c45)cc1",
+   "formula": "C22H14",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.46161,
+   "V4": 0.47969,
+   "held_out": -0.2568,
+   "iou": 0.5811,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Pyrene core follows the 2x2 fused grid on the left and centre. The phenyl on a single bond is the brighter, twisted ring loop at the upper right, linked by a short ridge.",
+   "seconds": 20.8,
+   "comparison": {
+    "summary": "Poor fit. The phenyl-pyrene is much smaller than the measured molecule (34 \u00c5 vs 67 \u00c5 of ridges, recall 0.27), and its twisted phenyl cannot reproduce the flat, sharp ring network on the left and top of the measured image.",
+    "mismatches": [
+     {
+      "region": "A2",
+      "kind": "ring shape",
+      "evidence": "The measured A2 shows sharp, bright, flat bond ridges (11.7 \u00c5, all missing) forming ring loops that touch the core along shared edges. The candidate's single-bonded phenyl sits there as a blurred, tilted ring with low contrast (NCC 0.04), and the difference map is strongly red in A2.",
+      "change": "Replace the single-bonded phenyl with a benzo ring fused directly onto the pyrene core, extending the flat aromatic system toward the left.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "The measured B1 holds 12.4 \u00c5 of ridges, 9.4 \u00c5 of them unmatched. There is a row of loops above the core and a strong red blob at the B1/A2 boundary. The candidate has almost nothing above its pyrene.",
+      "change": "Add one or two six-membered rings fused along the top edge of the core in B1, between the left lobe and the C1 ring.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B2",
+      "kind": "size",
+      "evidence": "The overall measured footprint is about twice the candidate's (67.1 vs 34.3 \u00c5 of ridges; footprint overlap 0.58). B2 has 13 \u00c5 of missing ridges and 7.8 \u00c5 of extra ones, and the difference map is blue at B2/C2, meaning the simulated core is brighter and in the wrong place.",
+      "change": "Use a larger fused PAH of about 7-8 rings (roughly C30 or more) whose centre is shifted left and up relative to the current pyrene placement.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "The measured image has a bright tail running from B3 down to C3, below the dark depression, with 2.2-2.7 \u00c5 of unmatched ridge. There is a red patch in C3 of the difference map. The candidate has no atoms there.",
+      "change": "Add a substituent (e.g., a methyl or an extra ring edge) at the lower-right rim of the core pointing into C3.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C1",
+      "kind": "side group",
+      "evidence": "The measured C1 shows a very bright lobe extending past the candidate ring toward the upper right (3.5 \u00c5 missing, red in the difference map). This suggests a protruding group or an additional ring.",
+      "change": "Add a small protruding substituent (methyl) or an extra fused ring at the upper-right corner of the core.",
+      "confidence": 0.35
+     },
+     {
+      "region": "A1",
+      "kind": "other",
+      "evidence": "A short measured ridge in A1 (2.3 \u00c5) and the upper-left edge of the left lobe have no counterpart in the candidate.",
+      "change": "Extend the left fused ring system upward so that its outer edge reaches the A1/A2 boundary.",
+      "confidence": 0.25
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.266,
+    "ridge_precision": 0.541,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 34.3
+   }
+  },
+  "g0c2": {
+   "id": "g0c2",
+   "gen": 0,
+   "smiles": "c1ccc(-c2ccc3c4c(cccc24)-c2ccccc2-3)cc1",
+   "formula": "C22H14",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.51488,
+   "V4": 0.58719,
+   "held_out": -0.065,
+   "iou": 0.5604,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Fluoranthene places its five-membered ring at the lower oval loop and dark spot along the bottom ridge. The naphthalene unit and benzo ring form the fused grid. The pendant phenyl covers the bright upper-right lobe.",
+   "seconds": 19.2,
+   "comparison": {
+    "summary": "The candidate, 3-phenylfluoranthene, fits poorly (score 0.51, footprint overlap 0.56). Its twisted pendant phenyl sits over a dark depression in B3. The measured molecule is a larger, flat, fully fused core reaching into A2 and the upper right, which the fluoranthene part only partly covers.",
+    "mismatches": [
+     {
+      "region": "B3",
+      "kind": "side group",
+      "evidence": "The simulation shows a very bright, large blob in B2/B3 from the twisted single-bonded phenyl. Measured B3 is the darkest spot in the image, and the difference map shows strong blue (simulated brighter) at B2/B3. Candidate atoms lie directly on the black depression.",
+      "change": "Remove the pendant phenyl from this position. The molecule has no protruding twisted ring here; any extra ring must be fused and flat, placed elsewhere.",
+      "confidence": 0.85
+     },
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "Measured shows a bright extended lobe and ring ridges reaching the far left of A2 (9.6 \u00c5 of measured ridge missing, NCC 0.02). The difference map is strongly red there, and the candidate has no atoms left of B2.",
+      "change": "Extend the fused aromatic core toward A2 by adding one or two fused six-membered rings on the left side of the fluoranthene unit, e.g. a benzo- or naphtho-annulated fluoranthene.",
+      "confidence": 0.75
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "There is 11.1 \u00c5 of missing and 11.6 \u00c5 of extra ridge in B2. The measured centre is a flat network of fused rings with a dark ring centre. The simulated centre is dominated by the phenyl bright spot and a ring arrangement offset from the measured ridges.",
+      "change": "Rearrange the central ring layout so the fused rings tile B2 as a planar compact network, with no single-bond ring junction in the centre.",
+      "confidence": 0.6
+     },
+     {
+      "region": "C2",
+      "kind": "position",
+      "evidence": "There is 8.3 \u00c5 of extra simulated ridge in C2 against only 6.8 \u00c5 measured. The candidate's right-hand benzo ring of the fluorene part extends further right and lower than the measured edge.",
+      "change": "Shift or rotate the fused fluorenyl benzo ring so it sits higher, toward C1/B1, rather than protruding into C2.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C1",
+      "kind": "missing ring",
+      "evidence": "A bright measured ridge and lobe in the upper right of B1/C1 is red in the difference map (3.7 \u00c5 missing in C1, 2.9 \u00c5 in B1). The measured molecule reaches further up and right than the candidate.",
+      "change": "Add a fused ring or extend the ring edge toward the upper right of C1.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B2",
+      "kind": "size",
+      "evidence": "Footprint overlap is only 0.56 and ridge recall 0.46. The measured flat footprint spans A2 to C1, larger than the fluoranthene core. A C22 planar fully fused PAH, e.g. a cyclised analogue like indeno[1,2,3-cd]pyrene, C22H12, fits the uniform planar contrast better.",
+      "change": "Replace the biaryl candidate with a larger fully fused planar PAH (5 six-membered rings plus one five-membered ring) whose footprint covers A2 through C1.",
+      "confidence": 0.5
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.461,
+    "ridge_precision": 0.529,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 61.9
+   }
+  },
+  "g0c3": {
+   "id": "g0c3",
+   "gen": 0,
+   "smiles": "c1ccc2c(c1)ccc1oc3ccc4ccccc4c3c12",
+   "formula": "C20H12O",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.53759,
+   "V4": 0.55845,
+   "held_out": -0.2794,
+   "iou": 0.5303,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Dinaphthofuran gives a bent, fully fused block of 5 rings. Furan O sits at the lower edge, where the dark depression and oval loop are. The two naphthalene wings cover the left grid and the upper-right ring.",
+   "seconds": 20.2,
+   "comparison": {
+    "summary": "The candidate (dinaphthofuran, C20H12O) covers only about half of the measured footprint (overlap 0.53, ridge recall 0.39). Its compact pentacyclic core sits over B1/B2/C1 and roughly matches the upper-right part, but the large bright left lobe (A1, A2) and the lower-left bonds are missing. The measured molecule appears larger, with additional rings extending to the left.",
+    "mismatches": [
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "12.5 \u00c5 of measured ridge in A2 has no simulated counterpart (missing 12.5, ncc -0.34). The difference map is strongly red there, and the measured image shows a bright loop and terminus at the far left that the candidate does not reach.",
+      "change": "Extend the aromatic core leftward by annulating one or two more benzene rings on the left edge, e.g. replace the terminal naphtho unit with a phenanthro or benzo-extended unit so the footprint reaches A2.",
+      "confidence": 0.75
+     },
+     {
+      "region": "A1",
+      "kind": "missing ring",
+      "evidence": "3.9 \u00c5 of measured ridge is missing in A1 (ncc -0.87), and the red band in the difference map runs diagonally from A2 into B1, showing bonds along the upper-left edge.",
+      "change": "Add a fused ring on the upper-left so the core spans A1\u2013B1, making the molecule a larger, broader PAH (about 6\u20137 rings) rather than a compact pentacycle.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "About 9 \u00c5 of ridge is missing and about 9 \u00c5 extra in B2. Simulated ring centres and bonds are offset from the measured honeycomb, and the simulated image shows a bright protruding blob at B2/B3 that is not seen in the measurement.",
+      "change": "Rearrange the central fusion so the rings in B2 tile as a planar zigzag row continuing left. Avoid the bay-region crowding of the dinaphtho arrangement, which produces the bright nonplanar centre.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B3",
+      "kind": "position",
+      "evidence": "The difference map is blue in B3 (simulated brighter), and the measured image has a dark depression there with only a thin bond line toward C3. The candidate places a ring and bright atoms in B3.",
+      "change": "Shift the lower ring up and to the right, or remove it, so that the B3 bottom edge carries only a short peripheral bond or terminal group.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C2",
+      "kind": "heteroatom",
+      "evidence": "The furan O is placed at the B1/B2 boundary, while the measured C2 shows a separate ridge (4.2 \u00c5 missing) and the right edge appears as a distinct loop. A five-membered ring is not clearly supported where the candidate puts it.",
+      "change": "Move the five-membered (furan) ring to the right periphery near C1/C2, or test an all-six-membered-ring analogue.",
+      "confidence": 0.35
+     },
+     {
+      "region": "C1",
+      "kind": "side group",
+      "evidence": "Extra simulated ridge in C1 (1.6 \u00c5) and a protruding bright measured feature in B1/C1 suggest a slightly different peripheral termination.",
+      "change": "Check for a small substituent (e.g. a methyl or carbonyl) on the upper-right rim instead of a bare CH.",
+      "confidence": 0.25
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.39,
+    "ridge_precision": 0.581,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 47.1
+   }
+  },
+  "g0c4": {
+   "id": "g0c4",
+   "gen": 0,
+   "smiles": "c1ccc(Cc2cc3ccccc3c3ccccc23)cc1",
+   "formula": "C21H16",
+   "rings": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.50818,
+   "V4": 0.5368,
+   "held_out": -0.0891,
+   "iou": 0.6264,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Phenanthrene follows the fused ridges on the left and bottom. The CH2 link gives the kink and bright spot, and the benzyl ring is the raised, blurred upper-right loop.",
+   "seconds": 54.8,
+   "comparison": {
+    "summary": "Poor fit. The measured molecule is a larger, mostly flat polycyclic network with about 67 \u00c5 of ridges, fanning out across A2, B1, C1 and B2. The candidate (a phenanthrene with a tilted benzyl ring on a CH2 link) recovers only about 11% of the measured ridges, and its bright, blurred features do not line up with the observed rings.",
+    "mismatches": [
+     {
+      "region": "A2",
+      "kind": "ring shape",
+      "evidence": "The measured A2 has 11.7 \u00c5 of sharp, flat ring ridges reaching a bright terminal point at the far left edge, all of them unmatched (missing 11.7 \u00c5). The candidate puts a CH2-linked benzyl ring here, which simulates as a diffuse, raised blob with no internal bonds.",
+      "change": "Remove the CH2 linker. Fuse the left ring directly into the aromatic core so the left lobe is flat (for example, extend the PAH so the ring sharing an edge with the core reaches the A2 edge).",
+      "confidence": 0.7
+     },
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "B1 has 12.4 \u00c5 of measured ridges (11.2 \u00c5 missing), forming polygon edges along the upper rim of the molecule. The difference map is red in B1, meaning the measured image is brighter there. The candidate has no atoms in B1.",
+      "change": "Add one or two fused six-membered rings along the top edge above the current phenanthrene core, filling B1.",
+      "confidence": 0.6
+     },
+     {
+      "region": "C1",
+      "kind": "missing ring",
+      "evidence": "A bright, sharp ridge loop extends into the upper right (7.1 of 7.6 \u00c5 missing). There is strong red in C1 of the difference map. The candidate's atoms stop at the C1/C2 border.",
+      "change": "Add a fused ring (or extend the ring system) toward the upper right so that the core reaches into C1.",
+      "confidence": 0.55
+     },
+     {
+      "region": "C2",
+      "kind": "ring shape",
+      "evidence": "There is a strong blue spot at the B2/C2 border and in C2: the simulation predicts a bright, protruding feature there, typical of crowded bay hydrogens in a non-planar phenanthrene + benzyl arrangement. The measured image instead shows ordinary flat ring edges.",
+      "change": "Rearrange the core into a more compact, planar fused topology (for example, pyrene/peri-fused rather than an angular phenanthrene with a pendant benzyl) so no raised feature sits at B2/C2.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B2",
+      "kind": "size",
+      "evidence": "The overall ridge length is 67.1 \u00c5 measured against 21.5 \u00c5 simulated, with footprint overlap 0.63. B2 alone has 18 \u00c5 of missing ridges. The measured outline is a broad fan, roughly semicircular and spanning A2 to C1, implying about 6\u20137 fused rings versus the candidate's 3 fused rings plus 1 pendant ring.",
+      "change": "Try larger planar candidates with roughly 6\u20137 fused rings arranged in a fan or arc shape, instead of C21H16 with a pendant ring.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B3",
+      "kind": "side group",
+      "evidence": "A short bright ridge runs from the B3/C3 boundary down into C3, next to a deep dark depression in B3. The red/blue pattern in the difference map near A3/B3 suggests a lower-edge feature the candidate lacks.",
+      "change": "Consider a small substituent or an extra ring edge on the lower rim near B3/C3 (for example, a methyl or another fused ring at the bottom edge).",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.112,
+    "ridge_precision": 0.392,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 21.5
+   }
+  },
+  "g0c5": {
+   "id": "g0c5",
+   "gen": 0,
+   "smiles": "c1ccc2cc3c4ccccc4c4ccccc4c3cc2c1",
+   "formula": "C22H14",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.54875,
+   "V4": 0.54559,
+   "held_out": -0.3758,
+   "iou": 0.6449,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Dibenz[a,c]anthracene: a linear anthracene row follows the long horizontal bottom ridge. The triphenylene-type benzo rings fill the upper grid, and the outer ring reaches into the upper-right lobe.",
+   "seconds": 19.2,
+   "comparison": {
+    "summary": "The candidate (C22H14, five fused rings in a compact triangle) only covers the right/central part of the molecule. Fit is decent in C1, C2, B3 and C3. The measured molecule is a much wider fan-shaped flake extending into A2 and B1, with about twice the ridge length (67 vs 31.5 \u00c5, recall 0.27), so the candidate is too small and probably needs several more rings.",
+    "mismatches": [
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "11.8 \u00c5 of measured ridges with no simulated counterpart. The measured image shows ring loops continuing left from B2 to the A2 edge, while the candidate's leftmost atoms stop at the B2/A2 border. The difference map is strongly red along A2.",
+      "change": "Extend the aromatic core to the left by fusing one or two more benzene rings onto the left ring of the candidate, angular rather than linear, so the flake reaches the left edge of A2.",
+      "confidence": 0.8
+     },
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "10.4 of 12.1 \u00c5 of measured ridge in B1 is missing. Bright ring loops sit in the upper middle (B1, spilling into A1/B2), where the candidate has no atoms, and there is a strong red band across B1/A2 in the difference map.",
+      "change": "Add a fused ring (or two) on the upper edge of the core in B1, between the candidate's top ring in C1 and the new left rings. This makes a wide fan/bowl-shaped flake instead of a compact triangle.",
+      "confidence": 0.75
+     },
+     {
+      "region": "B2",
+      "kind": "position",
+      "evidence": "B2 has 12.3 \u00c5 of missing and 6.4 \u00c5 of extra ridge, and its NCC is -0.15. The simulated ring centres (dark blue in the difference map) fall on measured bright ridges, so the candidate's central rings are offset from the measured ring lattice.",
+      "change": "Re-centre the core so the central rings of the larger flake occupy B2. With a wider molecule, the current rings would shift to the right and up, where they already match C1/C2.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A2",
+      "kind": "side group",
+      "evidence": "A compact, very bright, enlarged spot at the far left edge of A2 at all heights, brighter than the aromatic bonds. This looks like a protruding substituent or a tilted terminal unit rather than a flat ring bond.",
+      "change": "Consider a small substituent (e.g. a methyl or another out-of-plane group) at the leftmost position of the extended flake.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C1",
+      "kind": "missing ring",
+      "evidence": "5.5 \u00c5 missing in C1. The measured bright elongated lobes extend further up and right than the simulated top ring, and the measured outline in B1/C1 has several bright fingers along the upper edge.",
+      "change": "Add another ring or extend the upper-right edge, e.g. a fused ring beyond the C1 ring toward the upper right, so the top edge becomes a scalloped row of rings.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "A measured ridge runs from the bottom of B3 diagonally down-right into C3, beyond the candidate's lower ring. It has 1.6 \u00c5 missing and 2.1 \u00c5 extra, and there is a dark depression just to its left in B3.",
+      "change": "Check for a short substituent or an additional ring edge at the lower-right (B3/C3), and shift the lower ring slightly to match the diagonal ridge.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.269,
+    "ridge_precision": 0.507,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 31.5
+   }
+  },
+  "g1c1": {
+   "id": "g1c1",
+   "gen": 1,
+   "smiles": "Oc1ccc2c(ccc3cc4c5ccccc5c5ccccc5c4cc32)c1",
+   "formula": "C26H16O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.53481,
+   "V4": 0.60988,
+   "held_out": -0.1469,
+   "iou": 0.7239,
+   "operator": "edit",
+   "parents": [
+    "g0c5"
+   ],
+   "reason": "Fuses an angular benzo ring onto the terminal naphtho ring of the elite so the flake extends into A2/B1, making a fan rather than a compact triangle. Adds an OH at the leftmost position for the bright A2 terminus. C26H16O is on the list.",
+   "seconds": 35.1,
+   "comparison": {
+    "summary": "The candidate fits only in part: about 35% ridge recall and 0.72 footprint overlap. Its open, elongated six-ring benzotriphenylene-like shape leaves measured density unexplained in lower B2, along the top of B1\u2013C1, and in C3. The central B2 ring pattern also disagrees (ncc -0.15), so the real molecule is probably larger and more compact or pericondensed.",
+    "mismatches": [
+     {
+      "region": "B2",
+      "kind": "missing ring",
+      "evidence": "A bright horizontal ridge runs along the lower edge of B2 into upper B3 in the measured image. Here the candidate has an open bay, giving a strong red residual just above the dark hole in B3. B2 misses 15.9 \u00c5 of ridge, and the closest-plane ncc is -0.15.",
+      "change": "Fill the bay under the central rings with an extra fused six-membered ring (a pericondensed core), so the lower edge of B2 becomes a continuous ring edge.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B2",
+      "kind": "size",
+      "evidence": "The measured image has 67 \u00c5 of ridge against 40 \u00c5 simulated, and footprint overlap is only 0.72. The measured molecule is a larger, more compact blob than the narrow six-ring chain.",
+      "change": "Try candidates with 7\u20138 rings in a compact, non-linear arrangement rather than a linear naphthalene-to-triphenylene extension.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C1",
+      "kind": "extra ring",
+      "evidence": "C1 misses 8.5 of 8.5 \u00c5 of ridge. Measured bright ridges extend further up and to the right than the candidate's upper-right ring, with a red residual band there. The brightness suggests a slightly raised, non-fused or tilted part.",
+      "change": "Attach an additional ring, or a ring joined by a single bond, at the upper-right ring, extending toward the top-right corner of C1.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B1",
+      "kind": "ring shape",
+      "evidence": "B1 misses 5.3 \u00c5 of ridge. The measured image shows a ring edge along the top of B1 that is higher than the candidate's upper outline, with a red residual band along the B1 top.",
+      "change": "Add a ring fused on the upper side of the central naphthalene unit, or shift the ring row upward so the upper edge runs along the top of B1.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "A measured ridge runs downward from the lower-right ring toward the B3/C3 boundary, with 3.8 \u00c5 missing and no simulated counterpart. The residual shows a red/blue pair in C3.",
+      "change": "Add a substituent such as CH3 or OH, or a small ring, on the bottom of the lower-right ring pointing down into C3.",
+      "confidence": 0.35
+     },
+     {
+      "region": "A2",
+      "kind": "heteroatom",
+      "evidence": "Strong blue spots at the A2/B2 boundary show the simulated OH-bearing ring is brighter and sharper than the measurement. The measured left lobe is a single bright spot at the far left of A2 rather than a full ring pattern; extra 5.6 \u00c5, missing 5.1 \u00c5.",
+      "change": "Reposition the hydroxyl-bearing ring or the OH group so the bright terminal feature sits at the far-left tip of A2, and reconsider whether the left end is a smaller ring or a substituent rather than a full fused benzene ring.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.354,
+    "ridge_precision": 0.522,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 40.1
+   }
+  },
+  "g1c2": {
+   "id": "g1c2",
+   "gen": 1,
+   "smiles": "c1ccc2c(c1)ccc1c2ccc2oc3ccc4ccccc4c3c21",
+   "formula": "C24H14O",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.563,
+   "V4": 0.60863,
+   "held_out": -0.4506,
+   "iou": 0.6553,
+   "operator": "edit",
+   "parents": [
+    "g0c3"
+   ],
+   "reason": "Replaces one naphtho unit of dinaphthofuran with a phenanthro unit, extending the flat core to the left/upper-left (A1/A2) to give a six-ring fan. C24H14O is on the list.",
+   "seconds": 49.0,
+   "comparison": {
+    "summary": "Poor fit (score 0.563, footprint overlap 0.66, ridge recall 0.40). The candidate is a horizontally elongated, partly crowded strip in rows 2\u20133, but the measurement shows a fan or triangular flat core whose rings reach up into B1/C1. The worst disagreement is in B2.",
+    "mismatches": [
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "B1 has 12.4 \u00c5 of measured ridge, 8.0 \u00c5 of it unmatched. The difference map is strongly red across B1/B2. Measured ring loops extend upward from the centre toward the top edge, but the candidate has no atoms above the row-2 midline in B1.",
+      "change": "Add one or two rings fused on the upper edge of the central rings, so the core grows upward into B1 rather than sideways. This means using a more compact, branched (pericondensed) PAH or furan skeleton instead of a long strip.",
+      "confidence": 0.7
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "B2 has the worst agreement (NCC 0.26, 12.6 \u00c5 missing, 10.5 \u00c5 extra). The simulation shows a very bright, blobby spot near the B2/B3 border, from the crowded bay or helicene-like overlap of the naphtho and phenanthro units around the furan. The measured core there is flat, and the difference map has a deep blue spot.",
+      "change": "Change the ring connectivity so the central fused rings are planar, with no fjord or helicene overlap. For example, fuse the outer benzo rings linearly or angularly away from each other, not into a crowded bay next to the furan.",
+      "confidence": 0.6
+     },
+     {
+      "region": "C2",
+      "kind": "position",
+      "evidence": "C2 has 9.6 \u00c5 of extra simulated ridge, with blue in the difference map at the right edge. The candidate's right-hand ring sits at mid-height on the right. The measured right-hand ring loops sit higher, in C1 and upper C2, where C1 still has 4.0 \u00c5 missing.",
+      "change": "Shift or rotate the right-hand terminal ring upward into C1, consistent with a fan-shaped arrangement of rings, instead of extending it to the right in C2.",
+      "confidence": 0.5
+     },
+     {
+      "region": "A2",
+      "kind": "side group",
+      "evidence": "A bright, compact spot at the far-left edge of A2 is seen at all heights. The difference map is red there, with 6.4 \u00c5 of measured ridge missing. The candidate has only a plain flat aromatic ring edge there.",
+      "change": "Consider a small protruding substituent, such as a methyl, on the left terminal ring at the A2 edge, or a ring that is joined (not fused) and tilted there.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "A measured ridge runs down and to the right from B3 into C3 (red patch in the difference map; C3 NCC 0.52). The candidate ends near the B3/C3 border, with its O placed near B2/C2 rather than here.",
+      "change": "Add a short substituent or move a heteroatom-bearing ring edge to the lower right (C3). The furan O could be relocated toward this rim.",
+      "confidence": 0.35
+     },
+     {
+      "region": "A1",
+      "kind": "size",
+      "evidence": "The measured core is roughly triangular, with ridges reaching into A1 (2.3 \u00c5, all missing) and the top row. The candidate's footprint is a flat horizontal band, giving overlap of only 0.66.",
+      "change": "Use a skeleton whose outline fills the upper-left and top area: a more compact, roughly triangular C24-sized core rather than a 2:1 elongated one.",
+      "confidence": 0.35
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.399,
+    "ridge_precision": 0.492,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 57.4
+   }
+  },
+  "g1c3": {
+   "id": "g1c3",
+   "gen": 1,
+   "smiles": "c1ccc2c(c1)oc1cc3c4ccccc4c4ccccc4c3cc12",
+   "formula": "C24H14O",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.53293,
+   "V4": 0.53281,
+   "held_out": -0.4284,
+   "iou": 0.6301,
+   "operator": "crossover",
+   "parents": [
+    "g0c5",
+    "g0c3"
+   ],
+   "reason": "Keeps the triphenylene part of g0c5, which matched C1/C2/B3, and replaces its linear naphtho end with the benzofuran motif from g0c3. This gives a wider six-ring flake with a five-membered ring edge. C24H14O is on the list.",
+   "seconds": 20.6,
+   "comparison": {
+    "summary": "Poor fit (score 0.53, footprint overlap 0.63, ridge recall 0.28). The measured molecule is larger and extends well to the left into A2 and up into B1, where the candidate has no atoms. Only the lower B3/C3 part and the C1 arm match reasonably.",
+    "mismatches": [
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "A2 has 13.1 \u00c5 of measured ridge, of which 12.9 \u00c5 has no simulated counterpart. There is a bright lobe at the far-left edge of A2, a strong red band in the difference map (A2 into B2) and closest-plane NCC of -0.24. No candidate atoms lie in A2.",
+      "change": "Extend the aromatic core leftward by fusing one or two more six-membered rings onto the left side of the triphenylene unit, so the core reaches the bright lobe at the A2 edge.",
+      "confidence": 0.8
+     },
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "Measured ridges along upper B1 total 7.0 \u00c5, with 6.0 \u00c5 missing. The red difference band runs from A2 up into B1. The candidate places only the furan O and one C near the B1/C1 corner.",
+      "change": "Add a ring fused to the top edge of the central core in B1, between the new left rings and the C1 arm, so the outline becomes a wide fan rather than a narrow wedge.",
+      "confidence": 0.65
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "B2 has 13.9 \u00c5 of measured ridge missing and 11.6 \u00c5 of extra simulated ridge, with closest-plane NCC of -0.12. The measured image shows ridges radiating fan-like from the lower centre. The candidate's compact triphenylene hub instead puts a ring centre and bonds where the measurement differs (blue spot in the difference map in lower B2).",
+      "change": "Rearrange the central rings from a triphenylene hub into a catacondensed fan or zigzag arrangement whose rings open toward A2/B1. Keep the bottom ring in B3, which matches with NCC 0.83.",
+      "confidence": 0.6
+     },
+     {
+      "region": "C2",
+      "kind": "position",
+      "evidence": "C2 has 5.7 of 6.6 \u00c5 of measured ridge unmatched. Measured bright ridges run down the right edge of C2, while the candidate's benzofuran ring sits higher in C1/C2 and its simulated ridges point elsewhere. There is red/blue streaking along the C1-C2 boundary.",
+      "change": "Move or rotate the terminal benzo ring of the dibenzofuran arm down so it covers the right edge of C2. Alternatively add a small ring or substituent there.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C1",
+      "kind": "other",
+      "evidence": "The measured C1 feature is a large, bright, somewhat blurred blob, consistent with a raised or twisted ring. The simulated ring is a sharp planar hexagon, and the difference map is blue at the top of C1 (simulated brighter or more extended).",
+      "change": "Consider joining the C1 ring by a single C-C bond (a twisted phenyl, centres about 4.3 \u00c5 apart) instead of fusing it through a furan, and shorten the arm's extent toward the top.",
+      "confidence": 0.35
+     },
+     {
+      "region": "B1",
+      "kind": "heteroatom",
+      "evidence": "The furan O sits at the B1/C1 boundary, but no distinct five-membered-ring ridge pattern is visible there. Measured ridges in this area are part of the missing B1 structure instead.",
+      "change": "Test an all-hydrocarbon variant, or move the O-bridge into the newly added left or upper rings, and compare the scores.",
+      "confidence": 0.25
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.28,
+    "ridge_precision": 0.459,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 33.9
+   }
+  },
+  "g1c4": {
+   "id": "g1c4",
+   "gen": 1,
+   "smiles": "O=C1c2ccccc2-c2cccc3cc4ccccc4c1c23",
+   "formula": "C21H12O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.56184,
+   "V4": 0.56858,
+   "held_out": -0.2815,
+   "iou": 0.6672,
+   "operator": "mutation",
+   "parents": [
+    "g0c1"
+   ],
+   "reason": "A new chemotype: a benzo-extended benzanthrone, a peri-fused ketone flake whose carbonyl rim could explain the concave dark region at B3 and the bright edge features. C21H12O is on the list.",
+   "seconds": 21.1,
+   "comparison": {
+    "summary": "The candidate fits poorly (score 0.56, footprint overlap 0.67, ridge recall 0.35). The compact five-ring ketone is too small for the measured fan-shaped footprint. It also simulates bright out-of-plane spots in B2 where the measurement shows a flat core.",
+    "mismatches": [
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright lobe at the far left of A2, plus ridges along the A1/A2 upper-left edge. The candidate atoms stop near the A2/B2 boundary. This area is strong red in the difference map, and A2 is missing 7.9 \u00c5 of ridge (ncc 0.11, A1 ncc -0.51).",
+      "change": "Fuse an additional benzo ring onto the left-hand ring of the candidate so the core extends about one ring further toward the left and upper-left.",
+      "confidence": 0.65
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The simulation shows bright isolated spots in B2 at the closest heights, which indicates crowding and nonplanarity in the bay between the benzo ring and the ketone ring. The measured B2 shows ordinary flat ring contrast. The difference map is strongly blue there, with 13.8 \u00c5 extra and 10.7 \u00c5 missing ridge.",
+      "change": "Rearrange the ring fusion so the core is planar. Remove the crowded fjord/bay next to the C=O, for example by switching from the benzo-fluorenone-like crowded topology to a peri-fused planar arrangement.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B1",
+      "kind": "heteroatom",
+      "evidence": "The carbonyl O sits at the B1/B2 edge. The measured image instead shows several ridges extending upward into B1, consistent with ring bonds rather than a single C=O. B1 has 8.4 \u00c5 of 12.4 \u00c5 ridge missing.",
+      "change": "Replace the exocyclic C=O at the top with a fused ring edge, and place any O elsewhere or drop it.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C1",
+      "kind": "extra ring",
+      "evidence": "The measured upper-right lobes are brighter and more diffuse, and they reach beyond the candidate's top-right ring toward the C1 corner. This looks like a ring that sits higher or is twisted. The difference map is red at the right of C1, with 4.8 \u00c5 ridge missing.",
+      "change": "Make the upper-right ring a ring joined by a single bond (centre about 4.3 \u00c5 from its neighbour), or extend the fused ring there, rather than keeping it compactly fused.",
+      "confidence": 0.4
+     },
+     {
+      "region": "B3",
+      "kind": "position",
+      "evidence": "The measured image has ridges running along the lower B3/C3 edge and a deep dark pit below B3. The candidate's lower ring edge ends higher up, so 2.9 \u00c5 of ridge is missing in B3 and 1.8 \u00c5 in C3.",
+      "change": "Shift or extend the lower rings so a ring edge lies along the B3-C3 lower boundary, for example by adding a ring fused at the bottom-right of the core.",
+      "confidence": 0.3
+     },
+     {
+      "region": "B2",
+      "kind": "size",
+      "evidence": "Overall, the measured ridge length is 67 \u00c5 against 45.5 \u00c5 simulated, and the footprint overlap is only 0.67. The molecule appears to have roughly seven rings rather than five.",
+      "change": "Search larger candidates of about C27-C30 with 6-7 rings in a fan or zigzag arrangement.",
+      "confidence": 0.5
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.354,
+    "ridge_precision": 0.463,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 45.5
+   }
+  },
+  "g2c1": {
+   "id": "g2c1",
+   "gen": 2,
+   "smiles": "c1ccc(-c2cc3ccc4cccc5c6oc7ccccc7c6c(c2)c3c45)cc1",
+   "formula": "C28H16O",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.56159,
+   "V4": 0.55559,
+   "held_out": -0.1312,
+   "iou": 0.6821,
+   "operator": "edit",
+   "parents": [
+    "g1c2"
+   ],
+   "reason": "Replaces g1c2's crowded helicene-like strip with a planar pericondensed core: benzofuran fused on the pyrene K-region. This fills B1 upward and keeps the furan without fjord crowding. A single-bonded phenyl points to the upper right (C1) for the bright diffuse ring. C28H16O is on the list.",
+   "seconds": 59.9,
+   "comparison": {
+    "summary": "Poor fit (score 0.56, ridge recall 0.34). The measured molecule is a wide, fan-shaped flat core whose bright ridges reach the A2, B1, C1 and C2 edges. The candidate puts a compact pyrene/benzofuran block in B2 and hangs a tilted phenyl into C3, where the image shows almost nothing. The difference map is red (measured brighter) around the whole periphery and blue in the centre: the real core is larger and more spread out than the candidate's.",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "The candidate's pendant phenyl, joined by a single bond, sits in C3 and simulates as a large bright twisted ring. The measured C3 has only a 2.2 \u00c5 ridge, none of it matched (closest-plane NCC -0.49), and no ring loop.",
+      "change": "Remove the C3 phenyl, or replace it with at most a small substituent such as a methyl. Put that ring mass on the periphery of the core instead (A2 or C2).",
+      "confidence": 0.75
+     },
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright lobe with ridges at the far left of A2: 9.3 of 11.7 \u00c5 of ridge is missing, NCC -0.06, and the difference map is strongly red there. The candidate's atoms stop well short of this lobe.",
+      "change": "Fuse an extra six-membered ring onto the left (A2) side of the core, extending the flat system toward the A2 edge.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The centre has NCC -0.14 and the difference map is blue (simulated brighter). The candidate packs a dense pyrene plus furan junction here. The measured ridges instead form elongated loops that radiate outward like a fan, not a compact pyrene block.",
+      "change": "Rearrange the core into a more open, angular (bent, phenanthrene-like) annulation spreading toward A2, B1 and C1, rather than a compact pyrene centre.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C2",
+      "kind": "ring shape",
+      "evidence": "The measured image shows a continuous bright ridge along the right side of C2 (6.6 of 6.8 \u00c5 missing). The simulation instead has a dark bay or notch next to the furan/benzo junction at the B2/C2 border.",
+      "change": "Close the bay at C2 with a fused six-membered ring, or move the dibenzofuran benzo ring so that it fills the C2 edge.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B1",
+      "kind": "position",
+      "evidence": "The measured image has 12.4 \u00c5 of ridge in B1, 6.6 \u00c5 of it missing, with bright finger-like ridges reaching the top edge. The candidate's O atom and furan sit low in B1/B2 and leave the upper B1 area empty.",
+      "change": "Shift or extend a ring (possibly the furan with its benzo) upward so that the B1 ridges are covered, and reconsider where the O sits along the upper edge.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C1",
+      "kind": "size",
+      "evidence": "The candidate benzo ring roughly matches C1 (NCC 0.86), but 5.9 of 7.6 \u00c5 of measured ridge is missing. The measured bright ridges extend further toward the upper-right corner than the simulated ring does.",
+      "change": "Extend the upper-right arm by one more fused ring, or by a ring placed further out toward the C1 corner.",
+      "confidence": 0.35
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.34,
+    "ridge_precision": 0.569,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 40.6
+   }
+  },
+  "g2c2": {
+   "id": "g2c2",
+   "gen": 2,
+   "smiles": "O=C1c2cc3ccccc3cc2-c2ccc(-c3ccccc3)c3cccc1c23",
+   "formula": "C27H16O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.5413,
+   "V4": 0.53704,
+   "held_out": -0.1332,
+   "iou": 0.6474,
+   "operator": "edit",
+   "parents": [
+    "g1c4"
+   ],
+   "reason": "Turns g1c4's crowded benzofluorenone-type bay into a planar peri-fused benzanthrone core. A linear benzo is added on the left to reach the A2 lobe, and a single-bonded phenyl extends toward C1. C27H16O is on the list.",
+   "seconds": 50.0,
+   "comparison": {
+    "summary": "Poor fit (score 0.54, footprint overlap 0.65, ridge recall 0.35). The candidate is a compact diagonal strip running B3 to C1 with a pendant phenyl. The measured molecule is a broader fan-shaped flat core with lobes reaching A2, B1, C1 and C2/C3, and a dark hole at B3 where the candidate puts its phenyl.",
+    "mismatches": [
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright ring/lobe reaching the left edge of A2, with 9.5 of 11.8 \u00c5 of ridge unmatched. The difference map shows a strong red band along A2. No candidate atoms lie left of about the B2 border.",
+      "change": "Extend the aromatic core toward A2 by fusing at least one more six-membered ring on the left side of the core, for example on the carbonyl-side ring, so the outline reaches the A2 lobe.",
+      "confidence": 0.7
+     },
+     {
+      "region": "B3",
+      "kind": "side group",
+      "evidence": "The candidate's pendant phenyl sits on the strong dark depression in B3 and appears in simulation as a faint tilted ring outside the measured footprint. The measured image shows no ring there.",
+      "change": "Remove the phenyl substituent from this position. Use those six carbons as a fused ring elsewhere, such as on the right or lower-right edge (C2/C3).",
+      "confidence": 0.65
+     },
+     {
+      "region": "C2",
+      "kind": "missing ring",
+      "evidence": "Measured bright ridges run down the right side into C2 and C3 (5.7 \u00c5 missing in C2, 1.6 \u00c5 in C3), with a red band in the difference map. Candidate atoms stop near the B2/C2 border.",
+      "change": "Add a ring fused on the right/lower-right edge of the core so the outline extends into C2 and C3.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "B1 has 12.2 \u00c5 of measured ridge, of which 7.7 \u00c5 is missing. The measured image shows ring edges extending upward into B1 well above the candidate's carbonyl O and the upper edge of its naphthalene unit.",
+      "change": "Add or shift a fused ring so the core reaches up into B1, making the molecule a wider fan rather than a narrow diagonal strip.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "Several blue spots in the B2 difference map show the simulated image is brighter at the centre. The candidate packs about 10.5 \u00c5 of extra ridge there, whereas the measured centre is darker, more like ring centres than a dense cluster of bonds.",
+      "change": "Rearrange the core so B2 holds ring centres of a more open, radially fused arrangement instead of the compact fluorenone-like junction.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C1",
+      "kind": "position",
+      "evidence": "The measured top-right lobe in C1 is large and bright, but 6.6 \u00c5 of its ridge is unmatched. The candidate's terminal naphthalene ring is offset toward the B1/C1 boundary.",
+      "change": "Rotate or shift the terminal benzo ring outward so it sits on the measured C1 lobe. Alternatively, consider that it may be a slightly raised group joined by a single bond rather than a fused ring.",
+      "confidence": 0.4
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.354,
+    "ridge_precision": 0.506,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 41.9
+   }
+  },
+  "g2c3": {
+   "id": "g2c3",
+   "gen": 2,
+   "smiles": "c1ccc2c(c1)ccc1oc3cc4c5ccccc5c5ccccc5c4cc3c12",
+   "formula": "C28H16O",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.51792,
+   "V4": 0.57477,
+   "held_out": -0.1187,
+   "iou": 0.6868,
+   "operator": "crossover",
+   "parents": [
+    "g1c3",
+    "g0c3"
+   ],
+   "reason": "Joins g1c3's triphenylene hub, which matches B3/C3 well, with g0c3's angular naphtho[2,1-b]furan unit. This grows the core toward A2/B1 into a wider fan without the double-naphtho helicene overlap of g1c2. C28H16O is on the list.",
+   "seconds": 26.3,
+   "comparison": {
+    "summary": "Poor fit (score 0.52, ridge recall 0.34). The rough outline is right, but the candidate's bay/notch at B2-B3 sits where the measurement shows bright ring material. The candidate also lacks the bright extensions at the top right (C1) and toward C3, and its internal ring pattern in B2 barely correlates (ncc 0.07).",
+    "mismatches": [
+     {
+      "region": "B3",
+      "kind": "ring shape",
+      "evidence": "The difference map shows a strong red blob at the B2/B3 border. The simulation has a dark cove there between the lower-left naphtho rings and the furan side, while the measurement shows continuous bright ridges. The measured dark spot sits lower, at the molecule's edge.",
+      "change": "Close or fill the cove. Re-fuse the rings so that a six-membered ring occupies the B2/B3 border, giving a more compact core with no inner bay facing down.",
+      "confidence": 0.6
+     },
+     {
+      "region": "C1",
+      "kind": "missing ring",
+      "evidence": "7.8 of 8.5 \u00c5 of measured ridge in C1 has no simulated counterpart. Bright, elongated, slightly diffuse lobes extend to the top-right corner beyond the candidate's atoms, which is typical of a raised or twisted ring.",
+      "change": "Add a ring at the upper right, for example a phenyl joined by a single bond (or a further benzo ring) extending into C1 from the right-hand ring cluster.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "Closest-plane ncc is 0.07 and 18.1 \u00c5 of measured ridge is missing. The measured centre shows elongated, non-hexagonal ridges that do not align with the candidate's furan and benzo ring edges.",
+      "change": "Reposition the furan (five-membered ring and O) and rearrange the central annulation so that the ring edges follow the measured ridges. Consider placing the five-membered ring nearer the top centre.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "The measurement shows a bright ridge running down from the right-hand rings into C3 (3.9 \u00c5 missing, 0 extra). The candidate has no atoms there.",
+      "change": "Add a substituent or ring edge pointing down-right into C3, such as a methyl or an extended ring on the lower-right ring.",
+      "confidence": 0.4
+     },
+     {
+      "region": "A2",
+      "kind": "extra ring",
+      "evidence": "Blue (simulated brighter) streaks appear in A2. The candidate's two stacked lower-left rings extend toward A3, but the measurement shows only a single bright ring rim at the left and nothing in A3.",
+      "change": "Remove the lower-left benzo ring or shift it up so that the left edge is a single ring centred in A2.",
+      "confidence": 0.4
+     },
+     {
+      "region": "A1",
+      "kind": "position",
+      "evidence": "Of the 3.0 \u00c5 of simulated ridge in A1, almost none matches the measurement, which has only 1.6 \u00c5 of ridge there. The candidate's upper-left ring and the O near the A1/B1 border extend into a region that is mostly dark in the measurement.",
+      "change": "Pull the upper-left ring edge and the O inward, toward B1/B2.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.343,
+    "ridge_precision": 0.474,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 45.6
+   }
+  },
+  "g2c4": {
+   "id": "g2c4",
+   "gen": 2,
+   "smiles": "Oc1ccc2c(c1)cc1ccc3cc(-c4ccccc4)cc4ccc2c1c34",
+   "formula": "C26H16O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.54819,
+   "V4": 0.54825,
+   "held_out": -0.4092,
+   "iou": 0.6178,
+   "operator": "mutation",
+   "parents": [
+    "g1c1"
+   ],
+   "reason": "Untested motif: a compact benzo[a]pyrene pericondensed core with an OH on the terminal benzo ring, giving a bright compact spot at the far left (A2). A single-bonded twisted phenyl opposite gives the diffuse upper-right C1 ring. Ring loops fill the top edge of B1. C26H16O is on the list.",
+   "seconds": 58.4,
+   "comparison": {
+    "summary": "Poor fit (score 0.548, overlap 0.62, ridge recall 0.42). The candidate is an elongated diagonal strip: a fused core running from B2 to C1 with a phenyl hanging off at A3. The measured molecule is a compact, roughly triangular disc with structure at the left (A2), top (B1) and lower right (C3). Only the upper-right core and OH region (C1/C2) agree well.",
+    "mismatches": [
+     {
+      "region": "A3",
+      "kind": "position",
+      "evidence": "The simulated single-bonded phenyl sits as a bright, tilted blob in A3/lower A2, outside the measured outline. The measured image has no ridges in A3 (0.0 \u00c5). Instead the measured image has a bright, ridge-rich lobe at the left edge of A2 (9.8 \u00c5 missing, ncc 0.01) and red in the difference map along the A2 left side.",
+      "change": "Move the pendant ring from the lower-left position up into A2. It may need to become a ring fused to the left side of the core rather than a phenyl on a single bond, so the footprint extends left in A2 rather than down into A3.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The centre of the closest-plane difference map is strongly blue: the simulation is brighter than the measurement. B2 has 11.1 \u00c5 of extra simulated ridges against 8.3 \u00c5 missing and ncc -0.28. The candidate's compact pyrene-like block of fused rings does not match the measured ring layout here.",
+      "change": "Rearrange the central fused rings so the core is less dense in B2. For example, use a more open or angular fused arrangement, or one with a ring linked rather than fused, so ring centres match the darker measured centres.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright arm running down from C2 into C3. The difference map shows a strong red streak at the B3/C3 border. The candidate has no atoms there: 1.6 of 2.2 \u00c5 of ridge is missing and ncc is -0.22.",
+      "change": "Add a ring or substituent pointing down-right from the lower edge of the core into C3, for example a ring fused at the lower-right corner of the core.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "The measured image shows ridges extending to the top of B1 and into A1, with 5.5 \u00c5 missing in B1 and 2.3 \u00c5 in A1 (ncc -0.96). The difference map is dark red along the A1/A2/B1 junction. The candidate's top edge stops lower.",
+      "change": "Extend the core upward and leftward, for example with an additional fused ring at the upper-left of the core in the A1/B1 corner.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B3",
+      "kind": "other",
+      "evidence": "The measured image has a deep, sharply bounded dark depression at B3 under the lower edge of the molecule, with bright structure on both sides. The candidate's lower edge in B3 is a plain straight ring edge that does not produce this pocket.",
+      "change": "Shape the lower edge as a bay or cove region, with rings on both sides of the B3 depression, rather than a straight edge.",
+      "confidence": 0.3
+     },
+     {
+      "region": "C1",
+      "kind": "side group",
+      "evidence": "The C1/C2 region matches reasonably well (ncc 0.89 and 0.73). However, 5.3 \u00c5 of measured ridge is missing and 3.6 \u00c5 of simulated ridge is extra in C1, and the measured bright lobe sits slightly further right and down than the simulated OH-bearing ring.",
+      "change": "Keep the OH-bearing ring at the upper right but shift the OH or the ring slightly toward C2, consistent with the overall more compact shape.",
+      "confidence": 0.25
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.422,
+    "ridge_precision": 0.541,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 47.9
+   }
+  },
+  "g3c1": {
+   "id": "g3c1",
+   "gen": 3,
+   "smiles": "c1ccc2cc3c(ccc4c3ccc3oc5ccc6ccccc6c5c34)cc2c1",
+   "formula": "C28H16O",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.53951,
+   "V4": 0.56529,
+   "held_out": -0.3157,
+   "iou": 0.588,
+   "operator": "edit",
+   "parents": [
+    "g1c2"
+   ],
+   "reason": "Keeps the elite dinaphthofuran/phenanthrene framework and fuses one more benzo ring on the terminal ring. This extends the outline toward the missing A2/C1 lobes and covers the larger 15.9 x 13.8 \u00c5 footprint. Formula is C28H16O, on the list.",
+   "seconds": 63.9,
+   "comparison": {
+    "summary": "The candidate fits poorly (score 0.54, footprint overlap 0.59, ridge recall 0.40). Its elongated, partly helical shape runs from the lower left (A2/A3) and curls up into C1. The measured molecule is more compact and fan-shaped: it extends upward in B1, has a tail down into C3, and does not reach as far toward A3.",
+    "mismatches": [
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "B2 has the lowest positive ncc (0.34), with 10.3 \u00c5 of measured ridge missing and 9.6 \u00c5 extra. The candidate places a straight anthracene-like row through A2-B2. The measured ring loops in B2 fan out toward B1 and C2, more like an angular, compact cluster than a linear row.",
+      "change": "Rearrange the central fused rings into an angular (phenanthrene- or pyrene-like) arrangement instead of the linear anthracene segment, so the core spreads upward rather than along the A2-C2 axis.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "The measured B1 region has 8.7 \u00c5 of ridges, 6.6 \u00c5 of them missing, with loops rising above the B2 rings toward the top edge. The candidate has no atoms in the upper half of B1.",
+      "change": "Add a ring fused on the upper edge of the B2 core (or move the terminal ring that currently sits at A2/A3 up to B1).",
+      "confidence": 0.55
+     },
+     {
+      "region": "A2",
+      "kind": "extra ring",
+      "evidence": "The candidate's terminal naphthalene unit reaches into lower A2 and toward A3 (8.5 \u00c5 extra ridge in A2). The measured footprint ends at a single bright spot on the A2 left edge, A3 is essentially empty, and the difference map shows the simulation too bright there.",
+      "change": "Remove one terminal benzo ring from the lower-left end, or relocate it upward to B1.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "The measured image shows a bright ridge/tail running down from B2/C2 into C3 next to the dark B3 hole (3.9 \u00c5 measured, all missing). The candidate has nothing there (ncc -0.55), and the difference map is strongly red along the B3-C3 lower band.",
+      "change": "Add a substituent or small ring on the lower-right edge of the core pointing down into C3, e.g. a methyl, OH/OMe, or a fused ring at that position.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C1",
+      "kind": "ring shape",
+      "evidence": "The candidate's naphtho-furan curls into a helical fjord that ends in a ring loop at upper C1 (5.8 \u00c5 extra ridge), with a very bright compressed spot at the C1/C2 border; the difference map shows a strong blue spot there. The measured C1-C2 area instead shows two broad, bright, blurry lobes. That look suggests a ring joined by a single bond and slightly raised or twisted, not a sterically crowded helical fused system.",
+      "change": "Replace the helical naphtho[2,1-b]furan curl with a planar fused ring on the right side, or with a phenyl attached by a single bond, giving a less crowded, flatter right-hand part.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C2",
+      "kind": "heteroatom",
+      "evidence": "The furan oxygen sits in C2 inside the bay. The measured C2 shows no distinct five-membered ring and has ridges that do not match (5.2 \u00c5 missing, 4.6 \u00c5 extra).",
+      "change": "Move the furan O (or the five-membered ring) to another position, or test a six-membered all-carbon ring here with the heteroatom placed elsewhere.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.399,
+    "ridge_precision": 0.446,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 57.2
+   }
+  },
+  "g3c2": {
+   "id": "g3c2",
+   "gen": 3,
+   "smiles": "O=C1c2ccc3ccccc3c2-c2cccc3cc4ccccc4c1c23",
+   "formula": "C25H14O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.59898,
+   "V4": 0.64623,
+   "held_out": -0.2907,
+   "iou": 0.6577,
+   "operator": "edit",
+   "parents": [
+    "g1c4"
+   ],
+   "reason": "Fuses an angular benzo onto the fluorenone-side ring of g1c4. This gives a more open, phenanthrene-like fan that reaches A2/B1 and creates a bay on the lower edge, as the B3 depression suggests, instead of a compact block. Formula is C25H14O, on the list.",
+   "seconds": 54.2,
+   "comparison": {
+    "summary": "Poor fit. The measured molecule is a flat, fan-shaped polycyclic core, but the candidate's crowded biaryl/fjord junction in B2 makes it non-planar, giving bright protruding blobs that the measurement does not show (B2 NCC 0.02). The candidate is also a horizontal strip that leaves the upper B1 lobe and the lower-right C3 extension uncovered.",
+    "mismatches": [
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The simulation has two very bright round blobs and a twisted ring in B2 from the sterically crowded c2...c2 biaryl single bond (fjord/helical region). The measured B2 shows a flat, evenly bright network of fused-ring ridges. B2 NCC is 0.02, with 18.4 \u00c5 of extra simulated ridge, and the difference map has strong blue spots there.",
+      "change": "Remove the strained biaryl single bond: fuse the naphthyl unit into the core as a planar peri-fused system with no fjord or helical overlap, so all rings in B2 lie flat.",
+      "confidence": 0.75
+     },
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "Measured ridges form ring loops reaching up into B1 at the top centre, with 8.6 \u00c5 of missing ridge. The candidate has only the carbonyl O and the edge of a ring there, so its footprint stops near the B1/B2 boundary.",
+      "change": "Add a ring fused on the upper edge of the core in B1/C1 (extend the core upward instead of sideways), for example by relocating the terminal benzo ring from the left or right end to the top.",
+      "confidence": 0.6
+     },
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright diagonal ridge running from B3 down to the lower-right corner of C3, with an extension below row 2. The simulated molecule ends at the row 2/3 boundary; C3 NCC is 0.2, and there is a red band along B3\u2013C3 in the difference map.",
+      "change": "Extend the structure toward C3 with an additional fused ring or a substituent at the lower-right edge of the core.",
+      "confidence": 0.5
+     },
+     {
+      "region": "A2",
+      "kind": "side group",
+      "evidence": "There is a strong isolated bright spot at the far left tip of A2, the strongest red spot in the difference map, with 5.9 \u00c5 of missing ridge. The candidate's left terminal ring is dimmer and sits lower.",
+      "change": "Place a small protruding group (e.g. CH3 or the carbonyl O) at the left tip, or shift the leftmost ring up toward the A2 tip.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B2",
+      "kind": "size",
+      "evidence": "The overall measured outline is a triangular fan, broad at the top (A1\u2013C1) and narrowing toward B3. The candidate is an elongated horizontal strip spanning A2\u2013C2. Footprint overlap is only 0.66.",
+      "change": "Rearrange the six rings into a more compact, triangular, peri-fused arrangement rather than a linear or helical extended chain.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B1",
+      "kind": "heteroatom",
+      "evidence": "The candidate's carbonyl O sits on the upper edge between B1 and B2. The measured image shows continuing ring ridges there rather than a terminal O feature.",
+      "change": "Move the C=O to an outer edge position consistent with the protruding spot (e.g. the A2 tip or the C3 extension) once the ring arrangement is fixed.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.479,
+    "ridge_precision": 0.486,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 65.8
+   }
+  },
+  "g3c3": {
+   "id": "g3c3",
+   "gen": 3,
+   "smiles": "O=C1c2ccccc2-c2cccc3c2c1cc1oc2ccccc2c13",
+   "formula": "C23H12O2",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.52721,
+   "V4": 0.56915,
+   "held_out": -0.2942,
+   "iou": 0.6726,
+   "operator": "crossover",
+   "parents": [
+    "g1c4",
+    "g1c2"
+   ],
+   "reason": "Combines the benzanthrone/ketone core of g1c4 with the benzofuran unit of g1c2. The furan-benzo arm spreads the core outward into a fan rather than a dense pyrene centre. Formula is C23H12O2, on the list.",
+   "seconds": 28.8,
+   "comparison": {
+    "summary": "The candidate fits poorly (score 0.53, footprint overlap 0.67, ridge recall 0.33). Its elongated diagonal A2\u2192C1 ribbon of fused rings does not match the compact, fan-shaped measured molecule. The measured molecule spreads into C2/C3 and B3 and has a less dense centre than the candidate's fluorenone/dibenzofuran core.",
+    "mismatches": [
+     {
+      "region": "C2",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright lobe and ridges running from C2 down to the B3/C3 border (C2 missing 6.5 \u00c5, C3 missing 1.4 \u00c5, NCC -0.42 in C3). The difference map is strongly red along this C2\u2192C3 diagonal. The candidate has no atoms below the C1/C2 dibenzofuran edge.",
+      "change": "Add a ring (or ring-bearing branch) on the lower right, fused or bonded at the C2 edge so the footprint extends toward C3. Shorten the upper-right extension correspondingly.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "B2 has the worst agreement (NCC -0.27, 13.8 \u00c5 missing, 13.3 \u00c5 extra). The difference map shows strong blue spots in B2, where the simulation is brighter. The candidate's compact fluorenone-fused core puts ring centres and bonds where the measured image shows a different ridge network.",
+      "change": "Rearrange the central fusion: replace the fluorenone/peri-fused core with a less condensed arrangement, for example rings bonded or fused in a fan around B2 rather than a dense triply-fused block. Keep the central ring centres about 2.4-2.9 \u00c5 apart only where the measured loops actually share edges.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B1",
+      "kind": "position",
+      "evidence": "Measured B1/C1 shows separate bright finger-like lobes at the top (B1 5.2 \u00c5 missing, C1 5.4 \u00c5 missing). The difference map has red bands at the B1 top edge. The candidate's ketone O and dibenzofuran ring sit lower and are offset from these lobes.",
+      "change": "Move the upper ring(s) up and left so that two distinct lobes fill B1 and C1. Consider making the C1 group a ring joined by a single bond (slightly twisted, brighter) rather than a fused dibenzofuran.",
+      "confidence": 0.45
+     },
+     {
+      "region": "A2",
+      "kind": "side group",
+      "evidence": "The measured image has a very bright, compact tip at the far left of A2 (strong red in the difference map, A2 NCC 0.20, 7.2 \u00c5 missing). The candidate's terminal benzo ring ends further right and lower, and is not bright there.",
+      "change": "Extend the left end by about 1-1.5 \u00c5: add a protruding substituent (e.g. CH3 or OH) at the leftmost carbon, or shift the terminal ring further left.",
+      "confidence": 0.4
+     },
+     {
+      "region": "B3",
+      "kind": "other",
+      "evidence": "Below the main body the measurement shows a dark hole at B3 with a bright ridge running down at the B3/C3 border (B3 3.7 \u00c5 missing). The candidate has nothing there; its lower edge is a plain benzo rim.",
+      "change": "Place a group at the bottom edge near B3/C3, for example a carbonyl or a ring edge bending downward, to reproduce the bright ridge next to the dark depression.",
+      "confidence": 0.35
+     },
+     {
+      "region": "C1",
+      "kind": "heteroatom",
+      "evidence": "The candidate puts the furan O on the bright C1 spot and the ketone O at the B1/B2 border. The measured C1 brightness looks more like a raised or twisted ring than a planar furan. The O at B1/B2 does not coincide with a distinct measured feature.",
+      "change": "Reconsider O placement: drop the ketone at B1/B2 or move it to the lower B3 edge. Test a non-fused ring at C1 in place of the dibenzofuran oxygen bridge.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.325,
+    "ridge_precision": 0.421,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 47.9
+   }
+  },
+  "g3c4": {
+   "id": "g3c4",
+   "gen": 3,
+   "smiles": "Oc1cc2ccc3ccc4ccc5cccc6c(c1)c2c3c4c56",
+   "formula": "C22H12O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.5227,
+   "V4": 0.50931,
+   "held_out": -0.1137,
+   "iou": 0.655,
+   "operator": "mutation",
+   "parents": [
+    "g1c2"
+   ],
+   "reason": "Tries a new topology: a hydroxy-benzo[ghi]perylene. Its rings radiate as a semicircular fan around the centre, and its perylene bay gives a sharply bounded dark cove with rings on both sides, matching B3. The OH stands in for the small C3 ridge. Formula is C22H12O, on the list.",
+   "seconds": 25.9,
+   "comparison": {
+    "summary": "The candidate's compact hexacyclic core fits the right half of the molecule (B1/C1/C2 correlate well), but the measured molecule is larger and extends much further left into A2/A1 and down toward B3/C3. The candidate leaves A2 entirely unexplained and omits several measured ridges in B2/B1.",
+    "mismatches": [
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "11.6 of 11.7 \u00c5 of measured ridge in A2 has no simulated counterpart. There is a strong red band in the difference map along the A2/B2 boundary, and a bright lobe at the far left of A2. The candidate's atoms stop at the left edge of B2.",
+      "change": "Add one or two rings fused to the left edge of the core, extending the aromatic system into A2. This could be an extra benzo ring, or a ring carrying the bright left-end substituent.",
+      "confidence": 0.75
+     },
+     {
+      "region": "A2",
+      "kind": "side group",
+      "evidence": "There is a distinct very bright spot at the leftmost tip of A2 (x\u2248left edge) at all heights, brighter than the core. This suggests a protruding group or heteroatom such as OH, CH3 or C=O at the end of the molecule.",
+      "change": "Place a substituent (for example OH or CH3) on the outermost carbon of the added left-side ring in A2.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "B2 has a closest-plane NCC of -0.04, with 9.0 \u00c5 of ridges missing and 8.2 \u00c5 extra. Measured ridges form a different polygon network, shifted left, than the candidate's central rings. The simulated central rings are blue in the difference map, meaning the simulation is brighter.",
+      "change": "Re-arrange the ring fusion pattern so that the central rings sit further left and connect into the A2 extension. A more elongated, less compact topology than the pyrene-like cluster is suggested.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B1",
+      "kind": "position",
+      "evidence": "There are 7.9 \u00c5 of missing ridges in B1 versus 4.2 \u00c5 extra. Measured loops at the top-left of the core, around the A1/B1 boundary, are not covered by the candidate, whose top atoms cluster at centre-right B1.",
+      "change": "Extend or shift the upper ring row one ring toward A1/B1-left.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C1",
+      "kind": "heteroatom",
+      "evidence": "The candidate places OH on the upper-right ring (C1/C2 edge). The measured image shows the bright protrusion at the top of C1, but the difference map shows a red patch in C1 to the right of and above the O site. This indicates the substituent is positioned slightly differently.",
+      "change": "Move the OH (or another substituent) to the carbon pointing up into C1 rather than toward C2.",
+      "confidence": 0.35
+     },
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "A measured ridge extends from the core bottom diagonally into C3 (2.2 \u00c5 missing), and the difference map shows a red spot in C3/B3. The candidate has no atoms there.",
+      "change": "Add a short substituent (for example CH3 or OH) on the lower-right ring pointing toward C3.",
+      "confidence": 0.4
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.438,
+    "ridge_precision": 0.642,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 47.4
+   }
+  },
+  "g4c1": {
+   "id": "g4c1",
+   "gen": 4,
+   "smiles": "Cc1ccc2c(c1)C(=O)c1cccc3cc(-c4ccccc4)cc-2c13",
+   "formula": "C24H16O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.51161,
+   "V4": 0.5098,
+   "held_out": -0.2306,
+   "iou": 0.5381,
+   "operator": "edit",
+   "parents": [
+    "g3c2"
+   ],
+   "reason": "Removes the sterically crowded fjord naphthyl of g3c2 and keeps a planar benzanthrone core. A phenyl joined by a single bond replaces the fused naphthyl to fill the B1/C1 lobes, and a methyl gives the bright left-tip spot. Formula C24H16O is on the list.",
+   "seconds": 67.2,
+   "comparison": {
+    "summary": "Poor fit. The candidate covers only the B2/C2 part of a much wider fan-shaped measured footprint (overlap 0.54, ridge recall 0.26). Its pendant phenyl puts a large tilted disc in C3 where the measurement shows almost nothing, and the whole left half (A2, B1) is unexplained.",
+    "mismatches": [
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "All 11.7 \u00c5 of measured ridge in A2 is missing, closest-plane NCC is -0.31, and there is a strong red patch in the difference map. The measured image has a bright ring-like lobe extending to the far left of A2, but no candidate atoms sit there.",
+      "change": "Extend the fused core to the left by one or two fused six-membered rings, giving a wider fan- or bay-shaped polycyclic core that reaches into A2.",
+      "confidence": 0.75
+     },
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "In the simulation the single-bonded phenyl sits twisted and high, giving a large bright disc in C3/B3 at every height. The measured C3 has only 2.2 \u00c5 of faint ridge and no bright disc.",
+      "change": "Remove the pendant -C6H5, or fuse that ring into the planar core instead of attaching it by a single bond.",
+      "confidence": 0.7
+     },
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "The measured image shows a row of ring loops along the upper edge across B1 into C1. Of 12.4 \u00c5 of measured ridge in B1, 7.6 \u00c5 is missing, and the A1/B1 boundary is red in the difference map.",
+      "change": "Add a fused ring on the upper-left edge of the core (B1), so the top rim carries a continuous row of annulated rings.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "B2 has 13.5 \u00c5 of missing and 9.3 \u00c5 of extra ridge, with NCC 0.04. Blue spots in the difference map show the candidate's ring centres and the C=O site are offset from the measured loops. The measured centre looks like a compact fused junction, not a ketone-bridged ring.",
+      "change": "Rearrange the central ring fusion so that ring centres fall on the measured dark centres. Consider replacing the C=O-bridged ring with a fully aromatic fused ring, or move the carbonyl to the periphery.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C1",
+      "kind": "side group",
+      "evidence": "Measured C1 shows bright, elongated lobes with 6.8 of 7.6 \u00c5 of ridge missing. The candidate has only a methyl near the B1/C1 edge, and a red spot appears at the right side of C1.",
+      "change": "Move the methyl, or replace it with a fused ring or a larger substituent pointing into C1.",
+      "confidence": 0.4
+     },
+     {
+      "region": "B3",
+      "kind": "other",
+      "evidence": "The measurement has a deep dark depression at B3 just below the core, which the candidate does not reproduce. The difference map is red at the A3/B3 boundary.",
+      "change": "Check for a bay or cove region or a heteroatom (e.g. O or N) at the lower edge near B3. Shift the core so its lower rim borders this depression.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.261,
+    "ridge_precision": 0.475,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 31.4
+   }
+  },
+  "g4c2": {
+   "id": "g4c2",
+   "gen": 4,
+   "smiles": "Oc1cc2ccc3ccc4ccc5cc(-c6ccccc6)cc6c(c1)c2c3c4c56",
+   "formula": "C28H16O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.541,
+   "V4": 0.54429,
+   "held_out": -0.1008,
+   "iou": 0.7011,
+   "operator": "edit",
+   "parents": [
+    "g3c4"
+   ],
+   "reason": "g3c4's compact planar core matched B1/C1/C2 well but missed A2. Adding a phenyl joined by a single bond on the opposite edge of the core extends the footprint into A2 while keeping the core flat. Formula C28H16O is on the list.",
+   "seconds": 43.3,
+   "comparison": {
+    "summary": "The candidate fits only partly (score 0.54, ridge recall 0.35). The compact six-ring disk with a phenyl reproduces the bright upper-right lobe in C1. It misses the measured fan-shaped extension into B1, the diagonal bright arm into C2/C3 and the bright left tip in A2. It also puts dense fused-ring bonds in B2/B3 where the measurement is darker.",
+    "mismatches": [
+     {
+      "region": "C2",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright elongated ridge running from B2/B3 diagonally down to C3, and the difference map is strongly red there. C2 is missing 6.4 of 6.8 \u00c5 of ridge and C3 has ncc -0.78, while the candidate has no atoms in C2/C3 below the phenyl.",
+      "change": "Add a ring or substituent on the lower-right edge of the core pointing toward C3, for example a second aryl or a ring annulated there. Alternatively, move the phenyl from the upper-right position to the lower-right edge.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "Measured B1 has 12.2 \u00c5 of ridges (9.8 \u00c5 missing), with several bright lobes and ring-like loops reaching the top edge between the A1 dark area and C1. The candidate has only the OH oxygen there, and the difference map is red in B1.",
+      "change": "Extend the aromatic system upward into B1 with an extra fused ring (or rings) along the top edge in place of the bare OH. The core should form a fan or arc rather than a compact disk.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "B2 ncc is -0.30 and the difference map is strongly blue across the B2/B3 boundary. The candidate's dense pyrene-type central bonds are brighter than the measurement, which shows darker, less compact centres there.",
+      "change": "Make the centre less compact, for example a more open or catacondensed ring arrangement (an arc of rings) instead of the peri-fused central hub of the pyrene-like core.",
+      "confidence": 0.45
+     },
+     {
+      "region": "A2",
+      "kind": "side group",
+      "evidence": "The measured image has a very bright spot at the far left tip in A2, shown as a red blob in the difference map. The simulated left edge is just a plain ring outline.",
+      "change": "Place a protruding group such as OH or CH3 at the leftmost ring carbon, for example by moving the OH from the top (B1) to the left tip.",
+      "confidence": 0.4
+     },
+     {
+      "region": "B3",
+      "kind": "position",
+      "evidence": "B3 has 5.1 \u00c5 of extra simulated ridge. The candidate's bottom ring row sits over the measured dark depression in B3, and the measured molecule's lower edge lies higher, apart from the diagonal arm.",
+      "change": "Remove or shift the bottom ring of the core upward so that the lower edge of the fused system ends above the dark B3 depression.",
+      "confidence": 0.35
+     },
+     {
+      "region": "C1",
+      "kind": "other",
+      "evidence": "C1 matches fairly well (ncc 0.87), but 3.8 \u00c5 of measured ridge is missing. The measured upper-right lobe shows sharper ring ridges continuing toward B1, whereas the simulated phenyl is a single blurry bright blob from tilting.",
+      "change": "Consider making the upper-right ring fused, or flatter and conjugated with the B1 extension, rather than a freely twisted phenyl joined by a single bond.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.353,
+    "ridge_precision": 0.434,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 53.8
+   }
+  },
+  "g4c3": {
+   "id": "g4c3",
+   "gen": 4,
+   "smiles": "O=C1c2ccccc2-c2ccc(-c3ccccc3)c3cc4ccccc4c1c23",
+   "formula": "C27H16O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.54676,
+   "V4": 0.54932,
+   "held_out": -0.1191,
+   "iou": 0.6532,
+   "operator": "crossover",
+   "parents": [
+    "g1c4",
+    "g2c1"
+   ],
+   "reason": "Combines the planar naphtho-benzanthrone core of g1c4 (0.562) with the single-bonded phenyl of g2c1 (0.562). This gives a broader fan shape with a slightly twisted ring that could explain the blurry C1/C2 lobes. Formula C27H16O is on the list.",
+   "seconds": 41.3,
+   "comparison": {
+    "summary": "The candidate fits poorly (score 0.547, footprint overlap 0.65, ridge recall 0.28). Its compact fused core leaves the measured upper lobes (B1/C1), the left tip (A2) and the right side (C2) unexplained. Its twisted pendant phenyl in C3 and the crowded core centre in B2 do not match the measured contrast.",
+    "mismatches": [
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The closest plane has its strongest negative differences here: two simulated bright spots at the core centre where the measurement is dim. B2 also has NCC 0.10, 12.7 \u00c5 of missing ridge and 11.3 \u00c5 of extra ridge, so the candidate's fused-ring layout in the centre does not line up with the measured ring loops.",
+      "change": "Rearrange the central fused rings so no atoms are crowded in a bay at the centre. For example, move the phenyl attachment and the carbonyl away from the B2 bay so the core lies flat with evenly spaced ring centres.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B1",
+      "kind": "missing ring",
+      "evidence": "The measurement is clearly brighter than the simulation along B1 into C1. B1 has 10.5 \u00c5 of missing ridge out of 12.4 \u00c5. The measured image shows ring loops extending upward, while the candidate only places the C=O oxygen there.",
+      "change": "Replace the ketone O at the top with a fused six-membered ring extending into B1/C1, or move the carbonyl elsewhere and add ring carbons along the top edge.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A2",
+      "kind": "size",
+      "evidence": "There is a strong positive difference spot at the far left tip of A2, with 9.1 \u00c5 of missing ridge and NCC 0.33. The measured molecule extends further left, with a bright protruding end, than the candidate's leftmost benzo ring.",
+      "change": "Extend the left side by one more fused ring, or add a small substituent such as CH3 or OH at the left tip, so the footprint reaches the bright A2 lobe.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "The candidate's pendant phenyl simulates as a faint tilted loop in C3 (NCC -0.54). The measurement instead shows a bright ridge running from B3 down-right into C3, with a positive difference, and no separate dim ring there.",
+      "change": "Remove the single-bonded twisted phenyl from C3. Instead, place a flat substituent or a fused ring edge along the B3/C3 border that matches the bright diagonal ridge.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C2",
+      "kind": "missing ring",
+      "evidence": "Measured ridges extend to the right edge in C2: 5.9 \u00c5 missing out of 6.8 \u00c5, with a positive difference blob near the C1/C2 border. The candidate has little density there.",
+      "change": "Shift ring density to the right: attach or fuse a ring toward C2 instead of the lower-right phenyl.",
+      "confidence": 0.4
+     },
+     {
+      "region": "A1",
+      "kind": "other",
+      "evidence": "There is a 2.3 \u00c5 measured ridge in A1 with no simulated counterpart (NCC 0.40), at the upper-left edge of the footprint.",
+      "change": "Check whether the upper-left ring of the core should extend slightly further up-left, for example by changing the fusion pattern so a ring edge reaches A1.",
+      "confidence": 0.25
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.277,
+    "ridge_precision": 0.394,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 46.0
+   }
+  },
+  "g4c4": {
+   "id": "g4c4",
+   "gen": 4,
+   "smiles": "Oc1cc2cccc3c4ccc(-c5ccccc5)c5cccc(c(c1)c23)c54",
+   "formula": "C26H16O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.50986,
+   "V4": 0.52094,
+   "held_out": -0.0448,
+   "iou": 0.617,
+   "operator": "mutation",
+   "parents": [
+    "g0c5"
+   ],
+   "reason": "Tries a perylene core, which the population has not covered, carrying a single-bonded phenyl and an OH. It is a compact, roughly triangular, peri-fused system with an extending ring and a bright small group. Formula C26H16O is on the list.",
+   "seconds": 39.6,
+   "comparison": {
+    "summary": "Poor fit: the candidate is a compact, vertically elongated pyrene-type core with a phenyl hanging into B3, while the measured molecule is a wide fan- or half-disc-shaped flat system spanning A2 to C1. The whole left lobe (A2) and the bright upper-right lobe (C1) are unexplained, and the phenyl sits on a measured dark region.",
+    "mismatches": [
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "All 11.7 \u00c5 of measured ridge in A2 has no simulated counterpart (NCC -0.36), and the difference map is strongly red there. The measured image shows ring loops reaching the left edge, with a bright knob at far left. No candidate atoms lie in A2.",
+      "change": "Extend the aromatic core to the left by fusing one or two more six-membered rings on the left edge of the core. The left ring should end in a bright knob, possibly a small substituent such as OH or CH3.",
+      "confidence": 0.7
+     },
+     {
+      "region": "B3",
+      "kind": "side group",
+      "evidence": "The candidate's phenyl points straight down through B3, but the measured image has a deep dark depression there and only short ridges (3.7 \u00c5). The simulation shows a bright protrusion that the measurement does not have.",
+      "change": "Remove the pendant phenyl from the bottom edge. If the atoms are needed, place them as fused rings on the left (A2) or upper-right (C1) instead.",
+      "confidence": 0.6
+     },
+     {
+      "region": "C1",
+      "kind": "missing ring",
+      "evidence": "The measured image has a large, bright, elongated lobe running to the upper right (6.0 \u00c5 of ridge missing; difference map red). The candidate puts only a single OH oxygen at the B1/C1 border.",
+      "change": "Replace the OH with a ring that reaches toward the upper right of C1, such as a fused benzo ring or a slightly tilted ring joined by a single bond. Keep an O only if a small bright terminal spot remains.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "B2 has 11.8 \u00c5 of extra simulated ridge and the difference map is blue in a ring pattern. The candidate's dense 2x3 block of fused rings is more compact than the measured centre, where the rings radiate outward in a fan-like arc.",
+      "change": "Rearrange the core into a wider, arc-shaped arrangement of fused rings with rings fanned left, up and right. Avoid a compact rectangular pyrene/perylene block.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B1",
+      "kind": "position",
+      "evidence": "Measured ridges extend up into B1 (6.4 \u00c5 missing, 2.4 \u00c5 extra). The candidate's top ring is offset and does not follow the upper measured loops.",
+      "change": "Shift or add a ring along the top edge so that a ring loop sits in upper B1 between the left lobe and the C1 lobe.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C3",
+      "kind": "other",
+      "evidence": "A faint measured ridge runs down to the lower right in C3 (2.2 \u00c5 missing) that the candidate does not reproduce; its simulated ridge there is misplaced (2.2 \u00c5 extra).",
+      "change": "Allow for a small substituent or ring edge pointing toward the lower right on the right side of the core.",
+      "confidence": 0.25
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.363,
+    "ridge_precision": 0.519,
+    "measured_ridge_A": 67.1,
+    "simulated_ridge_A": 50.1
+   }
+  }
+ },
+ "log": [
+  {
+   "gen": 0,
+   "review_notes": "All gen-0 candidates are too small: about 31-34 \u00c5 of simulated ridge against 67 \u00c5 measured, with recall 0.27-0.46. The measured flake is a wide, flat, fan-shaped fused network reaching A2 (left) and B1/C1 (top), with a dark concave region at B3. No pendant twisted ring is seen at B3, which rules out the biaryl/benzyl motifs at that position. Fully fused hydrocarbons above C23 are mostly absent from the formula list, so heteroatom-containing (furan, OH, ketone) larger flakes are favoured, possibly with a protruding group at the far left of A2."
+  },
+  {
+   "gen": 1,
+   "review_notes": "Measured molecule is compact and fan/triangular (~16x14 \u00c5, ~67 \u00c5 of ridge, so roughly 6-7 rings), flat in the centre. It shows a bright compact feature at the far left (A2) and a bright, diffuse ring at the upper right (C1), which suggests a single-bonded, twisted ring. Long catacondensed strips (g1c2, g1c1) and small crowded ketones (g1c4) are ruled out by low footprint overlap and by the bright nonplanar spots in B2. This generation tests compact pericondensed or planar peri-fused cores with a single-bonded phenyl toward C1 and a small group or terminal ring at the left."
+  },
+  {
+   "gen": 2,
+   "review_notes": "All candidates score about 0.52-0.56 with low ridge recall. The reports consistently describe a wide, fan-shaped flat core with lobes at A2, B1, C1 and C2/C3, a dark bay or cove at B3, and a darker, more open centre (not a compact pyrene block). Pendant phenyls on single bonds at A3/B3/C3 are consistently contradicted, so ring mass should be fused onto the periphery in an angular, bay-forming way. Next I test an extended version of the elite, an angular naphtho-benzanthrone, a furan-fused benzanthrone hybrid, and a benzo[ghi]perylene-type fan with a built-in bay."
+  },
+  {
+   "gen": 3,
+   "review_notes": "The measured molecule is a compact, flat, fan-shaped polycyclic core (~16x14 \u00c5). It has a bright protrusion at the left tip of A2, ring loops reaching up into B1, a tail into C3, and broad blurry lobes in C1/C2 that point to a ring joined by a single bond rather than a crowded helical fusion. Fjord/helical fusions such as g3c2's naphthyl and g3c1's curl give extra bright blobs, and long linear strips leave B1 and C3 uncovered, so planar peri-fused cores carrying a single-bonded phenyl and a small substituent are now favoured."
+  }
+ ],
+ "model": "claude-opus-5-5",
+ "cost_cap": 10.0,
+ "early_stop": false,
+ "wall_k": 0.2,
+ "linked": true,
+ "v3": true,
+ "formula_filter": {
+  "c_min": 14,
+  "c_max": 200,
+  "n_max": 2,
+  "o_max": 3,
+  "dbe_per_c": 0.4
+ },
+ "effort": "high",
+ "known": false,
+ "elements": null,
+ "outline": {
+  "length_A": 15.9,
+  "width_A": 13.8,
+  "area_A2": 144
+ },
+ "forward_dir": "forward_wall0.2_dfoutline_noq",
+ "noq": true,
+ "best_history": [
+  {
+   "gen": 0,
+   "id": "g0c5",
+   "V0": 0.54875,
+   "smiles": "c1ccc2cc3c4ccccc4c4ccccc4c3cc2c1"
+  },
+  {
+   "gen": 1,
+   "id": "g1c2",
+   "V0": 0.563,
+   "smiles": "c1ccc2c(c1)ccc1c2ccc2oc3ccc4ccccc4c3c21"
+  },
+  {
+   "gen": 2,
+   "id": "g1c2",
+   "V0": 0.563,
+   "smiles": "c1ccc2c(c1)ccc1c2ccc2oc3ccc4ccccc4c3c21"
+  },
+  {
+   "gen": 3,
+   "id": "g3c2",
+   "V0": 0.59898,
+   "smiles": "O=C1c2ccc3ccccc3c2-c2cccc3cc4ccccc4c1c23"
+  },
+  {
+   "gen": 4,
+   "id": "g3c2",
+   "V0": 0.59898,
+   "smiles": "O=C1c2ccc3ccccc3c2-c2cccc3cc4ccccc4c1c23"
+  }
+ ],
+ "stop": "max generations",
+ "minutes": 20.7
+}

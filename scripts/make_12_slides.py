@@ -176,11 +176,12 @@ step_badge(s, 2, 0.6, 0.45)
 picture(s, DIAG / "diag1_workflow.png", 0.9, 1.45, w=W - 1.8, h=5.0, name="workflow")
 text(s, 0.6, 6.6, W - 1.2, 0.5,
      [[("Agents only write SMILES. ", {"bold": True, "color": INK}),
-       ("Code relaxes every candidate, simulates its AFM image and scores it at four heights.", {})]], size=16, color=TEXT)
+       ("Code simulates and scores every candidate. Each generation keeps the best and adds an edit, a crossover and two bold jumps.", {})]], size=16, color=TEXT)
 notes(s, "Step two is the agent loop. A design agent reads the images and proposes five molecules. For each one, code "
          "builds a 3D structure, relaxes it, simulates the AFM image and scores it against the measurement. A "
-         "comparison agent lists the mismatches, and a review agent breeds the next generation, for up to ten "
-         "generations.")
+         "comparison agent lists the mismatches, and a review agent breeds the next generation: one edit, one "
+         "crossover and two jumps, which are new, larger ring skeletons. Code rejects a jump that is a near copy of "
+         "an earlier candidate. The loop runs for up to ten generations.")
 
 # ---------------------------------------------------------------- 5 the score picks the truth
 s = prs.slides.add_slide(TITLE_ONLY); bg(s, WHITE)
@@ -205,8 +206,8 @@ s = prs.slides.add_slide(TITLE_ONLY); bg(s, INK)
 title(s, "What works, what comes next", color=WHITE)
 cols = [("Works", ["Code simulates and scores every candidate the agents write",
                    "Without point charges, the truth scores first on all three reference molecules",
-                   "On meteorite M1 the loop climbs to 0.70 and proposes linked ring units"]),
-        ("Next", ["Run the reference molecules and M1 for ten generations; M3 and M4 have started",
+                   "On meteorite M4, bold jumps lifted the best from 0.60 to 0.64 in one generation"]),
+        ("Next", ["Finish ten generations with jumps on M1, M3 and M4; M1 reaches 0.70 so far",
                   "Test the score on larger candidate pools",
                   "Hand the best cores to hrafm-search for side groups"])]
 for k, (head, items) in enumerate(cols):
@@ -220,10 +221,11 @@ for k, (head, items) in enumerate(cols):
 text(s, 0.6, 6.35, W - 1.2, 0.8, ["github.com/sciankit/afm_to_structure_submission",
                                   "companion tool: github.com/mpetro03/hrafm-search"], size=14, color=SOFT, space_after=2)
 notes(s, "What works: the agents only write molecules, and physics decides which one wins. Leaving point charges "
-         "out of the simulation makes the score pick the true structure on every reference molecule. On meteorite "
-         "M1 the loop climbs to a score of 0.70 and proposes linked ring units like the published structure, though "
-         "none is an identification yet. Next we run longer searches with this score, test it on more candidates, "
-         "and hand the best cores to our team's hrafm-search. Thank you.")
+         "out of the simulation makes the score pick the true structure on every reference molecule. And bold jumps "
+         "move the search where small edits stall: on meteorite M4 one generation of jumps lifted the best score "
+         "from 0.60 to 0.64. On M1 the best reaches 0.70, though no meteorite candidate is an identification yet. "
+         "Next we finish the ten-generation runs with jumps, test the score on more candidates, and hand the best "
+         "cores to our team's hrafm-search. Thank you.")
 
 prs.core_properties.author = "Nishant Kumar, Ankit Bansal, Mikhail Petrov"
 prs.core_properties.title = "From AFM images to molecular structures"
