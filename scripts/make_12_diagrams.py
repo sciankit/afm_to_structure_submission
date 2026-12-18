@@ -83,7 +83,7 @@ def fig_workflow():
     box(ax, xs[0], yb, ws[0], hb, "Design agent", "generation 0:\n5 phenotypes\n(SMILES)", edge=BLUE, tcolor=BLUE)
     box(ax, xs[1], yb, ws[1], hb, "Forward pass", "SMILES → Δf,\nbest pose,\nscore", edge=INK)
     box(ax, xs[2], yb, ws[2], hb, "Comparison agent", "mismatches\nby region,\nper candidate", edge=BLUE, tcolor=BLUE)
-    box(ax, xs[3], yb, ws[3], hb, "Review agent", "keeps the elite;\n1 edit, 1 crossover,\n2 jumps", edge=BLUE, tcolor=BLUE)
+    box(ax, xs[3], yb, ws[3], hb, "Review agent", "keeps the elite;\nedit, crossover,\ngrow, jump", edge=BLUE, tcolor=BLUE)
     for a, b, t in ((0, 1, "5\nSMILES"), (1, 2, "scores,\nsim Δf"), (2, 3, "mismatch\nlists")):
         arrow(ax, (xs[a] + ws[a], yb + hb / 2), (xs[b], yb + hb / 2))
         label(ax, (xs[a] + ws[a] + xs[b]) / 2, yb + hb / 2 + 0.5, t, size=5.5)
@@ -207,8 +207,8 @@ def fig_loop():
            "compare_c": ("Compare code", "ridge skeletons,\n3×3 region table,\nimages"),
            "compare_a": ("Comparison agent", "×5 in parallel:\nmismatches\nby region"),
            "rank": ("Rank", "V0, overlap ≥ 0.5;\nkeep the elite;\nstop check"),
-           "review": ("Review agent", "×1: 4 children,\n1 edit, crossover,\n2 jumps"),
-           "validate": ("Validate", "RDKit, no repeats,\njumps not too\nsimilar; fill-up")}
+           "review": ("Review agent", "×1: 4 children,\nedit, crossover,\ngrow, jump"),
+           "validate": ("Validate", "RDKit, no repeats,\ngrow/jump not too\nsimilar; 1 retry")}
     for k, (x, y) in {**A, **C}.items():
         ag = k in A
         box(ax, x, y, w + (0.4 if k == "compare_a" else 0), h, txt[k][0], txt[k][1], edge=BLUE if ag else INK, tcolor=BLUE if ag else INK)

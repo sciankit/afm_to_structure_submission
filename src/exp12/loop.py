@@ -104,7 +104,7 @@ class Comparison(BaseModel):
 
 
 class Child(BaseModel):
-    operator: Literal["edit", "crossover", "mutation", "jump"]
+    operator: Literal["edit", "crossover", "mutation", "jump", "grow"]
     parents: list[str] = Field(description="Candidate IDs, e.g. ['g1c3'] or two IDs for a crossover.")
     smiles: str
     reason: str
@@ -173,6 +173,12 @@ class Loop:
         # generation is elite + 1 edit + 1 crossover + 2 jumps, a jump being a new, larger ring skeleton; code
         # rejects a jump with Morgan Tanimoto > 0.6 to any earlier candidate before it is simulated.
         self.jumps = jumps
+        # middle ground (user, 17 Dec about 20:55: "is there a middle ground in jump", chose "1 jump + 1 grow"): with
+        # jumps on, a generation is elite + 1 edit + 1 crossover + 1 grow + 1 jump; a child rejected by the checks
+        # below gets one retry from the review agent with the reason, before the code fill-up.
+        self.sim_limit = {"jump": 0.6, "grow": 0.75}
+        self.sim_rejects: list[dict] = []
+        self._last_review: str | None = None
         self.F = Forward(name, wall_k, df_outline=v3, noq=noq)
         m = self.F.meas
         self.px, self.planes, self.offs = m.px, m.planes, self.F.offs
@@ -356,9 +362,30 @@ A candidate whose footprint overlap is below 0.5 cannot become the best (it does
 The best so far, {best['id']}, is kept as the elite. Plan the other 4 children of generation {gen + 1}: \
 {self.operator_text(best)} Each child must be a new, valid, neutral, flat SMILES, \
 {pref}. Do not repeat any SMILES above.{self.linked_text()}"""
+        self._last_review = text
         out = await self.call(review_agent, [text], f"g{gen}_review")
         self.log.append(dict(gen=gen, review_notes=out.notes))
         return [c.model_dump() for c in out.children]
+
+    async def retry(self, gen: int, rejects: list[dict]) -> list[dict]:
+        lines = "\n".join(f"- {r['operator']} {r['smiles']}: {r['rejected']}" for r in rejects)
+        text = (f"{self._last_review}\n\nCode rejected these children before simulation:\n{lines}\n\nWrite one "
+                "replacement for each, with the same operator, that meets the rule it broke. Return only the "
+                "replacements.")
+        out = await self.call(review_agent, [text], f"g{gen}_retry")
+        self.log.append(dict(gen=gen, retry_notes=out.notes, n_rejected=len(rejects)))
+        return [c.model_dump() for c in out.children][:len(rejects)]
+
+    async def breed(self, kids: list[dict], g_next: int) -> list[str]:
+        """Evaluate the review's children; with jumps on, retry rejected jumps or grows once; then the code fill-up."""
+        self.sim_rejects = []
+        new = self.evaluate(kids[:self.n_pop - 1], g_next)
+        if self.jumps and self.sim_rejects and self._last_review and self.cost < self.cost_cap:
+            again = await self.retry(g_next - 1, self.sim_rejects)
+            new += self.evaluate(again[:self.n_pop - 1 - len(new)], g_next)
+        if len(new) < self.n_pop - 1:
+            new += self.fill_mutations(self.n_pop - 1 - len(new), g_next, len(new))
+        return new
 
     def operator_text(self, best: dict) -> str:
         if not self.jumps:
@@ -367,11 +394,32 @@ The best so far, {best['id']}, is kept as the elite. Plan the other 4 children o
                     "something the population has not covered yet (operator 'mutation').")
         nr = len(best["rings"])
         return ("1 targeted edit that fixes the strongest mismatch (operator 'edit', one parent), 1 crossover that joins "
-                "the better parts of two candidates (operator 'crossover', two parents), and 2 jumps (operator 'jump', "
-                f"parents ['{best['id']}']). A jump is a new ring skeleton, not an edit of any candidate above, with at "
-                f"least {nr + 2} rings ({best['id']} has {nr}), laid out to cover the whole outline. The two jumps must "
-                "differ from each other in ring layout. Small changes so far have not moved the score much, so make the "
-                "jumps bold.")
+                "the better parts of two candidates (operator 'crossover', two parents), 1 grow (operator 'grow', "
+                f"parents ['{best['id']}']) that keeps the core of {best['id']} and adds one or two rings, fused or "
+                "linked, where the mismatch reports show missing contrast, and 1 jump (operator 'jump', parents "
+                f"['{best['id']}']). A jump is a new ring skeleton, not an edit of any candidate above, with at least "
+                f"{nr + 2} rings ({best['id']} has {nr}), laid out to cover the whole outline; make it bold. Code rejects "
+                "a jump with Morgan similarity above 0.6 and a grow above 0.75 to any candidate above, and a grow that "
+                "adds no ring.")
+
+    def check_child(self, ch: dict, smi: str) -> str | None:
+        """Reason to reject a jump or grow before simulation, or None."""
+        op = ch.get("operator")
+        if not self.jumps or op not in self.sim_limit:
+            return None
+        sim = self.too_similar(smi, self.sim_limit[op])
+        if sim is not None:
+            return f"{op} too similar (Tanimoto {sim:.2f} > {self.sim_limit[op]})"
+        if op == "grow":
+            from rdkit import Chem
+            par = self.pop.get((ch.get("parents") or [""])[0]) or max(self.pop.values(), key=rank_key)
+            mols = [Chem.MolFromSmiles(x) for x in (smi, par["smiles"])]
+            if any(m is None for m in mols):
+                return None
+            nc, npar = (m.GetRingInfo().NumRings() for m in mols)
+            if nc <= npar:
+                return f"grow adds no ring ({nc} rings, parent {par['id']} has {npar})"
+        return None
 
     def too_similar(self, smi: str, thr: float = 0.6) -> float | None:
         """Highest Morgan Tanimoto of smi to any earlier candidate, if above thr (jumps only). Threshold 0.6, not the
@@ -400,10 +448,11 @@ The best so far, {best['id']}, is kept as the elite. Plan the other 4 children o
                 ch["rejected"] = "invalid" if smi is None else "duplicate"
                 self.log.append(dict(gen=gen, rejected=ch))
                 continue
-            if self.jumps and ch.get("operator") == "jump" and (sim := self.too_similar(smi)) is not None:
-                ch["rejected"] = f"jump too similar (Tanimoto {sim:.2f})"
+            if (why := self.check_child(ch, smi)) is not None:
+                ch["rejected"] = why
                 self.log.append(dict(gen=gen, rejected=ch))
-                print(f"  rejected jump, Tanimoto {sim:.2f}: {smi}", flush=True)
+                self.sim_rejects.append(dict(ch, smiles=smi))
+                print(f"  rejected {why}: {smi}", flush=True)
                 continue
             t = time.time()
             rec = self.F(smi)
@@ -491,9 +540,7 @@ The best so far, {best['id']}, is kept as the elite. Plan the other 4 children o
                 # 0 runs first with max_gen 1 and stops before the review; the continuation starts with that review.
                 print(f"resume: review of generation {g_last}", flush=True)
                 kids = await self.review(g_last)
-                new = self.evaluate(kids[:self.n_pop - 1], g_last + 1)
-                if len(new) < self.n_pop - 1:
-                    new += self.fill_mutations(self.n_pop - 1 - len(new), g_last + 1, len(new))
+                new = await self.breed(kids, g_last + 1)
                 g_start = g_last + 1
             else:
                 raise RuntimeError("nothing to resume")
@@ -516,8 +563,6 @@ The best so far, {best['id']}, is kept as the elite. Plan the other 4 children o
             if self.cost >= self.cost_cap:
                 stop = "cost cap"; break
             kids = await self.review(gen)
-            new = self.evaluate(kids[:self.n_pop - 1], gen + 1)
-            if len(new) < self.n_pop - 1:
-                new += self.fill_mutations(self.n_pop - 1 - len(new), gen + 1, len(new))
+            new = await self.breed(kids, gen + 1)
         self.save(dict(best_history=best_hist, stop=stop, minutes=round((time.time() - t0) / 60, 1)))
         return best_hist, stop

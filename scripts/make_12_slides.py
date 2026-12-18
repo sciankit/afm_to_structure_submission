@@ -176,12 +176,13 @@ step_badge(s, 2, 0.6, 0.45)
 picture(s, DIAG / "diag1_workflow.png", 0.9, 1.45, w=W - 1.8, h=5.0, name="workflow")
 text(s, 0.6, 6.6, W - 1.2, 0.5,
      [[("Agents only write SMILES. ", {"bold": True, "color": INK}),
-       ("Code simulates and scores every candidate. Each generation keeps the best and adds an edit, a crossover and two bold jumps.", {})]], size=16, color=TEXT)
+       ("Code simulates and scores every candidate. Each generation keeps the best and adds an edit, a crossover, a grow and a bold jump.", {})]], size=16, color=TEXT)
 notes(s, "Step two is the agent loop. A design agent reads the images and proposes five molecules. For each one, code "
          "builds a 3D structure, relaxes it, simulates the AFM image and scores it against the measurement. A "
          "comparison agent lists the mismatches, and a review agent breeds the next generation: one edit, one "
-         "crossover and two jumps, which are new, larger ring skeletons. Code rejects a jump that is a near copy of "
-         "an earlier candidate. The loop runs for up to ten generations.")
+         "crossover, one grow that adds one or two rings to the best core, and one jump to a new, larger ring "
+         "skeleton. Code rejects a grow or a jump that is a near copy of an earlier candidate, and the agent gets "
+         "one retry. The loop runs for ten generations or more.")
 
 # ---------------------------------------------------------------- 5 the score picks the truth
 s = prs.slides.add_slide(TITLE_ONLY); bg(s, WHITE)
@@ -207,7 +208,7 @@ title(s, "What works, what comes next", color=WHITE)
 cols = [("Works", ["Code simulates and scores every candidate the agents write",
                    "Without point charges, the truth scores first on all three reference molecules",
                    "On meteorite M4, bold jumps lifted the best from 0.60 to 0.64 in one generation"]),
-        ("Next", ["Finish ten generations with jumps on M1, M3 and M4; M1 reaches 0.70 so far",
+        ("Next", ["Finish the runs with jumps and grow on M1, M3 and M4; M1 reaches 0.70 so far",
                   "Test the score on larger candidate pools",
                   "Hand the best cores to hrafm-search for side groups"])]
 for k, (head, items) in enumerate(cols):
@@ -224,7 +225,7 @@ notes(s, "What works: the agents only write molecules, and physics decides which
          "out of the simulation makes the score pick the true structure on every reference molecule. And bold jumps "
          "move the search where small edits stall: on meteorite M4 one generation of jumps lifted the best score "
          "from 0.60 to 0.64. On M1 the best reaches 0.70, though no meteorite candidate is an identification yet. "
-         "Next we finish the ten-generation runs with jumps, test the score on more candidates, and hand the best "
+         "Next we finish the runs with jumps and grow, test the score on more candidates, and hand the best "
          "cores to our team's hrafm-search. Thank you.")
 
 prs.core_properties.author = "Nishant Kumar, Ankit Bansal, Mikhail Petrov"

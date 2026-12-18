@@ -198,9 +198,9 @@ numbered([
                                 "cross-correlation of high-passed measured and simulated Δf at four heights, at the "
                                 "best pose."),
     ("Evolve.", "A comparison agent lists each candidate's mismatches region by region. A review agent keeps the best "
-                "structure and writes one targeted edit, one crossover and two jumps: new ring skeletons with at least "
-                "two more rings than the best, which code rejects if they are close copies of earlier candidates. No "
-                "prompt contains the sealed paper structures."),
+                "structure and writes one targeted edit, one crossover, one grow that adds one or two rings to the best "
+                "core, and one jump to a new skeleton with at least two more rings. Code rejects a grow or jump that "
+                "is a close copy of an earlier candidate. No prompt contains the sealed paper structures."),
 ])
 
 heading("Results")
@@ -231,12 +231,13 @@ para([("Loop on the reference molecules. ", "b"),
 
 figure(FIG / "fig_toat_found.png", 5.6, "Figure 2:",
        "TOAT from its elements. Left: the best seed at its fitted pose on the closest Δf height. Middle: its "
-       "structure. Right: the reference structure, drawn after the run.", max_h=1.7)
+       "structure. Right: the reference structure, drawn after the run.", max_h=1.5)
 
 para([("Jumps on M4. ", "b"),
       ("With two edits and one mutation per generation, four generations on the meteorite molecule M4 added small "
        "groups to cores of the same size and reached 0.599. The first generation with jumps raised the best to 0.644 "
-       "with an eight-ring fused fan that covers more of the molecule (outline overlap 0.66 to 0.78).", "")])
+       "with an eight-ring fused fan that covers more of the molecule. After ten "
+       "generations the best was this fan with a phenyl, C32H18O, at 0.648.", "")])
 
 para([("Agent loop on M1. ", "b"),
       ("Once the prompt allowed rings joined by single bonds and a wall of 0.2 eV/Å² kept them flat, runs 2 and "
@@ -252,13 +253,13 @@ table([
     ["4", "Fable 5.2", "10", "fused C29H22O", "0.698", fmt("run4"), "$11.11"],
 ], [0.4, 0.75, 0.45, 1.6, 1.05, 1.1, 0.7],
     note=[("Table 2: ", "b"), ("Agent-loop runs on M1, searched with point charges on; the best structure of each run "
-                               "rescored with the final model. * Run 3 continues with the final model and jumps.", "")])
+                               "rescored with the final model. * Run 3 continues with the final model, jumps and grow.", "")])
 heading("Limits and next steps")
 para([("Limits. ", "b"),
       ("The ranking test uses pools of five and six candidates on the molecules the settings were chosen on. Each "
        "setting and each model ran once, and the reference runs stopped after generation 0.", "")])
 para([("Next steps. ", "b"),
-      ("(1) Finish the ten-generation runs with jumps on M1, M3 and M4, and run the reference molecules the same way. "
+      ("(1) Finish the runs with jumps and grow on M1, M3 and M4, and run the reference molecules the same way. "
        "(2) Test the score on larger candidate pools. (3) Pass the best cores to our team's hrafm-search "
        "(github.com/mpetro03/hrafm-search), which fits side groups site by site.", "")])
 para([("Code and data. ", "b"),
