@@ -176,35 +176,38 @@ step_badge(s, 2, 0.6, 0.45)
 picture(s, DIAG / "diag1_workflow.png", 0.9, 1.45, w=W - 1.8, h=5.0, name="workflow")
 text(s, 0.6, 6.6, W - 1.2, 0.5,
      [[("Agents only write SMILES. ", {"bold": True, "color": INK}),
-       ("Code relaxes, simulates and scores every candidate, about 45 s each.", {})]], size=16, color=TEXT)
+       ("Code relaxes every candidate, simulates its AFM image and scores it at four heights.", {})]], size=16, color=TEXT)
 notes(s, "Step two is the agent loop. A design agent reads the images and proposes five molecules. For each one, code "
          "builds a 3D structure, relaxes it, simulates the AFM image and scores it against the measurement. A "
          "comparison agent lists the mismatches, and a review agent breeds the next generation, for up to ten "
          "generations.")
 
-# ---------------------------------------------------------------- 5 M1 result
+# ---------------------------------------------------------------- 5 the score picks the truth
 s = prs.slides.add_slide(TITLE_ONLY); bg(s, WHITE)
-title(s, "M1: better scores, no identification yet")
-picture(s, FIG / "fig_m1_runs_slide.png", 0.6, 1.45, w=5.6, h=4.45, name="score per generation")
-picture(s, FIG / "fig_m1_best_slide.png", 6.5, 1.45, w=6.25, h=4.45, name="best structures")
-card(s, 0.6, 6.1, W - 1.2, 0.85, name="takeaway")
-text(s, 0.9, 6.1, W - 1.8, 0.85,
-     [[("Fable, 10 generations: 0.698. ", {"bold": True, "color": ACCENT}),
-       ("Linked rings appear once allowed, but a fused plate still scores highest.", {})]],
-     size=16, color=TEXT, anchor=MSO_ANCHOR.MIDDLE)
-notes(s, "On meteorite M1 the best score rose from 0.56 to 0.70 over four runs. The first run built only fused "
-         "rings. Once we fixed the geometry and allowed rings joined by single bonds, the agents proposed linked "
-         "structures like the published one. Fable's ten-generation run scored highest with a bent fused plate, so "
-         "none of these is an identification yet.")
+title(s, "The score picks the true structure")
+picture(s, FIG / "fig_toat_found.png", 0.4, 1.6, w=7.8, h=5.2, name="TOAT found")
+for k, (big, small) in enumerate([
+        ("1st on 3 of 3", "the true structure scores highest on every reference molecule once point charges "
+                          "are left out of the simulation"),
+        ("TOAT found", "told only “C, H, N, O”, the agents proposed TOAT in their first five seeds, and the "
+                       "score ranks it first")]):
+    y = 1.6 + k * 2.75
+    card(s, 8.5, y, 4.23, 2.45, name=f"callout {k + 1}")
+    text(s, 8.8, y + 0.25, 3.7, 0.6, big, size=26, bold=True, color=ACCENT, font=HEAD)
+    text(s, 8.8, y + 0.95, 3.7, 1.4, small, size=16, color=MUTED)
+notes(s, "The key result is the score. We simulate each candidate without point-charge electrostatics, because at "
+         "these heights the measured contrast follows the rings and bonds. With that choice the true structure "
+         "scores highest on all three reference molecules. And told only the elements of TOAT, the agents proposed "
+         "the exact molecule in their first five seeds, and the score picked it.")
 
-# ---------------------------------------------------------------- 6 lessons (dark)
+# ---------------------------------------------------------------- 6 what works, what next (dark)
 s = prs.slides.add_slide(TITLE_ONLY); bg(s, INK)
-title(s, "What we learned, what comes next", color=WHITE)
-cols = [("Learned", ["Geometry matters as much as the agents: a weak wall kept linked rings twisted",
-                     "On TOAT the agents proposed the true structure, but the score ranked it 4th",
-                     "Without electrostatics, the TOAT truth scores highest"]),
-        ("Next", ["Test that score on larger pools, then rerun all molecules",
-                  "Score the inner contrast by comparing ridge maps",
+title(s, "What works, what comes next", color=WHITE)
+cols = [("Works", ["Code simulates and scores every candidate the agents write",
+                   "Without point charges, the truth scores first on all three reference molecules",
+                   "On meteorite M1 the loop climbs to 0.70 and proposes linked ring units"]),
+        ("Next", ["Run the reference molecules and M1 for ten generations; M3 and M4 have started",
+                  "Test the score on larger candidate pools",
                   "Hand the best cores to hrafm-search for side groups"])]
 for k, (head, items) in enumerate(cols):
     x = 0.6 + k * 6.25
@@ -216,10 +219,11 @@ for k, (head, items) in enumerate(cols):
         text(s, x + 0.4, y, 5.4, 1.0, it, size=18, color=WHITE)
 text(s, 0.6, 6.35, W - 1.2, 0.8, ["github.com/sciankit/afm_to_structure_submission",
                                   "companion tool: github.com/mpetro03/hrafm-search"], size=14, color=SOFT, space_after=2)
-notes(s, "Three lessons. The geometry step matters as much as the agents. On the reference molecule TOAT the agents "
-         "proposed the true structure in their first five seeds, but our score ranked it fourth. Simulating without "
-         "electrostatics ranks it first. Next we test that score on more candidates, rerun all molecules, and hand "
-         "the best cores to our team's hrafm-search. Thank you.")
+notes(s, "What works: the agents only write molecules, and physics decides which one wins. Leaving point charges "
+         "out of the simulation makes the score pick the true structure on every reference molecule. On meteorite "
+         "M1 the loop climbs to a score of 0.70 and proposes linked ring units like the published structure, though "
+         "none is an identification yet. Next we run longer searches with this score, test it on more candidates, "
+         "and hand the best cores to our team's hrafm-search. Thank you.")
 
 prs.core_properties.author = "Nishant Kumar, Ankit Bansal, Mikhail Petrov"
 prs.core_properties.title = "From AFM images to molecular structures"

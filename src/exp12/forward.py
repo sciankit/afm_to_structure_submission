@@ -60,7 +60,7 @@ def ring_sizes(smi: str) -> list[int]:
 
 
 class Forward:
-    def __init__(self, name: str, wall_k: float | None = None, df_outline: bool = False):
+    def __init__(self, name: str, wall_k: float | None = None, df_outline: bool = False, noq: bool = False):
         """wall_k: strength of the flattening wall in the MACE relaxation (eV/Å²). None keeps the 09 value (0.05).
         Set by patching the evaluator's prepare() in this process only; the 09 files are not changed. A run with
         another wall gets its own score cache (forward_wall<k>/). User, 17 Dec about 16:50: "set the wall"."""
@@ -94,6 +94,14 @@ class Forward:
             Q = P @ np.linalg.eigh(np.cov(P.T))[1]
             self.outline = dict(length_A=round(float(np.ptp(Q[:, 1])), 1), width_A=round(float(np.ptp(Q[:, 0])), 1),
                                 area_A2=int(round(m.sum() * self.meas.px ** 2)))
+        self.noq = noq
+        if noq:
+            # charges-off evaluator (user, 17 Dec about 20:06: "in the m1 run3 / Change the evaluator to this charge off
+            # evaluator"): ppafm without point-charge electrostatics for both the V0 and the V4 stacks, as in
+            # scripts/exp12_noq_test.py, with its own cache (<dir>_noq/)
+            self.s = self.ev.s = self.s.model_copy(update=dict(electrostatics=False))
+            self.fine = self.fine.model_copy(update=dict(electrostatics=False))
+            self.dir = self.out / (self.dir.name + "_noq")
         self.dir.mkdir(parents=True, exist_ok=True)
         self.index_file = self.dir / "index.json"
         self.index = json.load(open(self.index_file)) if self.index_file.exists() else {}

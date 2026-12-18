@@ -13,3 +13,25 @@ H2Pc C40H26 0.53515 191 s
 H2Pc C36H22N4 0.52311 263 s
 H2Pc C38H24N2 0.61907 262 s
 H2Pc C30H20N4 0.60808 229 s
+H2Pc C30H22N2 0.60605 180 s
+H2Pc C32H18N8 0.84195 58 s
+TOAT: n 5, truth rank V0 1, A1 5, A2 5, A3 4, A3c 5
+   g0c2   C18H12               V0 0.825  A1 1.54 Hz  A2 1.26 Hz (amp 0.72)  A3 0.570  A3c 0.612
+   g0c5   C12H6N6              V0 0.805  A1 1.61 Hz  A2 1.34 Hz (amp 0.72)  A3 0.604  A3c 0.649
+   g0c4   C18H12N4             V0 0.823  A1 1.48 Hz  A2 1.47 Hz (amp 0.93)  A3 0.614  A3c 0.615
+   g0c3   C21H9NO3       TRUTH V0 0.853  A1 1.73 Hz  A2 1.69 Hz (amp 1.24)  A3 0.630  A3c 0.669
+   g0c1   C18H9NO3             V0 0.797  A1 1.53 Hz  A2 1.52 Hz (amp 0.93)  A3 0.641  A3c 0.641
+TOAT-Cl-2Br: n 6, truth rank V0 1, A1 5, A2 6, A3 1, A3c 3
+   truth  C21H6Br2ClNO3  TRUTH V0 0.824  A1 1.91 Hz  A2 1.90 Hz (amp 0.89)  A3 0.722  A3c 0.752
+   g0c2   C18H6Br3NO3          V0 0.765  A1 1.79 Hz  A2 1.71 Hz (amp 0.75)  A3 0.725  A3c 0.727
+   g0c3   C18H9Br3             V0 0.728  A1 1.76 Hz  A2 1.68 Hz (amp 0.77)  A3 0.733  A3c 0.734
+   g0c1   C21H6Br3NO3          V0 0.799  A1 1.90 Hz  A2 1.89 Hz (amp 0.88)  A3 0.734  A3c 0.755
+   g0c4   C18H6Br6             V0 0.674  A1 2.61 Hz  A2 1.58 Hz (amp 0.47)  A3 0.763  A3c 0.873
+   g0c5   C12H3Br3N6           V0 0.691  A1 1.85 Hz  A2 1.77 Hz (amp 0.75)  A3 0.771  A3c 0.772
+H2Pc: n 6, truth rank V0 1, A1 1, A2 1, A3 1, A3c 1
+   truth  C32H18N8       TRUTH V0 0.842  A1 1.31 Hz  A2 1.29 Hz (amp 1.10)  A3 0.597  A3c 0.716
+   g0c3   C38H24N2             V0 0.619  A1 2.29 Hz  A2 2.09 Hz (amp 0.55)  A3 0.910  A3c 0.910
+   g0c4   C30H20N4             V0 0.608  A1 2.23 Hz  A2 2.16 Hz (amp 0.66)  A3 0.918  A3c 0.928
+   g0c5   C30H22N2             V0 0.606  A1 2.27 Hz  A2 2.16 Hz (amp 0.59)  A3 0.941  A3c 0.941
+   g0c1   C40H26               V0 0.535  A1 2.43 Hz  A2 2.25 Hz (amp 0.47)  A3 0.968  A3c 0.970
+   g0c2   C36H22N4             V0 0.523  A1 2.44 Hz  A2 2.26 Hz (amp 0.46)  A3 0.971  A3c 0.973

@@ -153,7 +153,7 @@ class Loop:
     def __init__(self, name: str, run: str, backend: str = "api", fake: dict | None = None,
                  wall_k: float | None = None, linked: bool = False, v3: bool = False,
                  model: str | None = None, cost_cap: float = COST_CAP, early_stop: bool = True,
-                 effort: str = "high"):
+                 effort: str = "high", noq: bool = False):
         self.name, self.backend, self.fake = name, backend, fake or {}
         self.cost_cap, self.early_stop, self.effort = cost_cap, early_stop, effort
         self.known = known_truth(name)            # None for a meteorite molecule
@@ -168,7 +168,8 @@ class Loop:
         self.wall_k, self.linked, self.v3 = wall_k, linked, v3
         self.dir = EXP / "runs" / name / run
         self.dir.mkdir(parents=True, exist_ok=True)
-        self.F = Forward(name, wall_k, df_outline=v3)
+        self.noq = noq
+        self.F = Forward(name, wall_k, df_outline=v3, noq=noq)
         m = self.F.meas
         self.px, self.planes, self.offs = m.px, m.planes, self.F.offs
         pf = self.px / fuse.UP
@@ -396,13 +397,35 @@ population has not covered yet (operator 'mutation'). Each child must be a new, 
             out += self.evaluate([ch], gen)
         return out
 
+    def rescore(self, old_dir: str, g_last: int) -> list[dict]:
+        """Evaluator switch on resume (charges off, user 17 Dec about 20:06): score every candidate again with the
+        current forward pass so old and new generations are ranked on one scale. The old scores are kept with the
+        suffix _<old forward dir>; the best history is rebuilt from the new scores."""
+        print(f"evaluator switch: {old_dir} -> {self.F.dir.name}, rescoring {len(self.pop)} candidates", flush=True)
+        for cid, r in sorted(self.pop.items(), key=lambda kv: (kv[1]["gen"], kv[0])):
+            t = time.time()
+            rec = self.F(r["smiles"])
+            if rec is None:
+                raise RuntimeError(f"rescore failed for {cid} {r['smiles']}")
+            r["scores_" + old_dir] = {k: r.get(k) for k in ("V0", "V4", "held_out", "iou")}
+            r.update(V0=rec["V0"]["score"], V4=rec["V4"]["score"], held_out=rec["V0"]["held_out"], iou=rec["iou"])
+            print(f"  {cid} V0 {r['scores_' + old_dir]['V0']:.4f} -> {r['V0']:.4f} ({time.time() - t:.0f} s)", flush=True)
+        self.log.append(dict(gen=g_last, evaluator_switch=dict(old=old_dir, new=self.F.dir.name,
+                                                               at=time.strftime("%Y-%m-%d %H:%M"))))
+        hist = []
+        for g in range(g_last + 1):
+            best = max((r for r in self.pop.values() if r["gen"] <= g), key=rank_key)
+            hist.append(dict(gen=g, id=best["id"], V0=best["V0"], smiles=best["smiles"], rescored=True))
+        self.save(dict(best_history=hist))
+        return hist
+
     def save(self, extra=None):
         json.dump(dict(molecule=self.name, cost_usd=round(self.cost, 4), population=self.pop, log=self.log,
                        model=self.model, cost_cap=self.cost_cap, early_stop=self.early_stop,
                        wall_k=self.wall_k, linked=self.linked, v3=self.v3, formula_filter=self.flt,
                        effort=self.effort, known=bool(self.known),
                        elements=self.known["elements"] if self.known else None,
-                       outline=self.F.outline, forward_dir=self.F.dir.name, **(extra or {})),
+                       outline=self.F.outline, forward_dir=self.F.dir.name, noq=self.noq, **(extra or {})),
                   open(self.dir / "run.json", "w"), indent=1, default=str)
 
     async def run(self, max_gen: int = MAX_GEN):
@@ -414,6 +437,8 @@ population has not covered yet (operator 'mutation'). Each child must be a new, 
             self.pop, self.log, self.cost = R["population"], R["log"], R["cost_usd"]
             best_hist = R.get("best_history", [])
             g_last = max(r["gen"] for r in self.pop.values())
+            if R.get("forward_dir", self.F.dir.name) != self.F.dir.name:
+                best_hist = self.rescore(R["forward_dir"], g_last)
             rev = self.dir / "claude" / f"g{g_last}_review.json"
             if rev.exists() and not any(r["gen"] == g_last + 1 for r in self.pop.values()):
                 L = json.load(open(rev))

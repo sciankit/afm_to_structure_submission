@@ -1,0 +1,446 @@
+{
+ "molecule": "TOAT-Cl-2Br",
+ "cost_usd": 1.0804,
+ "population": {
+  "g0c1": {
+   "id": "g0c1",
+   "gen": 0,
+   "smiles": "O=c1c2cc(Br)cc3c(=O)c4cc(Br)cc5c(=O)c6cc(Br)cc1c6n(c23)c45",
+   "formula": "C21H6Br3NO3",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": false,
+   "V0": 0.79913,
+   "V4": 0.80612,
+   "held_out": 0.5037,
+   "iou": 0.6516,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Carbonyl-bridged triarylamine (tribromo-CTA). Central N gives the dim hub. The three benzene loops have centres about 2.8 \u00c5 from the centre. Br para to N falls on the ring axes about 6.1 \u00c5 out, matching the three bright corner lobes. The C=O bridges form the corner-to-corner perimeter ridges, with O causing the mid-edge bulges.",
+   "seconds": 43.6,
+   "comparison": {
+    "summary": "The candidate reproduces the overall triangular outline and the three bright corner lobes (A1/C1 corners and B3), so the Br-substituted three-fold core is broadly right. The centre and the ring edges disagree: the simulated N-centred core is too bright, the outer carbonyl-ring edges are not seen in the measurement, and the measured bottom arm is brighter than its C3-symmetric partners.",
+    "mismatches": [
+     {
+      "region": "B2",
+      "kind": "other",
+      "evidence": "At the closest height the simulated centre is a large bright blob, while the measured centre is darker with resolved ring hollows. The difference map is strongly blue across B2, B2 has the lowest ncc (0.43), and the simulation has 11.7 \u00c5 of extra ridge there.",
+      "change": "The measured core is flatter or lower than the simulated one. Keep the three-fold core planar, with no pyramidal or raised central N geometry. Alternatively, test an all-carbon or more open central linkage (e.g. a central ring rather than a single N joining three rings) so the centre shows ring hollows instead of one bright point.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A2",
+      "kind": "ring shape",
+      "evidence": "The simulation draws a bright ring edge along the lower-left outer ring, including the C=O side (6.6 \u00c5 extra ridge, 2.1 \u00c5 missing). The measurement shows only a broad dark halo there with almost no ridge.",
+      "change": "Revise the lower-left bridging ring. Check whether the carbonyl O sits on that outer edge, or whether the outer ring there is not a six-membered ketone bridge (e.g. a smaller or open bridge). Better still, move the C=O so it does not sit on the outer rim.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "ring shape",
+      "evidence": "The same pattern appears on the lower-right edge: 4.4 \u00c5 of extra simulated ridge against 1.9 \u00c5 measured, and the measured outer edge is a dark band rather than a resolved ring edge.",
+      "change": "Apply the same revision to the lower-right carbonyl bridge as to A2. If the true molecule has fewer outer rings or different bridges on these two sides, remove or reshape them.",
+      "confidence": 0.35
+     },
+     {
+      "region": "B3",
+      "kind": "position",
+      "evidence": "There is a red streak from lower B2 into B3, and the corner lobe is red on its inner side but blue beyond the Br. The measured bottom arm is a bright, vertically elongated feature closer to the core than the simulated C\u2013Br lobe, and it is brighter than the other arms (overall footprint overlap 0.66).",
+      "change": "Shorten the bottom substituent or bring it closer to the core (e.g. Cl instead of Br, or a halogen on the adjacent ring carbon). Also allow the bottom arm to differ from the other two (break the C3 symmetry), since it appears raised or brighter.",
+      "confidence": 0.35
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "Red blobs at the inner side of the upper-left corner lobe, and likewise in C1. The measured halogen lobes are brighter and sit slightly inward and higher relative to the ring than in the simulation.",
+      "change": "Shift the upper corner substituents one position toward the core (ortho rather than para to the bridge), or use a smaller halogen. This would make the lobes lie closer to the ring edge.",
+      "confidence": 0.3
+     },
+     {
+      "region": "B1",
+      "kind": "heteroatom",
+      "evidence": "There is a blue streak along the top of B1 where the candidate has the top carbonyl O. The ridge mismatch there is 4.6 \u00c5 missing and 6.2 \u00c5 extra, with the measured top-ring ridges offset from the simulated ones.",
+      "change": "Move or remove the top C=O oxygen, e.g. place the carbonyl on the inner bridge position or replace it with a CH/CH2 bridge, so the top edge is less pronounced.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.543,
+    "ridge_precision": 0.406,
+    "measured_ridge_A": 41.5,
+    "simulated_ridge_A": 59.8
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.75898,
+    "V4": 0.7526,
+    "held_out": 0.3843,
+    "iou": 0.6569
+   }
+  },
+  "g0c2": {
+   "id": "g0c2",
+   "gen": 0,
+   "smiles": "Brc1cc2c3c(c1)Oc1cc(Br)cc4c1N3c1c(cc(Br)cc1O4)O2",
+   "formula": "C18H6Br3NO3",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": false,
+   "V0": 0.76543,
+   "V4": 0.77386,
+   "held_out": 0.4428,
+   "iou": 0.6265,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Same N-centred triangulene layout but with ether-O bridges. Same three ring loops and Br corner lobes on the ring axes. Perimeter ridges are shorter and edges flatter, with no carbonyl protrusion.",
+   "seconds": 37.0,
+   "comparison": {
+    "summary": "The candidate gets the overall triangular C3 outline and the three bright corner lobes, which fit Br at the vertices. The core is a poor match: the simulation is brightest at the central N, while the measurement shows darker ring hollows there and bright ridges running from the centre to the lower and upper-left corners (B2 ncc 0.26, ridge recall 0.48).",
+    "mismatches": [
+     {
+      "region": "B2",
+      "kind": "heteroatom",
+      "evidence": "The simulated closest plane has a bright mound centred on the N atom, where the difference map shows its strongest blue. The measured centre is comparatively dark, with small ring hollows around it. The ridge table reports 7.1 \u00c5 missing and 11.1 \u00c5 extra, with ncc 0.26.",
+      "change": "Replace the central amine N with an atom that does not give a bright central maximum. Try the boron-centred or the sp2-carbon (triangulenium) analogue of the trioxa-bridged triangulene. If that still fails, test a core with a true central ring instead of a single three-ring junction atom.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B3",
+      "kind": "ring shape",
+      "evidence": "The measurement shows a bright, nearly continuous vertical stem from the bottom lobe up into B2, which appears red in the difference map. The candidate puts the centre of the fused bottom benzene ring (~593,245) there, so its simulation shows a dark hollow with a loop around it. B3 has 3.1 \u00c5 extra simulated ridge.",
+      "change": "Revise the lower arm so a single bond or short linker runs along the B3 axis instead of a fused ring with its hollow on the axis. One option is the bottom aryl attached by a single C\u2013C bond, possibly slightly tilted. Another is moving the lower ring's centre off the axis.",
+      "confidence": 0.35
+     },
+     {
+      "region": "A2",
+      "kind": "position",
+      "evidence": "A red diagonal ridge in the difference map runs from the upper-left lobe toward the centre, through the left O-bridge region (~A2/B2 border). The simulation instead has extra ridges in A1 (4.0 \u00c5) and A2 (4.6 \u00c5) from the O-bridged six-membered ring loop.",
+      "change": "Move or remove the left O bridge. The measurement fits a straight bond-like ridge from the corner toward the centre better than a closed oxazine ring on this side. Test the bridge as a direct C\u2013C bond (five-membered ring) or move the O one bond further out.",
+      "confidence": 0.3
+     },
+     {
+      "region": "B1",
+      "kind": "ring shape",
+      "evidence": "The measurement shows a continuous bright top bar connecting the left and right lobes, with a dark notch above it. The simulation breaks this into ring loops around the top O bridge. B1 has 5.0 \u00c5 missing and 5.1 \u00c5 extra ridge, and there is blue near the top O position.",
+      "change": "Change the top O-bridged ring so the top edge is one straight bonded bar. For example, swap the bridging O for a direct bond or a CH2 group, or shift the ring fusion so no ring centre sits on the top edge.",
+      "confidence": 0.3
+     },
+     {
+      "region": "C2",
+      "kind": "extra ring",
+      "evidence": "The simulation draws a ring loop at the right-lower O bridge (3.5 \u00c5 extra ridge, blue in the difference map). The measurement has only 1.6 \u00c5 of ridge there and is mostly dark next to the right lobe.",
+      "change": "Remove or open the right-lower O-bridged ring, giving that edge a bay or notch instead of a closed six-membered ring. This would match a measured core that is less fully bridged than the candidate's three O bridges.",
+      "confidence": 0.25
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "Measured corner lobes are sharper and brighter exactly at the Br positions (red at all three). The simulated lobes have a broader halo just outside them (blue arcs in A1, C1/C2 and below B3). The upper-left lobe is also elongated toward B1 in the measurement.",
+      "change": "Keep the halogens at the three vertices but check the upper-left substituent. An elongated lobe may mean a slightly longer or tilted group, or a Br bonded at a different angle on that ring. Try moving the A1 Br one position toward B1.",
+      "confidence": 0.2
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.479,
+    "ridge_precision": 0.38,
+    "measured_ridge_A": 41.5,
+    "simulated_ridge_A": 53.8
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.72039,
+    "V4": 0.71623,
+    "held_out": 0.3391,
+    "iou": 0.6288
+   }
+  },
+  "g0c3": {
+   "id": "g0c3",
+   "gen": 0,
+   "smiles": "Brc1ccc2c(c1)c1ccc(Br)cc1c1ccc(Br)cc21",
+   "formula": "C18H9Br3",
+   "rings": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": false,
+   "V0": 0.72836,
+   "V4": 0.75245,
+   "held_out": 0.5831,
+   "iou": 0.5903,
+   "operator": "seed",
+   "parents": [],
+   "reason": "2,6,10-Tribromotriphenylene. The central benzene replaces the N hub, and the three outer rings sit about 2.4 \u00c5 out and about 4.2 \u00c5 apart, as in the loops seen. Single Br slightly off-axis at each corner gives the bright lobes. Bay CH regions make up the edges.",
+   "seconds": 40.4,
+   "comparison": {
+    "summary": "Tribromotriphenylene matches the overall three-fold layout, with bright end lobes at A1, C1 and B3 (score 0.69). However, it is too compact and too dense in the centre (footprint overlap 0.59, ridge recall 0.45). The measurement looks more like a central ring carrying three brighter, fuzzier arms joined by single bonds than a fully fused triphenylene core.",
+    "mismatches": [
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The measured centre shows one ring with a clearly dark hole. Around it the arms are separate bright, fuzzy loops that look raised or twisted, not flat rings sharing edges. The candidate's fused triphenylene core simulates as a dense bright cluster, which appears blue (simulated brighter) across B2/C2. B2 also has 5.8 \u00c5 of measured ridge with no simulated match and 6.1 \u00c5 of extra simulated ridge.",
+      "change": "Replace the fused triphenylene with a central benzene carrying three single-bonded 4-bromophenyl arms, i.e. 1,3,5-tris(4-bromophenyl)benzene, Brc1ccc(cc1)-c1cc(cc(c1)-c1ccc(Br)cc1)-c1ccc(Br)cc1.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A1",
+      "kind": "position",
+      "evidence": "The measured upper-left arm ends in a large bright lobe that is stronger than the simulation and sits further out than the candidate's Br atom (strong red in the difference map). The arm also looks brighter and less sharp at the closest heights, as expected for a twisted ring joined by a single bond.",
+      "change": "Move the outer ring outward on a single bond (ring centres about 4.3 \u00c5 apart instead of about 2.5 \u00c5), so the para-Br sits about 1.5-2 \u00c5 further from the centre.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C1",
+      "kind": "position",
+      "evidence": "The upper-right end lobe shows the same pattern: red in the difference map, measured brighter and further out than the simulated Br. The measured ridge (5.3 \u00c5) is only partly matched (2.2 \u00c5 missing, 2.9 \u00c5 extra).",
+      "change": "Use a single-bonded bromophenyl arm here as well, so the Br lands at the measured lobe position.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B3",
+      "kind": "position",
+      "evidence": "The measured lower arm is a long bright stalk from the centre down to an end lobe in B3, with 1.4 \u00c5 of ridge missing. The difference map is strongly red at B3, while the simulated lower ring and Br sit closer to the centre.",
+      "change": "Extend the lower arm with a connecting single bond, so the phenyl ring plus Br reaches the B3 lobe.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B1",
+      "kind": "ring shape",
+      "evidence": "B1 has 12.1 \u00c5 of measured ridge, of which 8.4 \u00c5 is unmatched. The measured ridges trace the upper edges of separate arm-ring loops and a gap between them. The candidate's fused rings put their edges elsewhere, giving a blue patch at the top centre.",
+      "change": "Use separate, single-bond-linked upper arm rings so the ridges run along their outer edges rather than along shared fused edges.",
+      "confidence": 0.35
+     },
+     {
+      "region": "A2",
+      "kind": "ring shape",
+      "evidence": "A2 has 2.3 \u00c5 of measured ridge that is entirely missing in the simulation, and a red patch at the left flank of the core. Just below it, at the A2/A3 border, a blue patch shows where the candidate's fused lower-left ring is simulated but not seen.",
+      "change": "Remove the fused lower-left ring position. With a single central ring, the left flank holds only the C\u2013C link to the upper-left arm, which fits the measured ridge.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.45,
+    "ridge_precision": 0.467,
+    "measured_ridge_A": 41.5,
+    "simulated_ridge_A": 36.0
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.69008,
+    "V4": 0.71375,
+    "held_out": 0.5773,
+    "iou": 0.5941
+   }
+  },
+  "g0c4": {
+   "id": "g0c4",
+   "gen": 0,
+   "smiles": "Brc1cc2c3cc(Br)c(Br)cc3c3cc(Br)c(Br)cc3c2cc1Br",
+   "formula": "C18H6Br6",
+   "rings": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": false,
+   "V0": 0.67435,
+   "V4": 0.67126,
+   "held_out": 0.4294,
+   "iou": 0.6185,
+   "operator": "seed",
+   "parents": [],
+   "reason": "2,3,6,7,10,11-Hexabromotriphenylene. Same three-ring hub, but each corner carries a Br pair about 3.2 \u00c5 apart, which would merge into the broad bright corner patches (e.g. the wide top-left lobe). This gives a larger outline closer to the measured size.",
+   "seconds": 37.4,
+   "comparison": {
+    "summary": "The candidate gets the overall three-armed triangle right, but the arms look wrong: each measured arm ends in one bright on-axis blob and appears raised and blurred, while the fused hexabromotriphenylene puts two off-axis Br per corner and a dense flat core. The fit in B2 is poor (ncc 0.43), and ridge recall and precision are both about 0.4\u20130.5.",
+    "mismatches": [
+     {
+      "region": "B3",
+      "kind": "side group",
+      "evidence": "Measured bottom arm ends in a single compact bright blob centred on the arm axis (strong red in the difference map at B3). The candidate places two Br side by side on the outer ring here (atoms at about x=557 and x=615), giving a wider two-lobed corner. The same pattern holds at the A1 and C1 tips.",
+      "change": "Use one bromine per arm at the para (on-axis) tip of each outer ring instead of 2,3-dibromo pairs, e.g. three 4-bromophenyl arms (Br3 total instead of Br6).",
+      "confidence": 0.55
+     },
+     {
+      "region": "A1",
+      "kind": "ring shape",
+      "evidence": "At the closest heights the upper-left and upper-right arms are very bright and blurred, as expected for raised or twisted rings, while the centre is sharper and darker. The candidate's outer rings are fused flat into the triphenylene core, so the simulation shows sharp, flat hexagons there. The difference map is red at the A1 and C1 lobes.",
+      "change": "Join the outer rings to the central ring by single C\u2013C bonds (1,3,5-triphenylbenzene skeleton, ring centres about 4.3 \u00c5 apart) instead of fusing them; i.e. try 1,3,5-tris(4-bromophenyl)benzene, Brc1ccc(cc1)-c1cc(cc(c1)-c1ccc(Br)cc1)-c1ccc(Br)cc1.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "In B2 the simulation shows three bright inner blobs plus a bright central ring (deep blue in the difference map; closest_plane_ncc 0.43; 8.3 \u00c5 extra and 6.6 \u00c5 missing ridge). The measured centre is a single darker ring with gaps toward the arms rather than a compact fused triphenylene core.",
+      "change": "Make the central benzene stand alone, linked to its neighbours only by single bonds, so a gap (one ~1.5 \u00c5 ridge) separates its loop from each arm ring.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C1",
+      "kind": "size",
+      "evidence": "The candidate's corner rings with two Br each are broader than the measured arm (4.6 \u00c5 extra ridge in C1 and 5.0 \u00c5 in A1; footprint overlap only 0.62). The measured arms are narrower and more elongated along the arm direction.",
+      "change": "Narrow each arm to a single para-substituted ring with one terminal Br on the axis; this lengthens the arm and slims the corners.",
+      "confidence": 0.4
+     },
+     {
+      "region": "B1",
+      "kind": "other",
+      "evidence": "B1 has 8.6 \u00c5 of measured ridge with no simulated counterpart, including a spur running upward between the two upper arms and a ridge connecting them across the top. The candidate has only C\u2013H edges there.",
+      "change": "Check for an extra feature between the upper arms; it is probably explained by the twisted, bright arms of a single-bond-linked triphenylbenzene rather than an additional group. Do not add atoms unless the revised core still leaves this ridge unexplained.",
+      "confidence": 0.25
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.498,
+    "ridge_precision": 0.402,
+    "measured_ridge_A": 41.5,
+    "simulated_ridge_A": 52.5
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.66906,
+    "V4": 0.67578,
+    "held_out": 0.4838,
+    "iou": 0.6223
+   }
+  },
+  "g0c5": {
+   "id": "g0c5",
+   "gen": 0,
+   "smiles": "Brc1cnc2c(n1)c1ncc(Br)nc1c1ncc(Br)nc21",
+   "formula": "C12H3Br3N6",
+   "rings": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": false,
+   "V0": 0.69055,
+   "V4": 0.71207,
+   "held_out": 0.5234,
+   "iou": 0.5494,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Tribromo-hexaazatriphenylene (HAT). Triphenylene-like three-ring hub with pyrazine N lining the edges and bays, which changes edge contrast. Br at one position per outer ring gives the three bright corner lobes. It is a smaller, N-rich alternative to the CTA and triphenylene cores.",
+   "seconds": 37.9,
+   "comparison": {
+    "summary": "The candidate gets the C3 triangle with three bright Br-like corners roughly right, but it is too small and too compact. Its fused pyrazine arms put the corner atoms about 6 \u00c5 from the centre, while the measured lobes sit about 7.3 \u00c5 out on narrow, bright, bar-like arms, which suggests rings joined to a central ring by single bonds (footprint overlap 0.55).",
+    "mismatches": [
+     {
+      "region": "B3",
+      "kind": "size",
+      "evidence": "Measured corner lobes (A1, C1, B3) are about 7.2-7.4 \u00c5 from the core centre and about 12 \u00c5 apart. The candidate's Br are about 6.0 \u00c5 from the centre and about 10 \u00c5 apart. The bottom measured lobe sits about 1.5 \u00c5 below the candidate Br. The difference map is red at all three corners, and footprint overlap is only 0.55.",
+      "change": "Lengthen each arm by about 1.3-1.5 \u00c5. For example, attach each Br-bearing ring to the core through a C-C single bond (a 4-bromophenyl or 5-bromo-azinyl arm on a central ring) instead of fusing it, so each Br sits about 7.5 \u00c5 from the centre.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B1",
+      "kind": "ring shape",
+      "evidence": "In B1, 8.0 \u00c5 of measured ridge has no simulated match. The measured ridge map shows a separate box-shaped loop at upper-left B1 whose centre is about 3.8 \u00c5 from the B2 core loop, more than the 2.4-2.9 \u00c5 expected for fused rings. A long straight ridge also runs along the top to C1. The candidate's fused upper pyrazines do not reproduce this.",
+      "change": "Replace the fused upper-left arm with a ring linked to the core by a single bond, so its loop sits about 4.3 \u00c5 from the core centre with a short connecting ridge.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "position",
+      "evidence": "Strong blue in C2: the candidate's upper-right ring atoms extend down into C2, where the measurement is dark. The measured right arm is a narrow bright bar running toward upper C1 at about 30\u00b0 above horizontal.",
+      "change": "Make the right arm a single-bonded (likely twisted) ring pointing toward upper C1, removing the fused-ring width that protrudes into C2.",
+      "confidence": 0.4
+     },
+     {
+      "region": "A2",
+      "kind": "ring shape",
+      "evidence": "Blue at the A2/B2 border: the candidate places the left edge of the lower fused pyrazine ring there, but the measurement shows only a narrow bright stem running from the core down to B3. This stem is brighter and blurrier than the core, typical of a twisted ring.",
+      "change": "Make the bottom arm a ring attached by a single bond (twisted, so it images as a narrow bar) instead of a flat fused ring.",
+      "confidence": 0.4
+     },
+     {
+      "region": "B2",
+      "kind": "other",
+      "evidence": "Blue in the B2 core: the simulated HAT core of three fused rings is brighter and denser than the measurement. The measurement shows a single loop with a dark centre, separated from the arms. B2 ncc is 0.61, with 5.0 \u00c5 of ridge missing and 5.0 \u00c5 extra.",
+      "change": "Use a single central six-membered ring (benzene or triazine) bearing three single-bonded aryl arms, rather than the fused hexaazatriphenylene core; drop the fused pyrazine N atoms from the core.",
+      "confidence": 0.35
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "Red at the A1 and C1 lobes: the measured terminal lobes are brighter and elongated along the arm axis compared with the simulated Br. This fits a terminal atom on a raised or twisted arm rather than one in the flat plane.",
+      "change": "Keep the Br at the arm ends but place them on non-fused, slightly twisted aryl rings so they sit higher. If the lobes remain too large, test a bulkier terminal group.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.502,
+    "ridge_precision": 0.558,
+    "measured_ridge_A": 41.5,
+    "simulated_ridge_A": 34.7
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.73569,
+    "V4": 0.77265,
+    "held_out": 0.3616,
+    "iou": 0.5477
+   }
+  }
+ },
+ "log": [],
+ "model": "claude-opus-5-5",
+ "cost_cap": 8.0,
+ "early_stop": false,
+ "wall_k": 0.2,
+ "linked": false,
+ "v3": true,
+ "formula_filter": {
+  "c_min": 14,
+  "c_max": 200,
+  "n_max": 2,
+  "o_max": 3,
+  "dbe_per_c": 0.4
+ },
+ "effort": "xhigh",
+ "known": true,
+ "elements": [
+  "C",
+  "H",
+  "Br",
+  "Cl",
+  "N",
+  "O"
+ ],
+ "outline": {
+  "length_A": 15.3,
+  "width_A": 14.6,
+  "area_A2": 156
+ },
+ "forward_dir": "forward_wall0.2_dfoutline_noq",
+ "best_history": [
+  {
+   "gen": 0,
+   "id": "g0c1",
+   "V0": 0.79913,
+   "smiles": "O=c1c2cc(Br)cc3c(=O)c4cc(Br)cc5c(=O)c6cc(Br)cc1c6n(c23)c45",
+   "rescored": true
+  }
+ ],
+ "stop": "max generations",
+ "minutes": 8.9,
+ "noq": true,
+ "note": "copy of xhigh1 rescored with the charges-off evaluator"
+}

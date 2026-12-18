@@ -1,0 +1,94 @@
+{
+ "molecule": "TOAT",
+ "run": "xhigh1_noq",
+ "cost_usd": 1.023,
+ "n_candidates": 5,
+ "n_agent_calls": 6,
+ "stop": "max generations",
+ "minutes": 6.4,
+ "leakage_hits": [],
+ "paper_smiles_checked": 0,
+ "top5": [
+  {
+   "id": "g0c3",
+   "V0": 0.8533,
+   "V4": 0.84045,
+   "held_out": 0.0961,
+   "iou": 0.7437,
+   "on_list": false,
+   "formula": "C21H9NO3",
+   "smiles": "O=c1c2cccc3c(=O)c4cccc5c(=O)c6cccc1c6n(c23)c45",
+   "operator": "seed"
+  },
+  {
+   "id": "g0c2",
+   "V0": 0.82531,
+   "V4": 0.82559,
+   "held_out": 0.662,
+   "iou": 0.7459,
+   "on_list": false,
+   "formula": "C18H12",
+   "smiles": "c1ccc2c(c1)c1ccccc1c1ccccc21",
+   "operator": "seed"
+  },
+  {
+   "id": "g0c4",
+   "V0": 0.82293,
+   "V4": 0.80905,
+   "held_out": 0.3782,
+   "iou": 0.7527,
+   "on_list": false,
+   "formula": "C18H12N4",
+   "smiles": "c1cc2c3c(c1)Nc1cccc4c1N3c1c(cccc1N4)N2",
+   "operator": "seed"
+  },
+  {
+   "id": "g0c5",
+   "V0": 0.80531,
+   "V4": 0.8015,
+   "held_out": 0.4798,
+   "iou": 0.6865,
+   "on_list": false,
+   "formula": "C12H6N6",
+   "smiles": "c1cnc2c(n1)c1nccnc1c1nccnc21",
+   "operator": "seed"
+  },
+  {
+   "id": "g0c1",
+   "V0": 0.79741,
+   "V4": 0.77654,
+   "held_out": 0.2933,
+   "iou": 0.7348,
+   "on_list": false,
+   "formula": "C18H9NO3",
+   "smiles": "c1cc2c3c(c1)Oc1cccc4c1N3c1c(cccc1O4)O2",
+   "operator": "seed"
+  }
+ ],
+ "truth": {
+  "V0": 0.8533,
+  "V4": 0.84045,
+  "iou": 0.7437,
+  "formula": "C21H9NO3",
+  "smiles": "O=c1c2cccc3c(=O)c4cccc5c(=O)c6cccc1c6n(c23)c45"
+ },
+ "truth_found": [
+  "g0c3"
+ ],
+ "truth_rank": 1,
+ "n_ranked": 5,
+ "best_tanimoto": 1.0,
+ "max_tanimoto": [
+  "g0c3",
+  1.0
+ ],
+ "best_minus_truth_V0": 0.0,
+ "verdict": "found",
+ "known_leakage_hits": [],
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O"
+ ]
+}

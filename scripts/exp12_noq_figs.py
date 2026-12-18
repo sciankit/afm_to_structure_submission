@@ -6,6 +6,7 @@ Reads the forward caches with and without electrostatics (processing/<name>/forw
 for the generation-0 pools plus the truth. Writes to experiments/12_ridge_agent_loop/score_tests/:
   noq_slope.png   V0 of every candidate with charges on and off; truth in colour, decoys grey
   noq_planes.png  TOAT: measured planes and the truth simulated with and without charges, high-passed as the score sees them
+  noq_planes_<name>.png  the same for TOAT-Cl-2Br and H2Pc
 Candidates not yet in the charges-off cache (the test may still be running) are left out.
 """
 from __future__ import annotations
@@ -78,15 +79,14 @@ def slope(P):
         a.set_xticks([0, 1]); a.set_xticklabels(["charges on", "charges off"])
         a.set_xlim(-0.45, 1.55); a.set_title(n, fontsize=7.5)
     ax[0][0].set_ylabel("Score (V0)")
-    ax[0][0].set_ylim(0.6, 0.9); ax[0][0].set_yticks([0.6, 0.7, 0.8, 0.9])
+    ax[0][0].set_ylim(0.5, 0.9); ax[0][0].set_yticks([0.5, 0.6, 0.7, 0.8, 0.9])
     fig.tight_layout(w_pad=1.0)
     fig.savefig(OUT / "noq_slope.png"); plt.close(fig)
     return names
 
 
-def planes_fig():
+def planes_fig(name="TOAT"):
     from afm2struct.score import highpass
-    name = "TOAT"
     truth = canon((INPUT / "known" / name / "ground_truth" / "truth.smi").read_text().split()[0])
     px = json.load(open(PROC / name / "ingest/info.json"))["px_A"]
     meas = np.load(PROC / name / "ingest/planes.npz")["planes"]
@@ -111,13 +111,15 @@ def planes_fig():
                 a.set_title(f"+{offs[j]:.1f} Å", fontsize=7)
         ax[i, 0].set_ylabel(lab, fontsize=7)
     fig.tight_layout(h_pad=0.4, w_pad=0.2)
-    fig.savefig(OUT / "noq_planes.png"); plt.close(fig)
+    fig.savefig(OUT / ("noq_planes.png" if name == "TOAT" else f"noq_planes_{name}.png")); plt.close(fig)
 
 
 def main():
     P = pools()
     names = slope(P)
-    planes_fig()
+    for n in P:
+        if P[n]["complete"]:
+            planes_fig(n)
     summ = {n: dict(n_scored=len(P[n]["rows"]), n_pool=P[n]["n_pool"], complete=P[n]["complete"],
                     truth_rank_on=rank(P[n]["rows"], "on"), truth_rank_off=rank(P[n]["rows"], "off"),
                     rows=[{k: r[k] for k in ("formula", "truth", "on", "off", "pp_on", "pp_off")} for r in P[n]["rows"]])

@@ -474,7 +474,7 @@ def known_check(name, R, logs, ranked, key):
     from exp12.forward import Forward
     from exp12.loop import known_truth
     T = known_truth(name)
-    F = Forward(name, R["wall_k"], df_outline=R["v3"])
+    F = Forward(name, R["wall_k"], df_outline=R["v3"], noq=R.get("noq", False))   # same evaluator as the run
     rec = F(T["smiles"])
     tr = dict(V0=rec["V0"]["score"], V4=rec["V4"]["score"], iou=rec["iou"], formula=rec["formula"], smiles=rec["smiles"])
     tkey = key(tr)
@@ -522,7 +522,7 @@ def main():
         L = Loop(a.name, run, wall_k=float(wall) if wall else None, linked=os.environ.get("EXP12_LINKED") == "1",
                  v3=os.environ.get("EXP12_V3") == "1", model=os.environ.get("EXP12_MODEL"),
                  cost_cap=float(os.environ.get("EXP12_CAP", "10")), early_stop=os.environ.get("EXP12_NOSTOP") != "1",
-                 effort=os.environ.get("EXP12_EFFORT", "high"))
+                 effort=os.environ.get("EXP12_EFFORT", "high"), noq=os.environ.get("EXP12_NOQ") == "1")
         hist, stop = asyncio.run(L.run(max_gen=int(os.environ.get("EXP12_MAXGEN", "10"))))
         print("stop:", stop, "cost $", round(L.cost, 2))
         for h in hist:

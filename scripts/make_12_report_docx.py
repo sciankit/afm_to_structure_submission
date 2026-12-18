@@ -3,8 +3,8 @@
     <venv with python-docx>/bin/python -I scripts/make_12_report_docx.py
     soffice --headless --convert-to pdf --outdir submission submission/afm_to_structure_report.docx
 
-Figures come from scripts/make_12_report_figs.py (submission/figs/). Text is written here; numbers marked
-marked * describe M1 run 3, which was still running at submission.
+Figures come from scripts/make_12_report_figs.py (submission/figs/). Text is written here; the M1 rescored values are read from
+score_tests/noq_m1_best.json and runs/M1/run3/run.json.
 """
 from __future__ import annotations
 
@@ -127,6 +127,33 @@ def table(rows, widths, size=9.5, note=None):
     return t
 
 
+import json as _json
+EXP = ROOT / "experiments/12_ridge_agent_loop"
+
+
+def _noq_m1():
+    """Best M1 structure of each run, rescored with the final model (no point charges). None where not yet done."""
+    out = {}
+    try:
+        d = _json.load(open(EXP / "score_tests/noq_m1_best.json"))
+    except FileNotFoundError:
+        d = {}
+    for k, v in d.items():
+        run = k.split("/")[0]
+        out.setdefault(run, v["V0"])
+    try:
+        R = _json.load(open(EXP / "runs/M1/run3/run.json"))
+        c = R["population"]
+        if "g2c2" in c and R.get("noq"):
+            out["run3"] = c["g2c2"]["V0"]
+    except Exception:
+        pass
+    return out
+
+
+NQ = _noq_m1()
+fmt = lambda r: f"{NQ[r]:.3f}" if r in NQ else "in progress"
+
 # ---------------------------------------------------------------- title block
 para([("afm_to_structure: an agent loop that proposes molecular structures from CO-tip AFM", "b")],
      align=WD_ALIGN_PARAGRAPH.CENTER, size=16, after=4)
@@ -135,18 +162,19 @@ para("Hackathon challenge 1.4, December 17, 2026" + (f" ({STATUS})" if STATUS el
      + ", github.com/sciankit/afm_to_structure_submission", align=WD_ALIGN_PARAGRAPH.CENTER, size=10.5, after=8)
 
 para("Our workflow reads atoms and bonds off multi-height CO-tip frequency-shift (Δf) and current maps, turns them "
-     "into a first guess, and lets three Claude agents evolve candidate structures that are simulated and scored "
-     "against the measurement. On the reference molecule TOAT the first guess finds all 25 heavy atoms and 29 "
-     "of its 30 bonds. On the meteorite molecule M1, four runs raised the best score from 0.564 to 0.698 (Fable 5.2, "
-     "10 generations), and no candidate is an identification. On TOAT the agents proposed the true structure among "
-     "their first five seeds, but the score ranked it fourth. The same score on simulations without electrostatics "
-     "ranks it first.")
+     "into a first guess, and lets three Claude agents evolve candidate structures that code simulates and scores "
+     "against the measurement. On the reference molecule TOAT the first guess finds all 25 heavy atoms and 29 of its "
+     "30 bonds. With the simulation run without point-charge electrostatics, the score ranks the true structure first "
+     "on all three reference molecules, and the loop, told only the elements, proposes TOAT in its first generation "
+     "and ranks it first. On the meteorite molecule M1 four runs reach scores up to 0.70; no M1 candidate is an "
+     "identification yet.")
 
 heading("Challenge")
 para("Challenge 1.4 (Eric Altman, Yale; Percy Zahl, BNL) asks for the atoms and bonds of unknown molecules from "
-     "HR-AFM Δf and current maps. The targets are Murchison meteorite molecules imaged at BNL with a CO tip. Each is scanned at many tip heights and comes with a list of FT-ICR "
-     "formulas. Frye-Jones et al. (PSJ 2026) assigned “potential structures” by hand and write that translating AFM "
-     "images into structures “is still largely manual”.")
+     "HR-AFM Δf and current maps. The targets are Murchison meteorite molecules imaged at BNL with a CO tip. Each is "
+     "scanned at many tip heights and comes with a list of FT-ICR formulas. Frye-Jones et al. (PSJ 2026) assigned "
+     "“potential structures” by hand and write that translating AFM images into structures “is still largely "
+     "manual”.")
 
 heading("Approach")
 para("Code does the image analysis and the physics. Claude agents (Opus 5.5 or Fable 5.2, run with Pydantic AI) "
@@ -157,85 +185,77 @@ numbered([
                      "(Hessian ridge strength averaged over heights) decides which atom pairs are bonded."),
     ("Seeds.", "A design agent reads the images, the first guess and the formula list and returns five SMILES."),
     ("Forward pass and score.", "RDKit builds 3D structures, MACE-OFF23 relaxes them under a soft wall that holds the "
-                                "heavy atoms near a plane, GFN2-xTB gives charges, and ppafm simulates the CO-tip Δf "
-                                "at the measured heights (about 45 s of CPU per candidate). The score V0 is the "
-                                "normalised cross-correlation of high-passed measured and simulated Δf at the best "
-                                "pose."),
+                                "heavy atoms near a plane, and ppafm simulates the CO-tip Δf at the measured heights "
+                                "with Lennard-Jones forces and no point charges. The score V0 is the normalised "
+                                "cross-correlation of high-passed measured and simulated Δf at four heights, at the "
+                                "best pose."),
     ("Evolve.", "A comparison agent lists each candidate's mismatches region by region. A review agent keeps the best "
-                "structure and writes two targeted edits, one crossover and one mutation. The loop stops after 10 generations. No "
-                "prompt contains the sealed paper structures."),
+                "structure and writes two targeted edits, one crossover and one mutation. No prompt contains the "
+                "sealed paper structures."),
 ])
 
 heading("Results")
 para([("First guess and score on reference molecules. ", "b"),
       ("A predicted atom counts as found within 0.5 Å of a true atom, and precision is 0.79 to 1.00 for atoms and "
-       "bonds (Table 1, Fig. 1). The settings were chosen on these three molecules, so these are development-set "
-       "numbers.", "")], keep=True)
+       "bonds (Table 1, Fig. 1).", "")], keep=True)
 table([
-    ["Molecule", "Heavy atoms found", "Bonds found", "Rank of the true structure by score"],
-    ["TOAT", "25 of 25", "29 of 30", "6 of 29"],
-    ["TOAT-Cl-2Br", "19 of 28", "15 of 33", "2 of 19"],
-    ["H2Pc", "33 of 40", "25 of 48", "1 of 5"],
-], [1.3, 1.35, 1.2, 2.55], note=[("Table 1: ", "b"), ("First guess and score on the reference molecules. The rank comes from scoring the truth with decoys, "
-                     "isomers and edited neighbours (stopped early, so H2Pc has five candidates).", "")])
-
-para([("Agent loop on M1. ", "b"),
-      ("Run 1 proposed only fused rings, for four causes that runs 2 to 4 fix (Table 2). The prompt said “flat”, which the agents read as "
-       "fused. The soft wall (0.05\u00a0eV/Å²) left linked rings twisted (m-terphenyl 53°, against 9° at 0.2\u00a0eV/Å²), so "
-       "they could not match a flat-lying molecule. The current-map outline (104 Å²) undercounts the bright Δf "
-       "region (164 Å²), and the formula filter capped carbon at 40. Runs 2 and 3 return phenyl or carbazole units "
-       "joined to fused cores by single bonds or CH2 (Fig. 2b), the linking of the paper's potential structure for M1 "
-       "(their #13). Fable's run 4 scores highest (0.698) with a bent fused plate that contains a furan ring. M1 is not a blind test "
-       "for runs 2 to 4: we had seen the paper's structure before allowing linked units, although no paper "
-       "structure entered any prompt.", "")])
+    ["Molecule", "Heavy atoms found", "Bonds found", "Truth score (rank)"],
+    ["TOAT", "25 of 25", "29 of 30", "0.853 (1 of 5)"],
+    ["TOAT-Cl-2Br", "19 of 28", "15 of 33", "0.824 (1 of 6)"],
+    ["H2Pc", "33 of 40", "25 of 48", "0.842 (1 of 6)"],
+], [1.3, 1.35, 1.2, 2.55], note=[("Table 1: ", "b"), ("First guess and score on the reference molecules. The rank "
+                                  "places the truth among the five generation-0 seeds of the loop.", "")])
 figure(FIG / "fig_first_guess.png", 5.0, "Figure 1:",
        "First guess (cyan atoms and bonds) on the closest Δf height of the three reference molecules, and on the "
-       "bond-ridge map of the meteorite molecule M1 (white). On M1 ASD-AFM finds only 23 sparse atoms, while the "
-       "ridge map shows ring outlines. Scale bar 5 Å.")
+       "bond-ridge map of the meteorite molecule M1 (white). Scale bar 5 Å.", max_h=1.5)
 
+para([("Why the score works without point charges. ", "b"),
+      ("At these tip heights the measured contrast follows the rings and bonds. Point charges add "
+       "sharp features at the oxygens and halogens that the measurement does not show. Without them the true "
+       "structure's correlation rises at every height on all three molecules, most at the farthest (TOAT 0.26 to "
+       "0.50), and its lead over the best seed grows (TOAT −0.071 to +0.028). With charges on, the TOAT truth ranked "
+       "fourth of five; without them it ranks first (Table 1).", "")])
+para([("Loop on the reference molecules. ", "b"),
+      ("Told only the elements, Opus 5.5 at xhigh effort proposed the exact TOAT structure among its five seeds, and "
+       "the score ranks it first (0.853 against 0.825 for the next seed; Fig. 2). On TOAT-Cl-2Br the best seed has the TOAT "
+       "core with halogens on the three right sites, with Br where the truth has one Cl (0.799; Tanimoto 0.78). On "
+       "H2Pc no seed was a macrocycle, so that molecule needs more generations.", "")])
+
+figure(FIG / "fig_toat_found.png", 5.6, "Figure 2:",
+       "TOAT from its elements. Left: the best seed at its fitted pose on the closest Δf height. Middle: its "
+       "structure. Right: the reference structure, drawn after the run.", max_h=1.7)
+
+para([("Agent loop on M1. ", "b"),
+      ("Once the prompt allowed rings joined by single bonds and a wall of 0.2 eV/Å² kept them flat, runs 2 and "
+       "3 proposed phenyl or carbazole units joined to fused cores, the linking of the paper's potential "
+       "structure for M1 (their #13). Fable's run 4 scores highest with a bent fused plate that contains a furan "
+       "ring. M1 is not a blind test for runs 2 to 4: we had seen the paper's structure before allowing linked "
+       "units, although no paper structure entered any prompt.", "")])
 table([
-    ["Run", "Model", "Settings", "Gen.", "Best so far (score)", "Cost"],
-    ["1", "Opus 5.5", "“flat”, wall 0.05, current outline, C ≤ 40", "5", "fused C28H20O (0.660)", "$2.12"],
-    ["2", "Opus 5.5", "wall 0.2, linked units allowed", "5", "linked C22H18 (0.601)", "$1.62"],
-    ["3", "Opus 5.5", "as run 2, plus Δf outline, no carbon cap", "8*", "linked C30H19N (0.668)", "$3.80*"],
-    ["4", "Fable 5.2", "as run 3", "10", "fused C29H22O (0.698)", "$11.11"],
-], [0.4, 0.75, 2.55, 0.5, 1.75, 0.6],
-    note=[("Table 2: ", "b"), ("Agent-loop runs on M1. Wall in eV/Å². * Run 3 was still running at submission.", "")])
-
-figure(FIG / "fig_m1_combined.png", 6.1, "Figure 2:",
-       "Agent loop on M1 (run 3 still running). (a) Best score so far per generation. (b) Best structure of each "
-       "run at its fitted pose on the closest Δf height.")
-
-para([("Loop and score on the reference molecules. ", "b"),
-      ("Generation 0 of the loop (Opus 5.5 at xhigh effort, told only the elements) tells a search failure from a "
-       "score failure. On TOAT the design agent proposed the true structure among five seeds, but V0 ranked it fourth "
-       "(0.766 against 0.837 for C12H6N6). On TOAT-Cl-2Br and H2Pc no seed was the truth, which would have ranked "
-       "first. On these candidate pools, an absolute-Hz misfit like that of hrafm-search ranks the TOAT truth last. V0 "
-       "on simulations without electrostatics ranks the truth first on TOAT (0.853 against at most 0.825) and on "
-       "TOAT-Cl-2Br (H2Pc was still running). All M1 runs used V0 with electrostatics.", "")])
-para([("Companion tool. ", "b"),
-      ("Our team's hrafm-search (github.com/mpetro03/hrafm-search) fits side groups site by site on a given core "
-       "with a full-density-based AFM model (Ellner, Pou and Pérez 2019) and found all three halogen sites of "
-       "TOAT-Cl-2Br. This loop proposes the cores it needs.", "")])
-
+    ["Run", "Model", "Gen.", "Best structure", "V0, charges on", "V0, final model", "Cost"],
+    ["1", "Opus 5.5", "5", "fused C28H20O", "0.660", fmt("run1"), "$2.12"],
+    ["2", "Opus 5.5", "5", "linked C22H18", "0.601", fmt("run2"), "$1.62"],
+    ["3", "Opus 5.5", "8*", "linked C30H19N", "0.668", fmt("run3"), "$3.80*"],
+    ["4", "Fable 5.2", "10", "fused C29H22O", "0.698", fmt("run4"), "$11.11"],
+], [0.4, 0.75, 0.45, 1.6, 1.05, 1.1, 0.7],
+    note=[("Table 2: ", "b"), ("Agent-loop runs on M1, searched with point charges on; the best structure of each run "
+                               "rescored with the final model. * Run 3 continues with the final model.", "")])
 heading("Limits and next steps")
 para([("Limits. ", "b"),
-      ("The score ranks known structures near the top but not always first, so no M1 candidate here is an "
-       "identification. Each setting and each model ran once, so the difference between Opus and Fable is not tested "
-       "statistically. The loop on the reference molecules ran one generation only.", "")])
+      ("The ranking test uses pools of five and six candidates on the molecules the settings were chosen on. Each "
+       "setting and each model ran once, and the reference runs stopped after generation 0.", "")])
 para([("Next steps. ", "b"),
-      ("(1) Test the score without electrostatics on larger pools, then rerun the reference molecules and M1 for ten "
-       "generations. (2) Add a score term for the inner contrast, for example by comparing bond-ridge maps. (3) Pass "
-       "the best cores to hrafm-search for side groups.", "")])
+      ("(1) Run the reference molecules and M1 for ten generations with the final model; runs on M3 and M4 have "
+       "started. (2) Test the score on larger candidate pools. (3) Pass the best cores to our team's hrafm-search "
+       "(github.com/mpetro03/hrafm-search), which fits side groups site by site and found all three halogen sites of "
+       "TOAT-Cl-2Br.", "")])
 para([("Code and data. ", "b"),
-      ("github.com/sciankit/afm_to_structure_submission, with a README on how the model works and is verified. The raw scans belong to the challenge organisers and are not "
-       "redistributed. The ASD-AFM and MACE-OFF23 weights are downloaded separately under their "
-       "own licences. ", ""),
+      ("github.com/sciankit/afm_to_structure_submission, with a README on how the model works and is verified. The "
+       "raw scans belong to the challenge organisers and are not redistributed. ", ""),
       ("References. ", "b"),
       ("J. W. Frye-Jones et al., Planet. Sci. J. 7, 213 (2026); B. Alldritt et al., Sci. Adv. 6, eaay6913 (2020); "
-       "D. P. Kovács et al., J. Am. Chem. Soc. 147, 17598 (2025); C. Bannwarth, S. Ehlert, S. Grimme, J. Chem. "
-       "Theory Comput. 15, 1652 (2019); P. Hapala et al., Phys. Rev. B 90, 085421 (2014) (ppafm); M. Ellner, P. Pou, R. Pérez, ACS Nano 13, "
-       "786 (2019).", "")], size=9.5)
+       "D. P. Kovács et al., J. Am. Chem. Soc. 147, 17598 (2025); P. Hapala et al., Phys. Rev. B 90, 085421 (2014) (ppafm); M. Ellner, P. Pou, "
+       "R. Pérez, ACS Nano 13, 786 (2019).", "")], size=9.5)
 
 for z in doc.settings.element.findall(qn("w:zoom")):      # the default template omits the required percent
     z.set(qn("w:percent"), "100")

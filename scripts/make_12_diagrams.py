@@ -2,7 +2,7 @@
 
   experiments/12_ridge_agent_loop/figures/diag1_workflow.png
   experiments/12_ridge_agent_loop/figures/diag2_bond_ridges.png   (M1 data)
-  experiments/12_ridge_agent_loop/figures/diag3_forward_pass.png  (pyrene on M1, from the forward cache)
+  experiments/12_ridge_agent_loop/figures/diag3_forward_pass.png  (final model, charges off; TOAT truth from the charges-off cache)
   experiments/12_ridge_agent_loop/figures/diag4_ga_loop.png
 
 Code steps black, Claude agent calls blue (one accent). Usage: .venv/bin/python -I scripts/make_12_diagrams.py
@@ -145,53 +145,55 @@ def fig_ridges():
 
 # ------------------------------------------------------------------------------------------------- 3 forward pass
 def fig_forward():
+    """Forward pass of the final model (user, 17 Dec about 20:15: "Update the forward pass diagram"; the charges-off
+    evaluator): no charge step, ppafm without point charges. Example: the TOAT truth, from the charges-off cache."""
     from afm2struct.score import highpass
-    fwd = EXP / "processing/M1/forward"
-    idx = json.load(open(fwd / "index.json"))
-    smi = "c1cc2ccc3cccc4ccc(c1)c2c34"
-    rec = idx[smi]
+    sys.path.insert(0, str(ROOT / "src"))
+    from rdkit import Chem
+    name = "TOAT"
+    fwd = EXP / "processing" / name / "forward_wall0.2_dfoutline_noq"
+    truth = Chem.MolToSmiles(Chem.MolFromSmiles((EXP / "input/known" / name / "ground_truth/truth.smi").read_text().split()[0]))
+    idx = {Chem.MolToSmiles(Chem.MolFromSmiles(k)): v for k, v in json.load(open(fwd / "index.json")).items() if v}
+    rec = idx[truth]
     d = np.load(fwd / f"{rec['key']}.npz")
-    planes = np.load(EXP / "processing/M1/ingest/planes.npz")
-    meas = planes[planes.files[0]]
-    meas = meas if meas.ndim == 3 else meas[..., None]
-    px = 0.13677811550151975
+    meas = np.load(EXP / "processing" / name / "ingest/planes.npz")["planes"]
+    px = json.load(open(EXP / "processing" / name / "ingest/info.json"))["px_A"]
     fig, ax = canvas(18, 8.2)
-    y, h, w, gap = 5.3, 2.5, 2.6, 0.48
+    y, h, w, gap = 5.3, 2.5, 3.0, 0.75
     steps = [("SMILES", "canonical,\nRDKit check", FILL),
              ("3D conformers", "RDKit ETKDG,\n3 per molecule", "white"),
-             ("Relax", "MACE-OFF23;\nsoft wall keeps\nthe core flat;\n2 faces", "white"),
-             ("Charges", "GFN2-xTB\n(tblite)", "white"),
-             ("Simulate Δf", "ppafm, CO tip,\n36 heights,\n0.1 Å apart", "white"),
-             ("Match + score", "rotate, mirror,\nshift, height;\nmasked high-pass\nNCC → V0, V4", "white")]
-    xs = [i * (w + gap) for i in range(6)]
-    for x, (t, s, f) in zip(xs, steps):
-        box(ax, x, y, w, h, t, s, fill=f, edge=FILL if f == FILL else INK)
+             ("Relax", "MACE-OFF23;\nsoft wall keeps\nthe core flat", "white"),
+             ("Simulate Δf", "ppafm, CO tip,\nLennard-Jones,\nno point charges", "white"),
+             ("Match + score", "rotate, mirror,\nshift, height;\nmasked high-pass\nNCC → V0", "white")]
+    xs = [i * (w + gap) for i in range(5)]
+    for x, (t, s_, f) in zip(xs, steps):
+        box(ax, x, y, w, h, t, s_, fill=f, edge=FILL if f == FILL else INK)
     for a, b in zip(xs[:-1], xs[1:]):
         arrow(ax, (a + w, y + h / 2), (b, y + h / 2))
-    # thumbnails: molecule (top view), simulated closest plane, measured closest plane
-    xyz = d["xyz"]
-    a = ax.inset_axes([xs[1] + 0.3, 1.1, 2.0 * w - 0.6 + gap, 3.4], transform=ax.transData)
-    D = np.linalg.norm(xyz[:, None, :2] - xyz[None, :, :2], axis=-1)
+    xyz, Z = d["xyz"], d["Z"]
+    a = ax.inset_axes([xs[1] + 0.2, 0.9, 2 * w + gap - 0.4, 3.6], transform=ax.transData)
+    A = d["atoms_px"]; Wm = meas.shape[1]
+    P = np.c_[A[:, 0], Wm - 1 - A[:, 1]]                 # the fitted pose, in the same orientation as the images
+    D = np.linalg.norm(xyz[:, None, :] - xyz[None, :, :], axis=-1)
     for i in range(len(xyz)):
         for j in range(i + 1, len(xyz)):
-            if D[i, j] < 1.65:
-                a.plot(xyz[[i, j], 1], xyz[[i, j], 0], color=INK, lw=1.0)
-    a.plot(xyz[:, 1], xyz[:, 0], "o", ms=3, color=INK)
-    a.set_aspect("equal"); a.axis("off")
-    sim = d["sim"][:, :, -1]
-    hs, hm = highpass(sim, 2.5 / px), highpass(meas[:, :, -1], 2.5 / px)
-    thumb(ax, xs[4] - 0.2, 1.1, w + 0.4, 3.4, hs, cmap="gray", vmin=np.percentile(hs, 0.5), vmax=np.percentile(hs, 99.5))
-    thumb(ax, xs[5] - 0.2, 1.1, w + 0.4, 3.4, hm, cmap="gray", vmin=np.percentile(hm, 0.5), vmax=np.percentile(hm, 99.5))
-    label(ax, xs[1] + w + gap / 2, 0.55, "pyrene, heavy atoms (top view)")
-    label(ax, xs[4] + w / 2, 0.55, "simulated, at best pose")
-    label(ax, xs[5] + w / 2, 0.55, f"measured (M1), V0 {rec['V0']['score']:.2f}")
-    for x in (xs[1] + w + gap / 2, xs[4] + w / 2, xs[5] + w / 2):
+            if D[i, j] < 1.75:
+                a.plot(P[[i, j], 0], P[[i, j], 1], color=INK, lw=1.0)
+    col = {6: INK, 7: BLUE, 8: "#d9534f"}
+    a.scatter(P[:, 0], P[:, 1], s=10, c=[col.get(int(q), INK) for q in Z], zorder=3)
+    a.set_aspect("equal"); a.invert_yaxis(); a.axis("off")
+    hs, hm = highpass(d["sim"][:, :, -1], 2.5 / px), highpass(meas[:, :, -1], 2.5 / px)
+    for x, im in ((xs[3], hs), (xs[4], hm)):
+        v = np.percentile(np.abs(im), 99.5)
+        thumb(ax, x - 0.1, 0.9, w + 0.2, 3.6, raw(im), cmap="gray", vmin=-v, vmax=v)
+    label(ax, xs[1] + w + gap / 2, 0.45, "TOAT, heavy atoms at the fitted pose")
+    label(ax, xs[3] + w / 2, 0.45, "simulated, at best pose")
+    label(ax, xs[4] + w / 2, 0.45, f"measured TOAT, V0 {rec['V0']['score']:.2f}")
+    for x in (xs[1] + w + gap / 2, xs[3] + w / 2, xs[4] + w / 2):
         ax.plot([x, x], [y - 0.1, 4.6], color=FILL, lw=0.8)
-    label(ax, 9.0, 7.95, "one candidate ≈ 45 s on the CPU; frozen 09 code", size=6, color=INK2)
     fig.savefig(OUT / "diag3_forward_pass.png"); plt.close(fig)
 
 
-# ---------------------------------------------------------------------------------------------- 4 GA loop and calls
 def fig_loop():
     fig, ax = canvas(18, 8.6)
     ya, yc, h, w = 5.3, 1.5, 2.3, 2.7          # agent lane, code lane

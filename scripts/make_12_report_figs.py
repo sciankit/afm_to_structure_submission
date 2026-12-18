@@ -13,6 +13,7 @@ Runs without a run.json yet are skipped.
 from __future__ import annotations
 
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -231,6 +232,8 @@ def main():
     fig_runs(runs, nums)
     fig_best(runs, nums)
     fig_m1_combined()
+    shutil.copy(ROOT / "experiments/12_ridge_agent_loop/score_tests/noq_slope.png", OUT / "fig_noq_slope.png")
+    shutil.copy(ROOT / "experiments/12_ridge_agent_loop/runs/TOAT/xhigh1_noq/best_vs_truth.png", OUT / "fig_toat_found.png")
     with matplotlib.rc_context({"font.size": 10, "axes.labelsize": 10, "xtick.labelsize": 9, "ytick.labelsize": 9}):
         fig_runs(runs, {}, fs=1.45, h=7.2, tag="_slide")       # larger text for the slides
         fig_best([r for r in runs if r[0] in ("run3", "run4")], {}, fs=1.45, hc=8.0, tag="_slide")   # Opus vs Fable

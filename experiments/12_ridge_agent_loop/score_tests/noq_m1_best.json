@@ -1,0 +1,41 @@
+{
+ "run1/g4c3": {
+  "formula": "C28H20O",
+  "smiles": "COc1ccc2c(ccc3c4cc5c(ccc6c(C)cccc65)cc4ccc23)c1",
+  "V0_charged": 0.6597,
+  "V0": 0.66133,
+  "per_plane": [
+   0.5942,
+   0.6637,
+   0.6782,
+   0.6604
+  ],
+  "iou": 0.7318
+ },
+ "run2/g2c1": {
+  "formula": "C22H18",
+  "smiles": "Cc1cccc2c1ccc1cc(Cc3ccccc3)ccc12",
+  "V0_charged": 0.60107,
+  "V0": 0.59165,
+  "per_plane": [
+   0.4965,
+   0.5719,
+   0.6076,
+   0.6034
+  ],
+  "iou": 0.6197
+ },
+ "run4/g4c2": {
+  "formula": "C29H22O",
+  "smiles": "Cc1ccc2c(ccc3cc4oc5cc6cc7c(cc6cc5c4cc32)CCCC7)c1",
+  "V0_charged": 0.69759,
+  "V0": 0.69781,
+  "per_plane": [
+   0.6383,
+   0.6904,
+   0.7126,
+   0.7003
+  ],
+  "iou": 0.7355
+ }
+}
