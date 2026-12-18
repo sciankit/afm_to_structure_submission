@@ -26,6 +26,24 @@ model weights and paper figures are not included.
 
 No meteorite candidate here is claimed as an identification.
 
+## Example results on the meteorite molecules
+
+![Best candidate of the final runs on M1, M4 and M3, drawn on the measured Δf at its fitted pose, next to its structure](experiments/12_ridge_agent_loop/figures/meteorite_best.png)
+
+*Best candidate of the final run on each meteorite molecule, at its fitted pose on the closest Δf height (left), and its
+structure (right). Atoms are cyan (C), blue (N) and red (O).*
+
+| Molecule | Generations | Best structure | V0 | Outline overlap | Cost | Every candidate by generation |
+|---|---|---|---|---|---|---|
+| M1 (run 3) | 10 | carbazole linked to a methyl naphthobenzofuran, C29H19NO, from a crossover | 0.672 | 0.73 | $4.48 | [evolution_structures.png](experiments/12_ridge_agent_loop/runs/M1/run3/evolution_structures.png) |
+| M4 | 13 | eight-ring fused fan with NH2, two OH and a methyl, C31H19NO2, from a crossover | 0.657 | 0.82 | $7.75 | [evolution_structures.png](experiments/12_ridge_agent_loop/runs/M4/run1_noq/evolution_structures.png) |
+| M3 | 10 | truxene core with naphthyl and pyrenyl arms, C63H38, from a jump | 0.396 | 0.53 | $7.55 | [evolution_structures.png](experiments/12_ridge_agent_loop/runs/M3/run1_noq/evolution_structures.png) |
+
+M1 and M4 cover most of the molecule; M1 has rings joined by a single bond, like the published potential structure.
+M3 leaves the upper right lobe uncovered and its formula is not on the FT-ICR list, so it is far from a match. Each
+run folder also has `evolution.png`, candidate strips per generation and `run.json` with every candidate, its scores
+and the agents' reasons. The figure is made by `scripts/make_12_examples.py`.
+
 ## Architecture
 
 ![Architecture: inputs, ingest, bond-ridge map and ASD-AFM network, first guess, then the agent loop of design agent, forward pass, comparison agent and review agent](experiments/12_ridge_agent_loop/figures/diag1_workflow.png)
