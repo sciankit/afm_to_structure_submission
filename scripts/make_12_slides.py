@@ -143,8 +143,7 @@ text(s, 0.8, 5.35, 7.2, 0.9, ["Nishant Kumar, Ankit Bansal, Mikhail Petrov", "De
 text(s, px, py + ph + 0.08, pw, 0.3, "Bond-ridge map of meteorite molecule M1", size=11, color=SOFT, align=PP_ALIGN.CENTER)
 notes(s, "We are Nishant, Ankit and Mikhail. Challenge 1.4 asks for the structures of unknown molecules from the "
          "Murchison meteorite, imaged with a CO-tip atomic force microscope. Our tool reads atoms and bonds from the "
-         "images, then lets AI agents propose molecules, and every proposal is simulated and scored against the "
-         "measurement.")
+         "images, lets AI agents propose molecules, and simulates and scores every proposal against the measurement.")
 
 # ---------------------------------------------------------------- 2 the data
 s = prs.slides.add_slide(TITLE_ONLY); bg(s, WHITE)
@@ -153,8 +152,8 @@ picture(s, FIG / "fig_data.png", 0.6, 1.45, w=W - 1.2, h=3.85, name="M1 input im
 callouts(s, [("19 heights", "Δf and current maps for M1, over 3.8 Å"),
              ("3,054 formulas", "FT-ICR candidates after our size filter"),
              ("drawn by hand", "published structures are called “potential”")], y=5.6)
-notes(s, "Each meteorite molecule was scanned at many tip heights. This is M1: the frequency shift at three heights "
-         "and the tunnelling current. Mass spectrometry adds a list of possible formulas. The published structures "
+notes(s, "Each meteorite molecule was scanned at many tip heights. Mass spectrometry adds a list of possible "
+         "formulas. The published structures "
          "were drawn by hand, and the authors call them potential structures, so there is no answer key.")
 
 # ---------------------------------------------------------------- 3 step 1
@@ -167,7 +166,7 @@ callouts(s, [("25 of 25 atoms", "and 29 of 30 bonds on the reference molecule TO
              ("rings on M1", "few atoms found, but the ridge map shows the rings")], y=5.6)
 notes(s, "Step one turns the image stack into a first guess. A published network, ASD-AFM, finds the atoms, and a "
          "bond-ridge map that we compute from all heights decides which atoms are bonded. On the reference molecule "
-         "TOAT this finds every atom and 29 of 30 bonds. On M1 it finds few atoms, but the ridges show the rings.")
+         "TOAT this finds every atom and 29 of 30 bonds.")
 
 # ---------------------------------------------------------------- 4 step 2
 s = prs.slides.add_slide(TITLE_ONLY); bg(s, WHITE)
@@ -181,8 +180,7 @@ notes(s, "Step two is the agent loop. A design agent reads the images and propos
          "builds a 3D structure, relaxes it, simulates the AFM image and scores it against the measurement. A "
          "comparison agent lists the mismatches, and a review agent breeds the next generation: one edit, one "
          "crossover, one grow that adds one or two rings to the best core, and one jump to a new, larger ring "
-         "skeleton. Code rejects a grow or a jump that is a near copy of an earlier candidate, and the agent gets "
-         "one retry. The loop runs for ten generations or more.")
+         "skeleton.")
 
 # ---------------------------------------------------------------- 5 the score picks the truth
 s = prs.slides.add_slide(TITLE_ONLY); bg(s, WHITE)
@@ -221,11 +219,10 @@ for k, (head, items) in enumerate(cols):
         text(s, x + 0.4, y, 5.4, 1.0, it, size=18, color=WHITE)
 text(s, 0.6, 6.35, W - 1.2, 0.8, ["github.com/sciankit/afm_to_structure_submission",
                                   "companion tool: github.com/mpetro03/hrafm-search"], size=14, color=SOFT, space_after=2)
-notes(s, "What works: the agents only write molecules, and physics decides which one wins. Leaving point charges "
-         "out of the simulation makes the score pick the true structure on every reference molecule. And bold jumps "
+notes(s, "What works: the agents only write molecules, and physics decides which one wins. Bold jumps "
          "move the search where small edits stall: on meteorite M4 one generation of jumps lifted the best score "
-         "from 0.60 to 0.64. On M1 the best reaches 0.70, though no meteorite candidate is an identification yet. "
-         "Next we finish the runs with jumps and grow on M1 and M3, test the score on more candidates, and hand the best "
+         "from 0.60 to 0.64. No meteorite candidate is an identification yet. "
+         "Next we finish the runs on M1 and M3, test the score on more candidates, and hand the best "
          "cores to our team's hrafm-search. Thank you.")
 
 prs.core_properties.author = "Nishant Kumar, Ankit Bansal, Mikhail Petrov"
