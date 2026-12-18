@@ -185,8 +185,6 @@ para("Challenge 1.4 (Eric Altman, Yale; Percy Zahl, BNL) asks for the atoms and 
      "manual”.")
 
 heading("Approach")
-para("Code does the image analysis and the physics. Claude agents (Opus 5.5 or Fable 5.2, run with Pydantic AI) "
-     "only write and edit SMILES.", after=3)
 numbered([
     ("First guess.", "After the heights are registered, ASD-AFM (Alldritt et al. 2020), a 3D network trained on "
                      "simulated CO-tip stacks, runs on ten heights and gives the atom positions. A bond-ridge map "
@@ -202,13 +200,16 @@ numbered([
     ("Evolve.", "A comparison agent lists each candidate's mismatches region by region. A review agent keeps the best "
                 "structure and writes one targeted edit, one crossover, one grow that adds one or two rings to the best "
                 "core, and one jump to a new skeleton with at least two more rings. Code rejects a grow or jump that "
-                "is a close copy of an earlier candidate. No prompt contains the sealed paper structures."),
+                "is a close copy of an earlier candidate (Fig. 1). No prompt contains the sealed paper structures."),
 ])
+figure(ROOT / "experiments/12_ridge_agent_loop/figures/diag1_workflow.png", 6.2, "Figure 1:",
+       "Workflow. Code turns the scans into a first guess; in the loop (dashed box) Claude agents (blue; Opus 5.5 "
+       "or Fable 5.2 with Pydantic AI) only write SMILES, and code (black) simulates and scores every candidate.", max_h=2.8)
 
 heading("Results")
 para([("First guess and score on reference molecules. ", "b"),
       ("A predicted atom counts as found within 0.5 Å of a true atom, and precision is 0.79 to 1.00 for atoms and "
-       "bonds (Table 1, Fig. 1).", "")], keep=True)
+       "bonds (Table 1, Fig. 2).", "")])
 table([
     ["Molecule", "Heavy atoms found", "Bonds found", "Truth score (rank)"],
     ["TOAT", "25 of 25", "29 of 30", "0.853 (1 of 5)"],
@@ -216,7 +217,7 @@ table([
     ["H2Pc", "33 of 40", "25 of 48", "0.842 (1 of 6)"],
 ], [1.3, 1.35, 1.2, 2.55], note=[("Table 1: ", "b"), ("First guess and score on the reference molecules. The rank "
                                   "places the truth among the five generation-0 seeds of the loop.", "")])
-figure(FIG / "fig_first_guess.png", 5.0, "Figure 1:",
+figure(FIG / "fig_first_guess.png", 5.0, "Figure 2:",
        "First guess (cyan atoms and bonds) on the closest Δf height of the three reference molecules, and on the "
        "bond-ridge map of the meteorite molecule M1 (white). Scale bar 5 Å.", max_h=1.2)
 
@@ -228,12 +229,11 @@ para([("Why the score works without point charges. ", "b"),
        "fourth of five; without them it ranks first (Table 1).", "")])
 para([("Loop on the reference molecules. ", "b"),
       ("Told only the elements, Opus 5.5 at xhigh effort proposed the exact TOAT structure among its five seeds, and "
-       "the score ranks it first (0.853 against 0.825 for the next seed; Fig. 2). On TOAT-Cl-2Br the best seed has the TOAT "
-       "core with halogens on the three right sites, with Br where the truth has one Cl (0.799; Tanimoto 0.78).", "")])
+       "the score ranks it first (0.853 against 0.825 for the next seed; Fig. 3).", "")])
 
-figure(FIG / "fig_toat_found.png", 5.6, "Figure 2:",
+figure(FIG / "fig_toat_found.png", 5.6, "Figure 3:",
        "TOAT from its elements. Left: the best seed at its fitted pose on the closest Δf height. Middle: its "
-       "structure. Right: the reference structure, drawn after the run.", max_h=1.5)
+       "structure. Right: the reference structure, drawn after the run.", max_h=1.3)
 
 para([("Jumps on M4. ", "b"),
       ("With two edits and one mutation per generation, four generations on the meteorite molecule M4 added small "
@@ -244,8 +244,7 @@ para([("Jumps on M4. ", "b"),
 para([("Agent loop on M1. ", "b"),
       ("Once the prompt allowed rings joined by single bonds and a wall of 0.2 eV/Å² kept them flat, runs 2 and "
        "3 proposed phenyl or carbazole units joined to fused cores, the linking of the paper's potential "
-       "structure for M1 (their #13). Fable's run 4 scores highest with a bent fused plate that contains a furan "
-       "ring. M1 is not a blind test for runs 2 to 4: we had seen the paper's structure before allowing linked "
+       "structure for M1 (their #13). M1 is not a blind test for runs 2 to 4: we had seen the paper's structure before allowing linked "
        "units, although no paper structure entered any prompt. Rescored with the final model, the best structures of the "
        "four runs score 0.59 to 0.70.", "")])
 heading("Limits and next steps")
@@ -257,7 +256,7 @@ para([("Next steps. ", "b"),
        "(2) Test the score on larger candidate pools. (3) Pass the best cores to our team's hrafm-search "
        "(github.com/mpetro03/hrafm-search), which fits side groups site by site.", "")])
 para([("Code and data. ", "b"),
-      ("github.com/sciankit/afm_to_structure_submission, with a README on how the model works and is verified. The "
+      ("github.com/sciankit/afm_to_structure_submission. The "
        "raw scans belong to the challenge organisers and are not redistributed. ", ""),
       ("References. ", "b"),
       ("J. W. Frye-Jones et al., Planet. Sci. J. 7, 213 (2026); B. Alldritt et al., Sci. Adv. 6, eaay6913 (2020); "
