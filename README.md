@@ -21,12 +21,19 @@ of the meteorite molecules.
 | Agent loop on M1, Opus 5.5 (run 3, still running at the time of this push) | best V0 0.668 after 8 of 10 generations, a benz[a]anthracene unit linked to a carbazole |
 | Loop on the reference molecules, generation 0 only, Opus 5.5 at xhigh effort | TOAT: the design agent proposed the true structure as one of five seeds, but the score ranked it 4th of 5. TOAT-Cl-2Br and H2Pc: the truth was not among the seeds |
 | Score test, absolute Hz misfit (as in our companion tool hrafm-search) | FAIL: the TOAT truth ranks last of 5 |
-| Score test, simulation without electrostatics | TOAT truth ranks 1st of 5 (V0 0.853), TOAT-Cl-2Br truth 1st of 6, H2Pc still running at push time; see [Verification](#score-tests-on-the-reference-molecules) |
+| Score test, simulation without electrostatics | TOAT truth ranks 1st of 5 (V0 0.853), TOAT-Cl-2Br truth 1st of 6, H2Pc still running at push time; run 3 was switched to this score after generation 8; see [Verification](#score-tests-on-the-reference-molecules) |
 
 No M1 candidate here is an identification. The score places the true structure of the reference molecules near the
 top but not always first, so a high score on M1 is a lead, not an answer.
 
 ## How the model works
+
+![Architecture: inputs, ingest, bond-ridge map and ASD-AFM network, first guess, then the agent loop of design agent, forward pass, comparison agent and review agent](experiments/12_ridge_agent_loop/figures/diag1_workflow.png)
+
+*The complete architecture. Blue boxes are Claude agent calls; black boxes are code. The agents only write SMILES;
+everything that touches images or physics is code.*
+
+Where each step lives in the code:
 
 ```
 input folder (Δf and current maps at many heights, FT-ICR formula list)
@@ -69,6 +76,17 @@ evaluator, experiment 09). It also keeps every height with its current map in `s
 A ridge is not proof of a bond (Hapala et al., PRB 90, 085421, 2014), so this is only a first guess. It goes to the
 design agent as a drawing on the measured image, with no SMILES.
 
+![How the bond-ridge map is built from the Δf heights of M1](experiments/12_ridge_agent_loop/figures/diag2_bond_ridges.png)
+
+*Building the bond-ridge map of M1: each registered Δf height is cleaned, its Hessian ridge strength computed and
+scaled, and the heights averaged.*
+
+![First guess on TOAT, TOAT-Cl-2Br, H2Pc and the M1 bond-ridge map](submission/figs/fig_first_guess.png)
+
+*First guess (cyan atoms and bonds) on the closest Δf height of the three reference molecules, and on the bond-ridge
+map of M1 (white). On TOAT it finds all 25 heavy atoms and 29 of 30 bonds. On M1 ASD-AFM finds only 23 sparse atoms,
+while the ridge map shows the ring outlines. Scale bar 5 Å.*
+
 ### 3. Forward pass
 
 For one SMILES (`src/exp12/forward.py`, which calls the frozen code in `src/afm2struct/` and `scripts/solve.py`):
@@ -80,6 +98,8 @@ For one SMILES (`src/exp12/forward.py`, which calls the frozen code in `src/afm2
 3. GFN2-xTB (Bannwarth, Ehlert and Grimme, JCTC 15, 1652, 2019) gives atomic charges.
 4. ppafm (Hapala et al. 2014) simulates the CO-tip Δf stack with Lennard-Jones and point-charge electrostatics, at
    0.1 Å steps over the measured height range.
+
+![Forward pass: SMILES, 3D conformers, relaxation, charges, Δf simulation, match and score](experiments/12_ridge_agent_loop/figures/diag3_forward_pass.png)
 
 This takes about 45 s of CPU per candidate. Results are cached by a SHA-1 of the SMILES under a file lock, so parallel
 runs can share the cache.
@@ -122,6 +142,10 @@ used Opus 5.5 at xhigh.
   `EXP12_WALL` (eV/Å²), `EXP12_LINKED=1` (ask for rings joined by single bonds as well as fused rings), `EXP12_V3=1`
   (Δf outline in place of the current outline, no 40-carbon cap), `EXP12_NOSTOP=1`, `EXP12_RUN` (run name). A run
   resumes from its last finished generation.
+
+![One generation of the agent loop: which steps are Claude calls and which are code](experiments/12_ridge_agent_loop/figures/diag4_ga_loop.png)
+
+*One generation of the loop. Top row: Claude agent calls. Bottom row: the code tools they hand off to.*
 
 ### 6. Leakage controls
 
@@ -184,6 +208,24 @@ and scored the truth alongside. This separates a search failure (the truth is ne
 
 These runs stopped after generation 0 ($1.02 to $1.25 each). The folders are `runs/<molecule>/xhigh1/`.
 
+#### Worked example: TOAT
+
+![The five generation-0 seeds of the design agent for TOAT, with the true structure on the right](experiments/12_ridge_agent_loop/runs/TOAT/xhigh1/seeds_g0.png)
+
+*Generation 0 on TOAT. Told only "C, H, N, O", the design agent proposed five seeds from the images and the first
+guess. Seed 3 is the true structure (right, drawn from the reference SMILES after the run).*
+
+![What the comparison agent sees: measured and simulated Δf at four heights with a 3×3 region grid, for the truth and for the best-scoring seed](experiments/12_ridge_agent_loop/runs/TOAT/xhigh1/truth_vs_best_planes.png)
+
+*The comparison step for the truth (top, V0 0.766) and the best seed C12H6N6 (bottom, V0 0.837): measured and
+simulated Δf at the four scored heights, with the 3×3 region grid that the comparison agent reports mismatches on. The
+charged simulation of the truth shows dark gaps between the lobes and sharp spots at the carbonyl oxygens.*
+
+![Best-scoring seed at its fitted pose, its structure, and the true structure](experiments/12_ridge_agent_loop/runs/TOAT/xhigh1/best_vs_truth.png)
+
+*The score's choice against the truth. Left: the best-scoring seed at its fitted pose on the closest Δf height. This is
+the score failure described above.*
+
 ### Score tests on the reference molecules
 
 The TOAT result says the score can prefer a wrong structure. We tested three changes on the same candidate pools
@@ -197,6 +239,16 @@ than V0 on TOAT-Cl-2Br and H2Pc.
 | A1 plus a shared amplitude (A2) | 5 of 5 | 5 of 6 | 1 of 6 | FAIL |
 | Half raw, half 0.3 to 1.5 Å detail band (A3, as in hrafm-search) | 5 of 5 | 4 of 6 | 1 of 6 | FAIL |
 | V0 on simulations without electrostatics | 1 of 5 (0.853 against at most 0.825) | 1 of 6 (0.824 against at most 0.799) | still running at push time | not decided until H2Pc is done |
+
+![V0 of every candidate with charges on and off, for TOAT and TOAT-Cl-2Br](experiments/12_ridge_agent_loop/score_tests/noq_slope.png)
+
+*V0 of each candidate with the simulation's point charges on and off. Orange: the true structure; grey: the
+generation-0 seeds. Without charges the TOAT truth moves from rank 4 to rank 1; TOAT-Cl-2Br keeps rank 1.*
+
+![TOAT measured planes and the truth simulated with and without charges](experiments/12_ridge_agent_loop/score_tests/noq_planes.png)
+
+*TOAT: measured Δf (top) and the true structure simulated with charges (middle) and without (bottom), high-passed as
+the score sees them. Numbers are the per-plane correlations.*
 
 The TOAT truth has a far-plane correlation of 0.26 against 0.74 to 0.79 for the decoys. Our reading is that the
 point charges of its three carbonyl oxygens give a far-height contrast in the simulation that the measurement does not
@@ -224,8 +276,12 @@ Scripts: `scripts/exp12_abs_misfit.py` and `scripts/exp12_noq_test.py`. Results:
 |---|---|---|---|---|---|
 | 1 | Opus 5.5 | prompt said "flat", wall 0.05 eV/Å², current outline, C ≤ 40 | 5 | fused C28H20O (0.660) | $2.12 |
 | 2 | Opus 5.5 | wall 0.2 eV/Å², linked units allowed | 5 | linked C22H18 (0.601) | $1.62 |
-| 3 | Opus 5.5 | as run 2, plus Δf outline, no carbon cap | 8 of 10 so far | linked C30H19N (0.668) | $3.80 so far |
+| 3 | Opus 5.5 | as run 2, plus Δf outline, no carbon cap; after generation 8 switched to the charges-off score and rescored | 8 of 10 so far | linked C30H19N (0.668, charged score) | $3.80 so far |
 | 4 | Fable 5.2 | as run 3 | 10 | bent fused furan plate C29H22O (0.698) | $11.11 |
+
+![Agent loop on M1: best score per generation for runs 1 to 4, and the best structure of each run on the measured Δf](submission/figs/fig_m1_combined.png)
+
+*(a) Best V0 so far per generation. (b) Best structure of each run at its fitted pose on the closest Δf height.*
 
 Run 1 proposed only fused rings. We traced four causes and fixed them for runs 2 to 4. The prompt word "flat" was read
 as "fused". The 0.05 eV/Å² wall left linked rings twisted (m-terphenyl 53° against 9° at 0.2 eV/Å²). The current-map
