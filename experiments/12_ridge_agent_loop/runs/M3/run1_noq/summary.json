@@ -1,14 +1,58 @@
 {
  "molecule": "M3",
  "run": "run1_noq",
- "cost_usd": 5.705,
- "n_candidates": 29,
- "n_agent_calls": 40,
- "stop": null,
- "minutes": 23.9,
+ "cost_usd": 8.536,
+ "n_candidates": 41,
+ "n_agent_calls": 58,
+ "stop": "max generations",
+ "minutes": 56.7,
  "leakage_hits": [],
  "paper_smiles_checked": 0,
  "top5": [
+  {
+   "id": "g8c3",
+   "V0": 0.39558,
+   "V4": 0.39263,
+   "held_out": 0.2782,
+   "iou": 0.5342,
+   "on_list": false,
+   "formula": "C63H38",
+   "smiles": "c1ccc2cc(-c3ccc4c(c3)Cc3c5c(c6c(c3-4)Cc3cc(-c4ccc7ccc8cccc9ccc4c7c89)ccc3-6)-c3ccc(-c4ccc6ccccc6c4)cc3C5)ccc2c1",
+   "operator": "jump"
+  },
+  {
+   "id": "g8c2",
+   "V0": 0.39291,
+   "V4": 0.39869,
+   "held_out": 0.0584,
+   "iou": 0.5608,
+   "on_list": true,
+   "formula": "C54H30O",
+   "smiles": "c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c(ccc7c8ccccc8oc67)c5)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)ccc-2c13",
+   "operator": "crossover"
+  },
+  {
+   "id": "g9c3",
+   "V0": 0.39162,
+   "V4": 0.41556,
+   "held_out": 0.1679,
+   "iou": 0.6207,
+   "on_list": false,
+   "formula": "C75H46",
+   "smiles": "c1ccc(-c2cc3c(cc2-c2ccc4ccccc4c2)Cc2c4c(c5c(c2-3)-c2ccc(-c3ccc6ccc7cccc8ccc3c6c78)cc2C5)-c2c(cc(-c3ccc5ccccc5c3)cc2-c2ccccc2)C4)cc1",
+   "operator": "grow"
+  },
+  {
+   "id": "g8c4",
+   "V0": 0.38284,
+   "V4": 0.37126,
+   "held_out": 0.2156,
+   "iou": 0.5221,
+   "on_list": false,
+   "formula": "C63H38",
+   "smiles": "c1ccc2ccc3ccc(-c4ccc5c(c4)Cc4c6c(c7c(c4-5)-c4ccc(-c5ccc8ccccc8c5)cc4C7)Cc4cc(-c5ccc7ccccc7c5)ccc4-6)c4cc(c1)-c2c34",
+   "operator": "mutation"
+  },
   {
    "id": "g3c2",
    "V0": 0.38157,
@@ -19,50 +63,6 @@
    "formula": "C54H30",
    "smiles": "c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)ccc-2c13",
    "operator": "crossover"
-  },
-  {
-   "id": "g4c4",
-   "V0": 0.37054,
-   "V4": 0.39072,
-   "held_out": 0.063,
-   "iou": 0.5609,
-   "on_list": true,
-   "formula": "C60H30",
-   "smiles": "c1ccc(-c2cc3c4cccc5c6cc(-c7ccccc7)cc7c8cccc9c%10cc(-c%11ccccc%11)cc%11c%12cccc%13c(c2)c3c2c(c45)c(c67)c(c89)c(c%11%10)c2c%13%12)cc1",
-   "operator": "jump"
-  },
-  {
-   "id": "g5c3",
-   "V0": 0.36838,
-   "V4": 0.3841,
-   "held_out": 0.1718,
-   "iou": 0.6324,
-   "on_list": true,
-   "formula": "C60H32",
-   "smiles": "c1ccc2c(c1)-c1cccc3c(-c4cc(-c5cc6ccc7ccc8ccc9cccc%10c(c5)c6c7c8c9%10)cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c4)ccc-2c13",
-   "operator": "grow"
-  },
-  {
-   "id": "g0c2",
-   "V0": 0.36309,
-   "V4": 0.37909,
-   "held_out": -0.0787,
-   "iou": 0.5882,
-   "on_list": true,
-   "formula": "C54H30",
-   "smiles": "c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c4)ccc-2c13",
-   "operator": "seed"
-  },
-  {
-   "id": "g0c4",
-   "V0": 0.35814,
-   "V4": 0.35233,
-   "held_out": 0.1114,
-   "iou": 0.5961,
-   "on_list": true,
-   "formula": "C54H30O",
-   "smiles": "c1cc2ccc3ccc(-c4cc(-c5ccc6c(ccc7c8ccccc8oc67)c5)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)c4ccc(c1)c2c34",
-   "operator": "seed"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "molecule": "M1",
- "cost_usd": 3.8037,
+ "cost_usd": 4.4753,
  "population": {
   "g0c1": {
    "id": "g0c1",
@@ -15,10 +15,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.56397,
-   "V4": 0.55902,
-   "held_out": 0.4998,
-   "iou": 0.5951,
+   "V0": 0.57519,
+   "V4": 0.57188,
+   "held_out": 0.5,
+   "iou": 0.5948,
    "operator": "seed",
    "parents": [],
    "reason": "Fully fused S-shaped five-ring block (dibenz[a,h]anthracene). The central anthracene follows the stripe series, and the angular end rings fill the upper-left lobe and the lower-right loop. The S-kink matches the bent outline and the lower-middle notch.",
@@ -75,6 +75,12 @@
     "ridge_precision": 0.541,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 34.7
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.56397,
+    "V4": 0.55902,
+    "held_out": 0.4998,
+    "iou": 0.5951
    }
   },
   "g0c2": {
@@ -90,9 +96,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.62572,
-   "V4": 0.63552,
-   "held_out": 0.54,
+   "V0": 0.6207,
+   "V4": 0.6285,
+   "held_out": 0.5487,
    "iou": 0.6115,
    "operator": "seed",
    "parents": [],
@@ -150,6 +156,12 @@
     "ridge_precision": 0.613,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 39.6
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.62572,
+    "V4": 0.63552,
+    "held_out": 0.54,
+    "iou": 0.6115
    }
   },
   "g0c3": {
@@ -165,10 +177,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.63727,
-   "V4": 0.65674,
-   "held_out": 0.4737,
-   "iou": 0.6506,
+   "V0": 0.64225,
+   "V4": 0.66258,
+   "held_out": 0.4463,
+   "iou": 0.6339,
    "operator": "seed",
    "parents": [],
    "reason": "Anthracene as a linear three-ring stripe series on the right, ending in the lower-right loop. A bent ether O at the waist produces the kink and notch, and naphthalene covers the left lobe and the full outline width.",
@@ -218,6 +230,12 @@
     "ridge_precision": 0.637,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 48.8
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.63727,
+    "V4": 0.65674,
+    "held_out": 0.4737,
+    "iou": 0.6506
    }
   },
   "g0c4": {
@@ -232,10 +250,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.51656,
-   "V4": 0.51837,
-   "held_out": 0.464,
-   "iou": 0.5037,
+   "V0": 0.52026,
+   "V4": 0.52123,
+   "held_out": 0.4543,
+   "iou": 0.4975,
    "operator": "seed",
    "parents": [],
    "reason": "p-Quaterphenyl spanning the full ~21 \u00c5 length as four separate ring loops joined by short single-bond ridges along the diagonal. This tests the non-fused alternative, with the twisted end rings appearing as the brighter lobes.",
@@ -292,6 +310,12 @@
     "ridge_precision": 0.737,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 6.5
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.51656,
+    "V4": 0.51837,
+    "held_out": 0.464,
+    "iou": 0.5037
    }
   },
   "g0c5": {
@@ -307,10 +331,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.62033,
-   "V4": 0.62504,
-   "held_out": 0.5346,
-   "iou": 0.638,
+   "V0": 0.63459,
+   "V4": 0.64118,
+   "held_out": 0.5416,
+   "iou": 0.6382,
    "operator": "seed",
    "parents": [],
    "reason": "Carbazole on the right, giving three fused loops, with the NH pointing into the lower-middle notch and the right benzo ring forming the bright end loop. A 2-naphthyl is single-bonded at the left and covers the upper-left lobe region.",
@@ -367,6 +391,12 @@
     "ridge_precision": 0.488,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 39.9
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.62033,
+    "V4": 0.62504,
+    "held_out": 0.5346,
+    "iou": 0.638
    }
   },
   "g1c1": {
@@ -384,10 +414,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.6568,
-   "V4": 0.66928,
-   "held_out": 0.5038,
-   "iou": 0.6891,
+   "V0": 0.66341,
+   "V4": 0.67687,
+   "held_out": 0.5707,
+   "iou": 0.6992,
    "operator": "edit",
    "parents": [
     "g0c2"
@@ -446,6 +476,12 @@
     "ridge_precision": 0.431,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 65.2
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.6568,
+    "V4": 0.66928,
+    "held_out": 0.5038,
+    "iou": 0.6891
    }
   },
   "g1c2": {
@@ -463,9 +499,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.64863,
-   "V4": 0.67161,
-   "held_out": 0.4768,
+   "V0": 0.6431,
+   "V4": 0.66938,
+   "held_out": 0.4653,
    "iou": 0.6761,
    "operator": "edit",
    "parents": [
@@ -518,6 +554,12 @@
     "ridge_precision": 0.473,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 73.4
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.64863,
+    "V4": 0.67161,
+    "held_out": 0.4768,
+    "iou": 0.6761
    }
   },
   "g1c3": {
@@ -534,9 +576,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.64989,
-   "V4": 0.65388,
-   "held_out": 0.5414,
+   "V0": 0.66328,
+   "V4": 0.66326,
+   "held_out": 0.5508,
    "iou": 0.6844,
    "operator": "crossover",
    "parents": [
@@ -597,6 +639,12 @@
     "ridge_precision": 0.455,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 46.7
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.64989,
+    "V4": 0.65388,
+    "held_out": 0.5414,
+    "iou": 0.6844
    }
   },
   "g1c4": {
@@ -614,9 +662,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.66503,
-   "V4": 0.67878,
-   "held_out": 0.5225,
+   "V0": 0.66325,
+   "V4": 0.67452,
+   "held_out": 0.5267,
    "iou": 0.6828,
    "operator": "mutation",
    "parents": [
@@ -676,6 +724,12 @@
     "ridge_precision": 0.504,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 63.0
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.66503,
+    "V4": 0.67878,
+    "held_out": 0.5225,
+    "iou": 0.6828
    }
   },
   "g2c1": {
@@ -693,10 +747,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.60666,
-   "V4": 0.61547,
-   "held_out": 0.4508,
-   "iou": 0.6858,
+   "V0": 0.60047,
+   "V4": 0.61448,
+   "held_out": 0.4988,
+   "iou": 0.6497,
    "operator": "edit",
    "parents": [
     "g1c4"
@@ -755,6 +809,12 @@
     "ridge_precision": 0.475,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 60.0
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.60666,
+    "V4": 0.61547,
+    "held_out": 0.4508,
+    "iou": 0.6858
    }
   },
   "g2c2": {
@@ -772,10 +832,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.66803,
-   "V4": 0.68432,
-   "held_out": 0.5419,
-   "iou": 0.736,
+   "V0": 0.66669,
+   "V4": 0.68543,
+   "held_out": 0.5111,
+   "iou": 0.7467,
    "operator": "edit",
    "parents": [
     "g1c2"
@@ -834,6 +894,12 @@
     "ridge_precision": 0.517,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 61.7
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.66803,
+    "V4": 0.68432,
+    "held_out": 0.5419,
+    "iou": 0.736
    }
   },
   "g2c3": {
@@ -850,10 +916,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.61597,
-   "V4": 0.6169,
-   "held_out": 0.5177,
-   "iou": 0.6905,
+   "V0": 0.62375,
+   "V4": 0.626,
+   "held_out": 0.4539,
+   "iou": 0.6893,
    "operator": "crossover",
    "parents": [
     "g1c1",
@@ -913,6 +979,12 @@
     "ridge_precision": 0.504,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 56.6
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.61597,
+    "V4": 0.6169,
+    "held_out": 0.5177,
+    "iou": 0.6905
    }
   },
   "g2c4": {
@@ -929,10 +1001,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.56447,
-   "V4": 0.59462,
-   "held_out": 0.4113,
-   "iou": 0.5444,
+   "V0": 0.56626,
+   "V4": 0.57161,
+   "held_out": 0.4426,
+   "iou": 0.6945,
    "operator": "mutation",
    "parents": [
     "g0c3"
@@ -991,6 +1063,12 @@
     "ridge_precision": 0.481,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 10.8
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.56447,
+    "V4": 0.59462,
+    "held_out": 0.4113,
+    "iou": 0.5444
    }
   },
   "g3c1": {
@@ -1008,9 +1086,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.5997,
-   "V4": 0.59963,
-   "held_out": 0.4803,
+   "V0": 0.60651,
+   "V4": 0.61344,
+   "held_out": 0.4845,
    "iou": 0.7217,
    "operator": "edit",
    "parents": [
@@ -1070,6 +1148,12 @@
     "ridge_precision": 0.525,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 64.0
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.5997,
+    "V4": 0.59963,
+    "held_out": 0.4803,
+    "iou": 0.7217
    }
   },
   "g3c2": {
@@ -1086,9 +1170,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.66301,
-   "V4": 0.66367,
-   "held_out": 0.5624,
+   "V0": 0.66644,
+   "V4": 0.6721,
+   "held_out": 0.5817,
    "iou": 0.7595,
    "operator": "edit",
    "parents": [
@@ -1148,6 +1232,12 @@
     "ridge_precision": 0.529,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 50.7
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.66301,
+    "V4": 0.66367,
+    "held_out": 0.5624,
+    "iou": 0.7595
    }
   },
   "g3c3": {
@@ -1165,9 +1255,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.66188,
-   "V4": 0.68408,
-   "held_out": 0.5237,
+   "V0": 0.65707,
+   "V4": 0.6759,
+   "held_out": 0.5327,
    "iou": 0.7371,
    "operator": "crossover",
    "parents": [
@@ -1228,6 +1318,12 @@
     "ridge_precision": 0.556,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 64.0
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.66188,
+    "V4": 0.68408,
+    "held_out": 0.5237,
+    "iou": 0.7371
    }
   },
   "g3c4": {
@@ -1244,9 +1340,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.49544,
-   "V4": 0.5321,
-   "held_out": 0.3652,
+   "V0": 0.48572,
+   "V4": 0.52739,
+   "held_out": 0.3514,
    "iou": 0.5074,
    "operator": "mutation",
    "parents": [
@@ -1306,6 +1402,12 @@
     "ridge_precision": 0.633,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 26.1
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.49544,
+    "V4": 0.5321,
+    "held_out": 0.3652,
+    "iou": 0.5074
    }
   },
   "g4c1": {
@@ -1322,9 +1424,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.58656,
-   "V4": 0.5863,
-   "held_out": 0.5264,
+   "V0": 0.58719,
+   "V4": 0.59003,
+   "held_out": 0.5248,
    "iou": 0.6905,
    "operator": "edit",
    "parents": [
@@ -1384,6 +1486,12 @@
     "ridge_precision": 0.596,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 44.3
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.58656,
+    "V4": 0.5863,
+    "held_out": 0.5264,
+    "iou": 0.6905
    }
   },
   "g4c2": {
@@ -1400,10 +1508,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.56052,
-   "V4": 0.56254,
-   "held_out": 0.5159,
-   "iou": 0.6835,
+   "V0": 0.57462,
+   "V4": 0.56316,
+   "held_out": 0.4556,
+   "iou": 0.6727,
    "operator": "edit",
    "parents": [
     "g2c2"
@@ -1462,6 +1570,12 @@
     "ridge_precision": 0.632,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 44.6
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.56052,
+    "V4": 0.56254,
+    "held_out": 0.5159,
+    "iou": 0.6835
    }
   },
   "g4c3": {
@@ -1479,10 +1593,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.66765,
-   "V4": 0.68573,
-   "held_out": 0.5567,
-   "iou": 0.7362,
+   "V0": 0.66699,
+   "V4": 0.68658,
+   "held_out": 0.5252,
+   "iou": 0.748,
    "operator": "crossover",
    "parents": [
     "g2c2",
@@ -1542,6 +1656,12 @@
     "ridge_precision": 0.524,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 64.1
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.66765,
+    "V4": 0.68573,
+    "held_out": 0.5567,
+    "iou": 0.7362
    }
   },
   "g4c4": {
@@ -1558,10 +1678,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.57168,
-   "V4": 0.6107,
-   "held_out": 0.4334,
-   "iou": 0.6586,
+   "V0": 0.57694,
+   "V4": 0.57235,
+   "held_out": 0.3949,
+   "iou": 0.6341,
    "operator": "mutation",
    "parents": [
     "g3c3"
@@ -1620,6 +1740,12 @@
     "ridge_precision": 0.525,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 45.1
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.57168,
+    "V4": 0.6107,
+    "held_out": 0.4334,
+    "iou": 0.6586
    }
   },
   "g5c1": {
@@ -1637,10 +1763,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.60837,
-   "V4": 0.61294,
-   "held_out": 0.4948,
-   "iou": 0.7242,
+   "V0": 0.61267,
+   "V4": 0.62321,
+   "held_out": 0.4965,
+   "iou": 0.7237,
    "operator": "edit",
    "parents": [
     "g2c2"
@@ -1699,6 +1825,12 @@
     "ridge_precision": 0.518,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 60.7
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.60837,
+    "V4": 0.61294,
+    "held_out": 0.4948,
+    "iou": 0.7242
    }
   },
   "g5c2": {
@@ -1716,10 +1848,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.62157,
-   "V4": 0.65793,
-   "held_out": 0.5454,
-   "iou": 0.7614,
+   "V0": 0.6241,
+   "V4": 0.66029,
+   "held_out": 0.594,
+   "iou": 0.758,
    "operator": "edit",
    "parents": [
     "g1c4"
@@ -1778,6 +1910,12 @@
     "ridge_precision": 0.436,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 62.7
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.62157,
+    "V4": 0.65793,
+    "held_out": 0.5454,
+    "iou": 0.7614
    }
   },
   "g5c3": {
@@ -1794,10 +1932,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.65181,
-   "V4": 0.67379,
-   "held_out": 0.4775,
-   "iou": 0.7163,
+   "V0": 0.65224,
+   "V4": 0.66773,
+   "held_out": 0.5394,
+   "iou": 0.7324,
    "operator": "crossover",
    "parents": [
     "g3c2",
@@ -1857,6 +1995,12 @@
     "ridge_precision": 0.581,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 60.7
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.65181,
+    "V4": 0.67379,
+    "held_out": 0.4775,
+    "iou": 0.7163
    }
   },
   "g5c4": {
@@ -1874,10 +2018,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.63984,
-   "V4": 0.64699,
-   "held_out": 0.4777,
-   "iou": 0.7011,
+   "V0": 0.63661,
+   "V4": 0.64652,
+   "held_out": 0.4662,
+   "iou": 0.6997,
    "operator": "mutation",
    "parents": [
     "g2c2"
@@ -1936,6 +2080,12 @@
     "ridge_precision": 0.498,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 55.9
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.63984,
+    "V4": 0.64699,
+    "held_out": 0.4777,
+    "iou": 0.7011
    }
   },
   "g6c1": {
@@ -1952,10 +2102,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.64266,
-   "V4": 0.63258,
-   "held_out": 0.5648,
-   "iou": 0.6932,
+   "V0": 0.65374,
+   "V4": 0.65035,
+   "held_out": 0.5657,
+   "iou": 0.697,
    "operator": "edit",
    "parents": [
     "g2c2"
@@ -2014,6 +2164,12 @@
     "ridge_precision": 0.491,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 43.6
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.64266,
+    "V4": 0.63258,
+    "held_out": 0.5648,
+    "iou": 0.6932
    }
   },
   "g6c2": {
@@ -2031,9 +2187,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.5955,
-   "V4": 0.60025,
-   "held_out": 0.491,
+   "V0": 0.59317,
+   "V4": 0.60549,
+   "held_out": 0.5004,
    "iou": 0.7079,
    "operator": "edit",
    "parents": [
@@ -2093,6 +2249,12 @@
     "ridge_precision": 0.41,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 58.2
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.5955,
+    "V4": 0.60025,
+    "held_out": 0.491,
+    "iou": 0.7079
    }
   },
   "g6c3": {
@@ -2110,10 +2272,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.63399,
-   "V4": 0.64818,
-   "held_out": 0.4709,
-   "iou": 0.7207,
+   "V0": 0.64236,
+   "V4": 0.65822,
+   "held_out": 0.5142,
+   "iou": 0.7384,
    "operator": "crossover",
    "parents": [
     "g1c4",
@@ -2173,6 +2335,12 @@
     "ridge_precision": 0.545,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 62.7
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.63399,
+    "V4": 0.64818,
+    "held_out": 0.4709,
+    "iou": 0.7207
    }
   },
   "g6c4": {
@@ -2189,10 +2357,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.63858,
-   "V4": 0.6305,
-   "held_out": 0.5569,
-   "iou": 0.7187,
+   "V0": 0.64274,
+   "V4": 0.63935,
+   "held_out": 0.5583,
+   "iou": 0.7181,
    "operator": "mutation",
    "parents": [
     "g2c2"
@@ -2251,6 +2419,12 @@
     "ridge_precision": 0.557,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 46.0
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.63858,
+    "V4": 0.6305,
+    "held_out": 0.5569,
+    "iou": 0.7187
    }
   },
   "g7c1": {
@@ -2269,9 +2443,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.64064,
-   "V4": 0.65293,
-   "held_out": 0.4995,
+   "V0": 0.6475,
+   "V4": 0.65658,
+   "held_out": 0.4936,
    "iou": 0.7185,
    "operator": "edit",
    "parents": [
@@ -2331,6 +2505,12 @@
     "ridge_precision": 0.479,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 71.9
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.64064,
+    "V4": 0.65293,
+    "held_out": 0.4995,
+    "iou": 0.7185
    }
   },
   "g7c2": {
@@ -2347,10 +2527,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.60105,
-   "V4": 0.63967,
-   "held_out": 0.5063,
-   "iou": 0.7186,
+   "V0": 0.60256,
+   "V4": 0.62952,
+   "held_out": 0.524,
+   "iou": 0.7174,
    "operator": "edit",
    "parents": [
     "g3c2"
@@ -2409,6 +2589,12 @@
     "ridge_precision": 0.526,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 77.9
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.60105,
+    "V4": 0.63967,
+    "held_out": 0.5063,
+    "iou": 0.7186
    }
   },
   "g7c3": {
@@ -2426,10 +2612,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.6659,
-   "V4": 0.67427,
-   "held_out": 0.5261,
-   "iou": 0.747,
+   "V0": 0.65944,
+   "V4": 0.67271,
+   "held_out": 0.5253,
+   "iou": 0.7451,
    "operator": "crossover",
    "parents": [
     "g4c3",
@@ -2489,6 +2675,12 @@
     "ridge_precision": 0.536,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 65.6
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.6659,
+    "V4": 0.67427,
+    "held_out": 0.5261,
+    "iou": 0.747
    }
   },
   "g7c4": {
@@ -2505,10 +2697,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.55173,
-   "V4": 0.55442,
-   "held_out": 0.3612,
-   "iou": 0.7071,
+   "V0": 0.57783,
+   "V4": 0.58761,
+   "held_out": 0.4354,
+   "iou": 0.6621,
    "operator": "mutation",
    "parents": [
     "g1c4"
@@ -2567,6 +2759,12 @@
     "ridge_precision": 0.555,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 58.6
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.55173,
+    "V4": 0.55442,
+    "held_out": 0.3612,
+    "iou": 0.7071
    }
   },
   "g8c1": {
@@ -2584,10 +2782,10 @@
     6
    ],
    "on_list": true,
-   "V0": 0.62179,
-   "V4": 0.662,
-   "held_out": 0.5415,
-   "iou": 0.7748,
+   "V0": 0.61171,
+   "V4": 0.64645,
+   "held_out": 0.4979,
+   "iou": 0.7408,
    "operator": "edit",
    "parents": [
     "g2c2"
@@ -2646,6 +2844,12 @@
     "ridge_precision": 0.505,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 61.2
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.62179,
+    "V4": 0.662,
+    "held_out": 0.5415,
+    "iou": 0.7748
    }
   },
   "g8c2": {
@@ -2663,9 +2867,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.6403,
-   "V4": 0.64934,
-   "held_out": 0.5341,
+   "V0": 0.65504,
+   "V4": 0.66853,
+   "held_out": 0.5383,
    "iou": 0.7325,
    "operator": "edit",
    "parents": [
@@ -2725,6 +2929,12 @@
     "ridge_precision": 0.556,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 59.0
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.6403,
+    "V4": 0.64934,
+    "held_out": 0.5341,
+    "iou": 0.7325
    }
   },
   "g8c3": {
@@ -2742,9 +2952,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.66666,
-   "V4": 0.66917,
-   "held_out": 0.5357,
+   "V0": 0.67185,
+   "V4": 0.67498,
+   "held_out": 0.5515,
    "iou": 0.7318,
    "operator": "crossover",
    "parents": [
@@ -2798,6 +3008,12 @@
     "ridge_precision": 0.532,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 53.9
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.66666,
+    "V4": 0.66917,
+    "held_out": 0.5357,
+    "iou": 0.7318
    }
   },
   "g8c4": {
@@ -2815,9 +3031,9 @@
     6
    ],
    "on_list": true,
-   "V0": 0.47914,
-   "V4": 0.51808,
-   "held_out": 0.3749,
+   "V0": 0.47206,
+   "V4": 0.5103,
+   "held_out": 0.3715,
    "iou": 0.2539,
    "operator": "mutation",
    "parents": [
@@ -2877,6 +3093,332 @@
     "ridge_precision": 0.316,
     "measured_ridge_A": 85.9,
     "simulated_ridge_A": 6.5
+   },
+   "scores_forward_wall0.2_dfoutline": {
+    "V0": 0.47914,
+    "V4": 0.51808,
+    "held_out": 0.3749,
+    "iou": 0.2539
+   }
+  },
+  "g9c1": {
+   "id": "g9c1",
+   "gen": 9,
+   "smiles": "Cc1ccc2c(ccc3c2ccc2c4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4oc23)c1",
+   "formula": "C33H21NO",
+   "rings": [
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.64096,
+   "V4": 0.64355,
+   "held_out": 0.5239,
+   "iou": 0.6762,
+   "operator": "edit",
+   "parents": [
+    "g8c3"
+   ],
+   "reason": "Fixes the strongest mismatch, the empty A3 region. The methyl-naphthalene left end becomes an angular methyl-phenanthrene end that bends down into A3 and leaves a bay at B3. The furan and the carbazole link are kept. Formula C33H21NO.",
+   "seconds": 170.1,
+   "comparison": {
+    "summary": "The candidate captures the elongated, curved overall shape and the band of rings running from B2 down to C3. However, it misses the two branching lobes on the left (A1 and A3) and overshoots at the C3 end. Its biaryl single bond in B2 also simulates brighter and more twisted than the flat, continuous middle seen in the measurement.",
+    "mismatches": [
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright lobe with ridges (4.9 \u00c5) running down-left from the left end. The candidate has no atoms there, so all of it is missing and closest-plane NCC is -0.38. The difference map is red in A3.",
+      "change": "Add a ring or fused unit on the lower-left side of the left terminal unit, pointing toward A3, so the left end branches instead of ending as a straight carbazole.",
+      "confidence": 0.7
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "The measured image shows a bright protrusion at the top-left: 8.0 \u00c5 of ridge, of which 6.3 \u00c5 is missing. There is a strong red spot in the difference map. The candidate's left atoms stop in A2.",
+      "change": "Attach a substituent or extra ring at the upper-left of the left terminal unit, reaching into A1 (for example, move the methyl here or add a small group there).",
+      "confidence": 0.65
+     },
+     {
+      "region": "C3",
+      "kind": "size",
+      "evidence": "The candidate's methylnaphthalene end and its methyl extend past the measured contour. This gives 7.2 \u00c5 of extra ridge, and the difference map is blue in lower C3.",
+      "change": "Shorten the lower-right end: remove the methyl or the terminal benzo ring, or move that mass to the left end of the molecule.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "B2 has 24 \u00c5 of missing ridge. Blue blobs at the B1/B2 boundary and in central B2 show where the simulated carbazole\u2013dibenzofuran single-bond link is brighter, consistent with a twist. The measured middle instead looks like flat, continuous rings with shared edges.",
+      "change": "Replace the -c5 biaryl single bond with a fused connection, giving a flat, continuously fused middle section, or reposition the link so the central ring loops share edges.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B2",
+      "kind": "heteroatom",
+      "evidence": "The furan O sits at the B2/C2 border, while the measured image is brighter than the simulation in lower-right B2 (red spot). This suggests a different contrast pattern or heteroatom placement there.",
+      "change": "Move the O (furan ring) to a different position along the central chain, or test a carbocyclic five-membered ring in its place.",
+      "confidence": 0.3
+     },
+     {
+      "region": "B1",
+      "kind": "position",
+      "evidence": "Along the upper edge of B1, 3.9 \u00c5 of measured ridge is missing and 3.8 \u00c5 of simulated ridge is extra, so the top ring edges are offset.",
+      "change": "Adjust the curvature of the central chain (attachment positions on the dibenzofuran) so the upper ring edges in B1 line up with the measured ridges.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.253,
+    "ridge_precision": 0.345,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 63.2
+   }
+  },
+  "g9c2": {
+   "id": "g9c2",
+   "gen": 9,
+   "smiles": "Cc1ccc2c(ccc3cc4cc(-c5ccc6cc7ccccc7cc6c5)ccc4cc32)c1O",
+   "formula": "C33H22O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.63425,
+   "V4": 0.65684,
+   "held_out": 0.4566,
+   "iou": 0.6557,
+   "operator": "crossover",
+   "parents": [
+    "g4c3",
+    "g3c2"
+   ],
+   "reason": "Takes the all-hexagon methyl-benz[a]anthracene core of g4c3 (a fused hexagon network in B2, as the reports ask) and the anthracene arm from g3c2 for a longer right lobe. Adds g3c2-style OH next to the methyl to form the bright A1 cluster. Formula C33H22O.",
+   "seconds": 150.9,
+   "comparison": {
+    "summary": "The candidate catches the elongated, bent outline but fits poorly (score 0.63, footprint overlap 0.66, ridge recall 0.42). The measured upper-left lobe (A1) and lower-left ridges (A3) are not covered. The candidate's right end, with its biaryl link and OH/CH3 substituents, overshoots and is brighter than the measured image in C2/C3.",
+    "mismatches": [
+     {
+      "region": "A1",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright lobe extending up into A1. It shows as red in the difference map, with 6.9 of 8.5 \u00c5 of ridge missing. No candidate atoms lie in A1; the candidate's left end stops at the A2 border.",
+      "change": "Extend the left end of the core toward the upper left. Either annulate one more ring there or move a side group (e.g. the methyl) to this corner.",
+      "confidence": 0.7
+     },
+     {
+      "region": "C3",
+      "kind": "size",
+      "evidence": "The simulated right end reaches past the measured outline: 7.5 \u00c5 extra ridge, a strong blue region in C2/C3, and C2/C3 NCC of 0.48/0.41. The anthracene terminal ring and the OH/CH3 corner sit beyond the measured molecule.",
+      "change": "Shorten the right end by removing one terminal ring of the anthracene unit, or shift that mass toward the left end.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The simulation shows bright, blurred spots in B2 from the twisted biaryl single bond, which appear as blue spots in the difference map. The measured B2 shows sharp, flat ring loops sharing edges with no raised spot.",
+      "change": "Replace the -c5... single-bond link between the two aromatic units with a ring fusion, giving one planar fused polycycle.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "Measured ridges in A3 (5.2 \u00c5) are entirely missing, and the closest-plane NCC is -0.34. In the measurement the left part extends downward around a dark ring centre at the A2/A3 border; the candidate has nothing there.",
+      "change": "Add a ring fused on the lower side of the left end, making the left part an angular or branched cluster rather than a single row.",
+      "confidence": 0.55
+     },
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "The candidate places the OH and CH3 at the lower-right corner. The measured right end shows no matching protruding feature, and the difference map is blue there, meaning the simulation is too bright.",
+      "change": "Remove the OH/CH3 from the lower-right terminus or relocate them. The upper-left bright protrusion at A1 is a better place for a substituent.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B1",
+      "kind": "position",
+      "evidence": "Measured ridges along the upper edge in B1 are mostly unmatched (3.3 of 4.1 \u00c5 missing). The overall measured shape is more compact and angular, while the candidate is a long curved chain.",
+      "change": "Rearrange the ring connectivity into a more compact, zigzag-angular fused arrangement that fills the upper-left/upper-middle rather than extending to the lower right.",
+      "confidence": 0.35
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.424,
+    "ridge_precision": 0.485,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 74.3
+   }
+  },
+  "g9c3": {
+   "id": "g9c3",
+   "gen": 9,
+   "smiles": "Cc1cc2ccc3ccc4cc(-c5ccc6c(c5)[nH]c5ccccc56)c5ccc(O)c6c(c1)c2c3c4c56",
+   "formula": "C35H21NO",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.44248,
+   "V4": 0.4607,
+   "held_out": 0.3328,
+   "iou": 0.2797,
+   "operator": "jump",
+   "parents": [
+    "g8c3"
+   ],
+   "reason": "New skeleton with 9 rings: a large peri-fused benzo[ghi]perylene block (a compact all-hexagon network to cover A2/A3/B2) carrying methyl and OH at the periphery for the bright A1 feature. A carbazol-2-yl arm reaches across C2-C3. Formula C35H21NO.",
+   "seconds": 128.1,
+   "comparison": {
+    "summary": "Poor fit: the simulated candidate is a compact, strongly protruding blob in C2\u2013C3, and its atoms project onto a near-line from B1 to C3. This suggests the 3D geometry is non-planar or standing up. The measured molecule is a flat, elongated, curved strip of fused rings spanning A1/A2 to C3. Ridge recall is only 0.14 and footprint overlap is 0.28.",
+    "mismatches": [
+     {
+      "region": "B2",
+      "kind": "other",
+      "evidence": "Candidate atoms project as a narrow diagonal line from B1 to C3, so the molecule is tilted or edge-on rather than lying flat. The simulation is a small bright blob covering only C2\u2013C3, while the measured flat footprint spans A2\u2013C3 (overlap 0.28, total simulated ridge 16.8 \u00c5 vs 85.9 \u00c5 measured).",
+      "change": "Use a fully planar polycyclic core that can lie flat. Remove the crowded fusion (the c5ccc(O)c6\u2026c56 closure) that forces helical twisting, or flatten the geometry before simulating.",
+      "confidence": 0.8
+     },
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "19.1 \u00c5 of measured ring ridges in A2 with nothing simulated. The image shows at least two fused hexagonal loops at the left end of the strip.",
+      "change": "Extend the planar fused-ring system leftward by 2\u20133 benzenoid rings so it covers A2.",
+      "confidence": 0.7
+     },
+     {
+      "region": "B2",
+      "kind": "missing ring",
+      "evidence": "23.2 of 26.5 \u00c5 of measured ridges are missing. The difference map shows a strong red band across A2\u2013B2, so the measured image is much brighter where the candidate has no flat rings.",
+      "change": "Place the central fused rings of the core in B2, making the main axis run from A2 through B2 to C3.",
+      "confidence": 0.7
+     },
+     {
+      "region": "C3",
+      "kind": "size",
+      "evidence": "The difference map shows deep blue spots in C2 and C3, meaning the simulation is too bright there. The measured image shows a regular row of parallel, flat ring ridges rather than one bulky protrusion.",
+      "change": "Make the C2\u2013C3 end a flat fused ring row, such as a linear or zigzag acene-like edge. Avoid a twisted or out-of-plane carbazole there.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A3",
+      "kind": "ring shape",
+      "evidence": "The measured molecule is bent: a lobe in A3 (7.9 \u00c5 of ridges) hangs below A2, and B3 is a dark empty notch. The overall shape is a curved or V shape rather than a straight diagonal.",
+      "change": "Arrange the fused rings in a curved, angular annulation so the left end bends down into A3, leaving B3 empty.",
+      "confidence": 0.5
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "An isolated bright, rounded protrusion sits at the upper-left tip in A1 (1.9 \u00c5 missing ridge, red in the difference map). This is typical of a small substituent such as a methyl or OH on the ring edge.",
+      "change": "Move the methyl (or the OH) substituent to the upper-left terminal ring so it points into A1.",
+      "confidence": 0.4
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.137,
+    "ridge_precision": 0.598,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 16.8
+   }
+  },
+  "g9c4": {
+   "id": "g9c4",
+   "gen": 9,
+   "smiles": "Cc1ccc2c(ccc3c4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4oc23)n1",
+   "formula": "C28H18N2O",
+   "rings": [
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.65625,
+   "V4": 0.66386,
+   "held_out": 0.5383,
+   "iou": 0.7224,
+   "operator": "mutation",
+   "parents": [
+    "g8c3"
+   ],
+   "reason": "code fill: 09 neighbour",
+   "seconds": 164.6,
+   "comparison": {
+    "summary": "The candidate covers the central band but fits only moderately (score 0.656, ridge recall 0.35). It misses the downward lobe at lower left (A3) and the bright knob at upper left (A1). It also models the curved outline and the right-hand ladder of rings poorly.",
+    "mismatches": [
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "All 5.1 \u00c5 of measured ridge in A3 has no simulated counterpart, and the closest-plane NCC is -0.59. The measured image shows a loop running from A2 down into A3 around a dark ring centre near the A2/A3 border. The simulation ends flat along the bottom of A2.",
+      "change": "Fuse an extra six-membered ring onto the lower edge of the left-hand (methylpyridine) ring, so the left end turns down into A3 instead of ending in a straight edge.",
+      "confidence": 0.7
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "The measured image has a bright, compact knob protruding up-left in A1. It shows as a strong red spot in the difference map, and 4.7 of its 6.4 \u00c5 of ridge is missing. The candidate's methyl points left into A2 and leaves A1 empty.",
+      "change": "Move the methyl, or another small substituent such as OH or CH3, onto the upper-left carbon of the left ring so that it points into A1.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B3",
+      "kind": "ring shape",
+      "evidence": "The measured outline is a pronounced V/U shape: a left arm running down to A3, a right arm running down to C3, and a deep dark pocket in B3 between them. The candidate is a gentle, shallow arc with no left arm. Ridges in B3 are 4.3 of 4.4 \u00c5 missing.",
+      "change": "Use a more angular (kinked) annulation, so that both ends of the ring system bend toward the bottom and enclose the B3 cavity.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C2",
+      "kind": "ring shape",
+      "evidence": "Measured C2\u2013C3 shows a ladder of parallel, elongated bright bars along the diagonal, which looks like linearly fused six-membered rings and looks slightly raised. The simulated carbazole there gives a compact, irregular cluster: 6.8 \u00c5 extra and 5.7 \u00c5 missing in C2, plus blue spots in the difference map.",
+      "change": "Replace the single-bonded carbazole with a fused linear/angular six-ring segment, or change the attachment point so the rings line up along the C2\u2013C3 diagonal.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B2",
+      "kind": "heteroatom",
+      "evidence": "B2 has the most missing ridge (16.3 \u00c5) and 9.8 \u00c5 of extra ridge. The difference map shows strong blue spots where the simulated furan ring and the connecting single bond sit, so the measured ring centres are offset from the candidate's.",
+      "change": "Rearrange the central core: try a six-membered ring instead of the furan, or move the oxygen and the biaryl link, so the ring centres match the measured dark spots.",
+      "confidence": 0.4
+     },
+     {
+      "region": "B1",
+      "kind": "other",
+      "evidence": "The measured image has a bright ridge bump on the top edge in B1 (3.3 \u00c5 missing), next to the candidate's furan oxygen. The simulation is dimmer there.",
+      "change": "Check whether a substituent or ring edge sits on the upper rim of the central rings, for example a C=O or OH on the top edge.",
+      "confidence": 0.25
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.351,
+    "ridge_precision": 0.496,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 54.0
    }
   }
  },
@@ -2912,6 +3454,47 @@
   {
    "gen": 7,
    "review_notes": "Every candidate scores 0.60-0.67; the best is a fused PAH core joined to carbazole by a single bond (g2c2, g4c3, g7c3). The same mismatches recur: a branched left end with lobes in both A1 and A3, slanted bars in B2, and a twisted or striped single-bond-linked unit in C2-C3. Linear or curved single chains miss the A3 lobe. These children try a branched left end (triphenylene-like or benzanthrone), changing the carbazole's attachment point, and a different O-heterocycle core."
+  },
+  {
+   "gen": 8,
+   "evaluator_switch": {
+    "old": "forward_wall0.2_dfoutline",
+    "new": "forward_wall0.2_dfoutline_noq",
+    "at": "2026-12-17 22:14"
+   }
+  },
+  {
+   "gen": 8,
+   "review_notes": "Every report points to the same misses: an angular extension into A3, a bright raised group at A1, and an elongated right lobe running diagonally down into C3. All-hexagon central cores (g4c3, g3c2) score about as well as the furan core, so the B2 heteroatom remains open. Biaryl-linked carbazoles plateau near 0.67, so the right-hand unit may need to be longer or fused."
+  },
+  {
+   "gen": 9,
+   "rejected": {
+    "operator": "grow",
+    "parents": [
+     "g8c3"
+    ],
+    "smiles": "Cc1ccc2c(ccc3c4cc(-c5ccc6c(c5)[nH]c5ccc7ccccc7c56)ccc4oc23)c1",
+    "reason": "Keeps the g8c3 core and fuses one extra benzo ring onto the outer ring of the carbazole. This lengthens the right arm diagonally into C3, where the reports show an elongated bright lobe with missing ridge. Formula C33H21NO.",
+    "rejected": "grow too similar (Tanimoto 0.78 > 0.75)"
+   }
+  },
+  {
+   "gen": 8,
+   "retry_notes": "Best candidates share a naphthobenzofuran or extended acene core with a 2-carbazolyl arm. The main mismatches are a missing ring in A3 (an angular left terminus), a bright protrusion in A1, and a fused-looking diagonal strip at C2\u2013C3. The rejected grow changed only the carbazole and stayed too similar to g8c3. This replacement grows the left end instead, inserting a benzo ring so the naphtho unit becomes a phenanthro unit.",
+   "n_rejected": 1
+  },
+  {
+   "gen": 9,
+   "rejected": {
+    "operator": "grow",
+    "parents": [
+     "g8c3"
+    ],
+    "smiles": "Cc1ccc2c(c1)ccc1c2ccc2c1oc1ccc(-c3ccc4c(c3)[nH]c3ccccc34)cc12",
+    "reason": "Keeps g8c3's benzofuran\u2013carbazole core and inserts one fused six-membered ring between the methyl ring and the furan-fused ring. This lengthens and angles the left terminus (phenanthro-benzofuran), filling the A3 ridges while keeping the methyl on the outer edge. The left-block topology changes more than the rejected carbazole-benzo grow did, which should lower the similarity. Formula is C33H21NO, which is on the list.",
+    "rejected": "duplicate"
+   }
   }
  ],
  "model": "claude-opus-5-5",
@@ -2927,67 +3510,88 @@
   "o_max": 3,
   "dbe_per_c": 0.4
  },
+ "effort": "high",
+ "known": false,
+ "elements": null,
  "outline": {
   "length_A": 21.2,
   "width_A": 11.8,
   "area_A2": 164
  },
- "forward_dir": "forward_wall0.2_dfoutline",
+ "forward_dir": "forward_wall0.2_dfoutline_noq",
+ "noq": true,
+ "jumps": true,
  "best_history": [
   {
    "gen": 0,
    "id": "g0c3",
-   "V0": 0.63727,
-   "smiles": "c1ccc2cc(Oc3ccc4cc5ccccc5cc4c3)ccc2c1"
+   "V0": 0.64225,
+   "smiles": "c1ccc2cc(Oc3ccc4cc5ccccc5cc4c3)ccc2c1",
+   "rescored": true
   },
   {
    "gen": 1,
-   "id": "g1c4",
-   "V0": 0.66503,
-   "smiles": "O=C1c2cc(-c3ccc4cc5ccccc5cc4c3)ccc2-c2ccc3ccccc3c21"
+   "id": "g1c1",
+   "V0": 0.66341,
+   "smiles": "Cc1ccc2c(ccc3c4cc(-c5ccc6cc7ccccc7cc6c5)ccc4oc23)c1",
+   "rescored": true
   },
   {
    "gen": 2,
    "id": "g2c2",
-   "V0": 0.66803,
-   "smiles": "c1ccc2c(c1)ccc1cc3cc(-c4ccc5c(c4)[nH]c4ccccc45)ccc3cc12"
+   "V0": 0.66669,
+   "smiles": "c1ccc2c(c1)ccc1cc3cc(-c4ccc5c(c4)[nH]c4ccccc45)ccc3cc12",
+   "rescored": true
   },
   {
    "gen": 3,
    "id": "g2c2",
-   "V0": 0.66803,
-   "smiles": "c1ccc2c(c1)ccc1cc3cc(-c4ccc5c(c4)[nH]c4ccccc45)ccc3cc12"
+   "V0": 0.66669,
+   "smiles": "c1ccc2c(c1)ccc1cc3cc(-c4ccc5c(c4)[nH]c4ccccc45)ccc3cc12",
+   "rescored": true
   },
   {
    "gen": 4,
-   "id": "g2c2",
-   "V0": 0.66803,
-   "smiles": "c1ccc2c(c1)ccc1cc3cc(-c4ccc5c(c4)[nH]c4ccccc45)ccc3cc12"
+   "id": "g4c3",
+   "V0": 0.66699,
+   "smiles": "Cc1ccc2c(ccc3cc4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4cc32)c1",
+   "rescored": true
   },
   {
    "gen": 5,
-   "id": "g2c2",
-   "V0": 0.66803,
-   "smiles": "c1ccc2c(c1)ccc1cc3cc(-c4ccc5c(c4)[nH]c4ccccc45)ccc3cc12"
+   "id": "g4c3",
+   "V0": 0.66699,
+   "smiles": "Cc1ccc2c(ccc3cc4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4cc32)c1",
+   "rescored": true
   },
   {
    "gen": 6,
-   "id": "g2c2",
-   "V0": 0.66803,
-   "smiles": "c1ccc2c(c1)ccc1cc3cc(-c4ccc5c(c4)[nH]c4ccccc45)ccc3cc12"
+   "id": "g4c3",
+   "V0": 0.66699,
+   "smiles": "Cc1ccc2c(ccc3cc4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4cc32)c1",
+   "rescored": true
   },
   {
    "gen": 7,
-   "id": "g2c2",
-   "V0": 0.66803,
-   "smiles": "c1ccc2c(c1)ccc1cc3cc(-c4ccc5c(c4)[nH]c4ccccc45)ccc3cc12"
+   "id": "g4c3",
+   "V0": 0.66699,
+   "smiles": "Cc1ccc2c(ccc3cc4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4cc32)c1",
+   "rescored": true
   },
   {
    "gen": 8,
-   "id": "g2c2",
-   "V0": 0.66803,
-   "smiles": "c1ccc2c(c1)ccc1cc3cc(-c4ccc5c(c4)[nH]c4ccccc45)ccc3cc12"
+   "id": "g8c3",
+   "V0": 0.67185,
+   "smiles": "Cc1ccc2c(ccc3c4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4oc23)c1",
+   "rescored": true
+  },
+  {
+   "gen": 9,
+   "id": "g8c3",
+   "V0": 0.67185,
+   "smiles": "Cc1ccc2c(ccc3c4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4oc23)c1"
   }
  ],
- "minutes": 139.1
+ "stop": "max generations",
+ "minutes": 46.9
 }

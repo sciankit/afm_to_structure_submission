@@ -44,3 +44,133 @@ gen 7: best g2c2 V0 0.6680 cost $3.39
   g8c2 V0 0.6403 V4 0.6493 C30H19N c1ccc2c(c1)ccc1cc3cc(-c4ccc5[nH]c6ccccc6c5c4)ccc3cc12
   g8c3 V0 0.6667 V4 0.6692 C29H19NO Cc1ccc2c(ccc3c4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4oc23)c1
   g8c4 V0 0.4791 V4 0.5181 C29H17NO O=C1c2ccccc2-c2ccc(-c3ccc4c(c3)[nH]c3ccccc34)c3cccc1c23
+gen 8: best g2c2 V0 0.6680 cost $3.80
+=== resume 20:06 with charges-off evaluator (EXP12_NOQ=1) ===
+evaluator switch: forward_wall0.2_dfoutline -> forward_wall0.2_dfoutline_noq, rescoring 37 candidates
+  g0c1 V0 0.5640 -> 0.5752 (58 s)
+  g0c2 V0 0.6257 -> 0.6207 (144 s)
+  g0c3 V0 0.6373 -> 0.6422 (130 s)
+  g0c4 V0 0.5166 -> 0.5203 (147 s)
+  g0c5 V0 0.6203 -> 0.6346 (312 s)
+  g1c1 V0 0.6568 -> 0.6634 (345 s)
+  g1c2 V0 0.6486 -> 0.6431 (363 s)
+  g1c3 V0 0.6499 -> 0.6633 (201 s)
+  g1c4 V0 0.6650 -> 0.6633 (176 s)
+  g2c1 V0 0.6067 -> 0.6005 (222 s)
+=== resume 20:48 charges off + jumps (EXP12_JUMPS=1), 10 generations; g8_review set aside ===
+evaluator switch: forward_wall0.2_dfoutline -> forward_wall0.2_dfoutline_noq, rescoring 37 candidates
+  g0c1 V0 0.5640 -> 0.5752 (0 s)
+  g0c2 V0 0.6257 -> 0.6207 (0 s)
+  g0c3 V0 0.6373 -> 0.6422 (0 s)
+  g0c4 V0 0.5166 -> 0.5203 (0 s)
+  g0c5 V0 0.6203 -> 0.6346 (0 s)
+  g1c1 V0 0.6568 -> 0.6634 (0 s)
+  g1c2 V0 0.6486 -> 0.6431 (0 s)
+  g1c3 V0 0.6499 -> 0.6633 (0 s)
+  g1c4 V0 0.6650 -> 0.6633 (0 s)
+  g2c1 V0 0.6067 -> 0.6005 (0 s)
+  g2c2 V0 0.6680 -> 0.6667 (0 s)
+  g2c3 V0 0.6160 -> 0.6238 (148 s)
+  g2c4 V0 0.5645 -> 0.5663 (181 s)
+=== resume 21:00 with grow (1 edit, 1 crossover, 1 grow <= 0.75 + new ring, 1 jump <= 0.6, one retry) ===
+evaluator switch: forward_wall0.2_dfoutline -> forward_wall0.2_dfoutline_noq, rescoring 37 candidates
+  g0c1 V0 0.5640 -> 0.5752 (0 s)
+  g0c2 V0 0.6257 -> 0.6207 (0 s)
+  g0c3 V0 0.6373 -> 0.6422 (0 s)
+  g0c4 V0 0.5166 -> 0.5203 (0 s)
+  g0c5 V0 0.6203 -> 0.6346 (0 s)
+  g1c1 V0 0.6568 -> 0.6634 (0 s)
+  g1c2 V0 0.6486 -> 0.6431 (0 s)
+  g1c3 V0 0.6499 -> 0.6633 (0 s)
+  g1c4 V0 0.6650 -> 0.6633 (0 s)
+  g2c1 V0 0.6067 -> 0.6005 (0 s)
+  g2c2 V0 0.6680 -> 0.6667 (0 s)
+  g2c3 V0 0.6160 -> 0.6238 (0 s)
+  g2c4 V0 0.5645 -> 0.5663 (0 s)
+  g3c1 V0 0.5997 -> 0.6065 (0 s)
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using MACE-OFF23 MODEL for MACECalculator with ~/.cache/mace/MACE-OFF23_small.model
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+Initializing an OpenCL environment on Apple
+INFO:ppafm.oclUtils:Initializing an OpenCL environment on Apple
+loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+INFO:ppafm.common:loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+INFO:ppafm.common:loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+  g3c2 V0 0.6630 -> 0.6664 (229 s)
+  g3c3 V0 0.6619 -> 0.6571 (242 s)
+  g3c4 V0 0.4954 -> 0.4857 (314 s)
+  g4c1 V0 0.5866 -> 0.5872 (141 s)
+  g4c2 V0 0.5605 -> 0.5746 (114 s)
+  g4c3 V0 0.6676 -> 0.6670 (320 s)
+  g4c4 V0 0.5717 -> 0.5769 (149 s)
+  g5c1 V0 0.6084 -> 0.6127 (149 s)
+  g5c2 V0 0.6216 -> 0.6241 (230 s)
+  g5c3 V0 0.6518 -> 0.6522 (231 s)
+  g5c4 V0 0.6398 -> 0.6366 (224 s)
+=== resume 21:39 with grow, jump limit 0.6, no O-O or N-O in the fill-up ===
+evaluator switch: forward_wall0.2_dfoutline -> forward_wall0.2_dfoutline_noq, rescoring 37 candidates
+  g0c1 V0 0.5640 -> 0.5752 (0 s)
+  g0c2 V0 0.6257 -> 0.6207 (0 s)
+  g0c3 V0 0.6373 -> 0.6422 (0 s)
+  g0c4 V0 0.5166 -> 0.5203 (0 s)
+  g0c5 V0 0.6203 -> 0.6346 (0 s)
+  g1c1 V0 0.6568 -> 0.6634 (0 s)
+  g1c2 V0 0.6486 -> 0.6431 (0 s)
+  g1c3 V0 0.6499 -> 0.6633 (0 s)
+  g1c4 V0 0.6650 -> 0.6633 (0 s)
+  g2c1 V0 0.6067 -> 0.6005 (0 s)
+  g2c2 V0 0.6680 -> 0.6667 (0 s)
+  g2c3 V0 0.6160 -> 0.6238 (0 s)
+  g2c4 V0 0.5645 -> 0.5663 (0 s)
+  g3c1 V0 0.5997 -> 0.6065 (0 s)
+  g3c2 V0 0.6630 -> 0.6664 (0 s)
+  g3c3 V0 0.6619 -> 0.6571 (0 s)
+  g3c4 V0 0.4954 -> 0.4857 (0 s)
+  g4c1 V0 0.5866 -> 0.5872 (0 s)
+  g4c2 V0 0.5605 -> 0.5746 (0 s)
+  g4c3 V0 0.6676 -> 0.6670 (0 s)
+  g4c4 V0 0.5717 -> 0.5769 (0 s)
+  g5c1 V0 0.6084 -> 0.6127 (0 s)
+  g5c2 V0 0.6216 -> 0.6241 (0 s)
+  g5c3 V0 0.6518 -> 0.6522 (0 s)
+  g5c4 V0 0.6398 -> 0.6366 (0 s)
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using MACE-OFF23 MODEL for MACECalculator with ~/.cache/mace/MACE-OFF23_small.model
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+Initializing an OpenCL environment on Apple
+INFO:ppafm.oclUtils:Initializing an OpenCL environment on Apple
+loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+INFO:ppafm.common:loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+INFO:ppafm.common:loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+  g6c1 V0 0.6427 -> 0.6537 (74 s)
+  g6c2 V0 0.5955 -> 0.5932 (242 s)
+  g6c3 V0 0.6340 -> 0.6424 (243 s)
+  g6c4 V0 0.6386 -> 0.6427 (77 s)
+  g7c1 V0 0.6406 -> 0.6475 (182 s)
+  g7c2 V0 0.6010 -> 0.6026 (198 s)
+  g7c3 V0 0.6659 -> 0.6594 (219 s)
+  g7c4 V0 0.5517 -> 0.5778 (74 s)
+  g8c1 V0 0.6218 -> 0.6117 (261 s)
+  g8c2 V0 0.6403 -> 0.6550 (242 s)
+  g8c3 V0 0.6667 -> 0.6718 (142 s)
+  g8c4 V0 0.4791 -> 0.4721 (108 s)
+resume: review of generation 8
+  g9c1 V0 0.6410 V4 0.6435 C33H21NO Cc1ccc2c(ccc3c2ccc2c4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4oc23)c1
+  g9c2 V0 0.6342 V4 0.6568 C33H22O Cc1ccc2c(ccc3cc4cc(-c5ccc6cc7ccccc7cc6c5)ccc4cc32)c1O
+  rejected grow too similar (Tanimoto 0.78 > 0.75): Cc1ccc2c(ccc3c4cc(-c5ccc6c(c5)[nH]c5ccc7ccccc7c56)ccc4oc23)c1
+  g9c3 V0 0.4425 V4 0.4607 C35H21NO Cc1cc2ccc3ccc4cc(-c5ccc6c(c5)[nH]c5ccccc56)c5ccc(O)c6c(c1)c2c3c4c56
+  g9c4 V0 0.6562 V4 0.6639 C28H18N2O Cc1ccc2c(ccc3c4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4oc23)n1
+gen 9: best g8c3 V0 0.6718 cost $4.48
+stop: max generations cost $ 4.48
+{'gen': 0, 'id': 'g0c3', 'V0': 0.64225, 'smiles': 'c1ccc2cc(Oc3ccc4cc5ccccc5cc4c3)ccc2c1', 'rescored': True}
+{'gen': 1, 'id': 'g1c1', 'V0': 0.66341, 'smiles': 'Cc1ccc2c(ccc3c4cc(-c5ccc6cc7ccccc7cc6c5)ccc4oc23)c1', 'rescored': True}
+{'gen': 2, 'id': 'g2c2', 'V0': 0.66669, 'smiles': 'c1ccc2c(c1)ccc1cc3cc(-c4ccc5c(c4)[nH]c4ccccc45)ccc3cc12', 'rescored': True}
+{'gen': 3, 'id': 'g2c2', 'V0': 0.66669, 'smiles': 'c1ccc2c(c1)ccc1cc3cc(-c4ccc5c(c4)[nH]c4ccccc45)ccc3cc12', 'rescored': True}
+{'gen': 4, 'id': 'g4c3', 'V0': 0.66699, 'smiles': 'Cc1ccc2c(ccc3cc4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4cc32)c1', 'rescored': True}
+{'gen': 5, 'id': 'g4c3', 'V0': 0.66699, 'smiles': 'Cc1ccc2c(ccc3cc4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4cc32)c1', 'rescored': True}
+{'gen': 6, 'id': 'g4c3', 'V0': 0.66699, 'smiles': 'Cc1ccc2c(ccc3cc4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4cc32)c1', 'rescored': True}
+{'gen': 7, 'id': 'g4c3', 'V0': 0.66699, 'smiles': 'Cc1ccc2c(ccc3cc4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4cc32)c1', 'rescored': True}
+{'gen': 8, 'id': 'g8c3', 'V0': 0.67185, 'smiles': 'Cc1ccc2c(ccc3c4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4oc23)c1', 'rescored': True}
+{'gen': 9, 'id': 'g8c3', 'V0': 0.67185, 'smiles': 'Cc1ccc2c(ccc3c4cc(-c5ccc6c(c5)[nH]c5ccccc56)ccc4oc23)c1'}

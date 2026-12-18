@@ -252,7 +252,7 @@ para([("Limits. ", "b"),
       ("The ranking test uses pools of five and six candidates on the molecules the settings were chosen on. Each "
        "setting and each model ran once, and the reference runs stopped after generation 0.", "")])
 para([("Next steps. ", "b"),
-      ("(1) Finish the runs with jumps and grow on M1 and M3, and run the reference molecules the same way. "
+      ("(1) Run the reference molecules through all generations with jumps and grow, as on the meteorite molecules. "
        "(2) Test the score on larger candidate pools. (3) Pass the best cores to our team's hrafm-search "
        "(github.com/mpetro03/hrafm-search), which fits side groups site by site.", "")])
 para([("Code and data. ", "b"),

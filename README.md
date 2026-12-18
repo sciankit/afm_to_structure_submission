@@ -22,10 +22,9 @@ model weights and paper figures are not included.
 | Told only "C, H, N, O", the loop proposes TOAT in its first generation and ranks it first | [TOAT best vs truth](experiments/12_ridge_agent_loop/runs/TOAT/xhigh1_noq/best_vs_truth.png) |
 | On TOAT-Cl-2Br the loop finds the right core with halogens on the right three sites | best seed is TOAT with three Br, where the truth has two Br and one Cl |
 | Bold "jump" proposals get the search out of small edits | on meteorite molecule M4 the first jump generation raised the best score from 0.599 to 0.644; after twelve generations the best is 0.657 |
-| On meteorite molecule M1 the loop improves over generations and proposes linked ring units, like the published potential structure | best score 0.60 to 0.70 over four runs |
+| On meteorite molecule M1 the loop improves over generations and proposes linked ring units, like the published potential structure | best score 0.59 to 0.70 over four runs |
 
-No meteorite candidate here is claimed as an identification. The M1 and M3 runs were still going when this was
-pushed.
+No meteorite candidate here is claimed as an identification.
 
 ## Architecture
 
@@ -210,9 +209,11 @@ crossover and a mutation; jumps start at generation 5 and grow at generation 9.*
 *M4, every candidate by generation with its score and operator; a box marks a new best. The jump in generation 5
 brings the eight-ring fused fan, and later edits and crossovers add NH2, OH and a methyl to it.*
 
-On M3, the largest molecule, every generation keeps a three-armed layout like the published potential structure:
-a central ring with three polycyclic arms. The best after six generations scores 0.38, because the relaxed third arm
-twists out of plane and leaves part of the molecule uncovered.
+On M3, the largest molecule, every generation keeps a three-armed layout like the published potential structure.
+Until generation 7 the best was a central ring with three polycyclic arms at 0.38, because the relaxed third arm
+twists out of plane and leaves part of the molecule uncovered. In generation 8 a jump to a flat truxene core, with
+three CH2 bridges and naphthyl and pyrenyl arms (C63H38), raised the best to 0.396. Its outline overlap is only 0.53,
+so M3 is still far from a match.
 
 **Flat, but not only fused.** The 0.2 eV/Å² wall keeps rings joined by single bonds close to one plane, so the loop can
 test linked units against a flat-lying measurement as well as fused plates.
@@ -248,7 +249,7 @@ runs were scored with point charges on; the table gives the best structures resc
 |---|---|---|---|---|
 | 1 | Opus 5.5 | 5 | fused C28H20O | 0.661 |
 | 2 | Opus 5.5 | 5 | linked C22H18 | 0.592 |
-| 3 | Opus 5.5 | 10 (generation 9 running with the final model, jumps and grow) | linked C30H19N | 0.667 |
+| 3 | Opus 5.5 | 10 (rescored with the final model; jumps and grow in the last generation) | carbazole linked to a methyl naphthobenzofuran, C29H19NO | 0.672 |
 | 4 | Fable 5.2 | 10 | bent fused plate with a furan ring, C29H22O | 0.698 |
 
 Once the agents were allowed rings joined by single bonds, runs 2 and 3 proposed phenyl or carbazole units linked to

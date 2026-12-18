@@ -206,7 +206,7 @@ title(s, "What works, what comes next", color=WHITE)
 cols = [("Works", ["Code simulates and scores every candidate the agents write",
                    "Without point charges, the truth scores first on all three reference molecules",
                    "On meteorite M4, bold jumps lifted the best from 0.60 to 0.64 in one generation"]),
-        ("Next", ["Finish the runs with jumps and grow on M1 and M3; M1 reaches 0.70 so far",
+        ("Next", ["Run the reference molecules through all generations with jumps and grow",
                   "Test the score on larger candidate pools",
                   "Hand the best cores to hrafm-search for side groups"])]
 for k, (head, items) in enumerate(cols):
@@ -222,7 +222,7 @@ text(s, 0.6, 6.35, W - 1.2, 0.8, ["github.com/sciankit/afm_to_structure_submissi
 notes(s, "What works: the agents only write molecules, and physics decides which one wins. Bold jumps "
          "move the search where small edits stall: on meteorite M4 one generation of jumps lifted the best score "
          "from 0.60 to 0.64. No meteorite candidate is an identification yet. "
-         "Next we finish the runs on M1 and M3, test the score on more candidates, and hand the best "
+         "Next we run the reference molecules through all generations, test the score on more candidates, and hand the best "
          "cores to our team's hrafm-search. Thank you.")
 
 prs.core_properties.author = "Nishant Kumar, Ankit Bansal, Mikhail Petrov"

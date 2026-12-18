@@ -1,0 +1,98 @@
+generation 0: design agent
+  g0c1 V0 0.3075 V4 0.3694 C54H30 c1cc2ccc3ccc(-c4cc(-c5ccc6ccc7cccc8ccc5c6c78)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)c4ccc(c1)c2c34
+  g0c2 V0 0.3631 V4 0.3791 C54H30 c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c4)ccc-2c13
+  g0c3 V0 0.3668 V4 0.3662 C52H30 c1ccc2c(c1)cc(-c1cc(-c3ccc4ccc5cccc6ccc3c4c56)cc(-c3ccc4ccc5cccc6ccc3c4c56)c1)c1ccccc12
+  g0c4 V0 0.3581 V4 0.3523 C54H30O c1cc2ccc3ccc(-c4cc(-c5ccc6c(ccc7c8ccccc8oc67)c5)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)c4ccc(c1)c2c34
+  g0c5 V0 0.3678 V4 0.3665 C58H32 c1cc2ccc3ccc(-c4cc(-c5cc6cccc7c8cccc9cccc(c(c5)c67)c98)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)c4ccc(c1)c2c34
+gen 0: best g0c2 V0 0.3631 cost $0.55
+  g1c1 V0 0.3993 V4 0.4171 C54H30 c1ccc2cc(-c3cc4ccc5c(-c6ccc7ccccc7c6)cc6ccc7c(-c8ccc9ccccc9c8)cc8ccc3c3c8c7c6c5c43)ccc2c1
+  g1c2 V0 0.3793 V4 0.4193 C52H30 c1ccc2cc(-c3cc4ccc5c(-c6ccc7ccccc7c6)cc6ccc7c(-c8ccc9ccccc9c8)ccc8c(c3)c4c5c6c78)ccc2c1
+  g1c3 V0 0.3596 V4 0.3594 C54H30 c1ccc(-c2cc(-c3ccc4c5c(cccc35)-c3ccccc3-4)c3ccc4c(-c5ccc6c7c(cccc57)-c5ccccc5-6)ccc5ccc2c3c54)cc1
+  g1c4 V0 0.3629 V4 0.3911 C53H30 c1ccc(-c2cc3ccc4c(-c5ccc6c(c5)Cc5ccccc5-6)cc5ccc6c(-c7ccc8ccccc8c7)cc7ccc2c2c3c4c5c6c72)cc1
+=== resume 20:48 to 10 generations with jumps (EXP12_JUMPS=1); g1_review set aside ===
+resume: review of generation 1
+  g2c1 V0 0.4132 V4 0.4126 C54H30 c1ccc(-c2cc3ccc4c(-c5ccc6ccccc6c5)cc5c(-c6ccc7ccccc7c6)cc6c7ccccc7c7ccc2c2c3c4c5c6c72)cc1
+  g2c2 V0 0.3620 V4 0.3604 C60H32 c1ccc2cc(-c3cc4ccc5c(-c6ccc7ccc8cccc9ccc6c7c89)cc6ccc7c(-c8ccc9ccccc9c8)cc8ccc3c3c8c7c6c5c43)ccc2c1
+  rejected jump, Tanimoto 0.71: c1cc2ccc3ccc(-c4cc5ccc6c7ccccc7c7ccc8c(-c9ccc%10ccc%11cccc%12ccc9c%10c%11%12)cc9ccc4c4c9c8c7c6c54)c4ccc(c1)c2c34
+  rejected jump, Tanimoto 0.66: c1ccc(-c2cc3c(-c4ccc5ccc6cccc7ccc4c5c67)cc4cccc5c6cc(-c7ccc8ccc9cccc%10ccc7c8c9%10)cc7ccc2c(c76)c3c45)cc1
+  g2c3 V0 0.3541 V4 0.3532 C54H30 C(=C1C=C(c2ccc3c4c(cccc24)-c2ccccc2-3)C=C1c1ccc2c3c(cccc13)-c1ccccc1-2)c1ccc2c3c(cccc13)-c1ccccc1-2
+  g2c4 V0 0.3412 V4 0.3527 C53H29N c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)nc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c4)ccc-2c13
+gen 2: best g0c2 V0 0.3631 cost $1.68
+=== resume 21:06 with grow (1 edit, 1 crossover, 1 grow <= 0.75 + new ring, 1 jump <= 0.6, one retry) ===
+resume: review of generation 2
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using MACE-OFF23 MODEL for MACECalculator with ~/.cache/mace/MACE-OFF23_small.model
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+Initializing an OpenCL environment on Apple
+INFO:ppafm.oclUtils:Initializing an OpenCL environment on Apple
+loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+INFO:ppafm.common:loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+INFO:ppafm.common:loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+  g3c1 V0 0.3900 V4 0.4265 C52H28 c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c5cc6c(cc5c4)-c4cccc5cccc-6c45)ccc-2c13
+  g3c2 V0 0.3816 V4 0.3740 C54H30 c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)ccc-2c13
+  g3c3 V0 0.3495 V4 0.3519 C58H30 c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5cc7ccccc7cc5-6)cc5c4-c4ccc6c7c(ccc-5c47)-c4ccccc4-6)ccc-2c13
+  rejected jump too similar (Tanimoto 0.70 > 0.6): c1ccc2c(c1)-c1ccc3c4cc(-c5ccc6ccc7cccc8ccc5c6c78)cc5cc(-c6ccc7ccc8cccc9ccc6c7c89)cc(c6ccc-2c1c36)c54
+  rejected jump too similar (Tanimoto 0.66 > 0.6): c1ccc(-c2ccc3c(-c4cc5ccc6ccc7ccc8ccc9ccc4c4c9c8c7c6c54)cc4ccc(-c5ccc6ccc7cccc8ccc5c6c78)cc4c3c2)cc1
+  g3c4 V0 0.3490 V4 0.3477 C53H29N c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6ccc7cccc8ncc5c6c78)c4)ccc-2c13
+gen 3: best g3c2 V0 0.3816 cost $2.60
+  g4c1 V0 0.4327 V4 0.4328 C58H32 c1ccc2cc(-c3cc4c(-c5ccc6ccccc6c5)cc5c6ccccc6c6ccc7c(-c8ccc9ccccc9c8)cc8ccc3c3c8c7c6c5c43)ccc2c1
+  g4c2 V0 0.4078 V4 0.4071 C60H32 c1ccc(-c2cc3ccc4c(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc5c(-c6ccc7ccccc7c6)cc6c7ccccc7c7ccc2c2c3c4c5c6c72)cc1
+  g4c3 V0 0.3689 V4 0.3671 C58H32 c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c5ccc(-c6ccc7ccc8cccc9ccc6c7c89)cc5c4)ccc-2c13
+  rejected jump too similar (Tanimoto 0.75 > 0.6): c1ccc(-c2cc3ccc4c(-c5cc6ccccc6c6ccccc56)cc5ccc6c(-c7ccc8c9c(cccc79)-c7ccccc7-8)cc7ccc2c2c7c6c5c4c32)cc1
+  g4c4 V0 0.3705 V4 0.3907 C60H30 c1ccc(-c2cc3c4cccc5c6cc(-c7ccccc7)cc7c8cccc9c%10cc(-c%11ccccc%11)cc%11c%12cccc%13c(c2)c3c2c(c45)c(c67)c(c89)c(c%11%10)c2c%13%12)cc1
+gen 4: best g3c2 V0 0.3816 cost $3.40
+=== resume 21:39 with grow, jump limit 0.7, no O-O or N-O in the fill-up ===
+resume: review of generation 4
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using MACE-OFF23 MODEL for MACECalculator with ~/.cache/mace/MACE-OFF23_small.model
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+Initializing an OpenCL environment on Apple
+INFO:ppafm.oclUtils:Initializing an OpenCL environment on Apple
+loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+INFO:ppafm.common:loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+INFO:ppafm.common:loadSpecies from .venv/lib/python3.11/site-packages/ppafm/defaults/atomtypes.ini
+  g5c1 V0 0.4107 V4 0.4090 C54H30 c1ccc(-c2ccc3ccc4c(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c5ccc2c3c45)cc1
+  g5c2 V0 0.3576 V4 0.3824 C52H28 c1ccc(-c2cc3ccc4c(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc5ccc6c(-c7ccccc7)cc7ccc2c2c7c6c5c4c32)cc1
+  g5c3 V0 0.3684 V4 0.3841 C60H32 c1ccc2c(c1)-c1cccc3c(-c4cc(-c5cc6ccc7ccc8ccc9cccc%10c(c5)c6c7c8c9%10)cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c4)ccc-2c13
+  g5c4 V0 0.3705 V4 0.3703 C58H30 c1ccc(-c2cc3ccc4cc(-c5cc6ccc7ccc8ccc9ccc%10ccc5c5c%10c9c8c7c65)c5ccc6cc(-c7ccccc7)cc7c(c2)c3c4c5c67)cc1
+gen 5: best g3c2 V0 0.3816 cost $3.99
+  g6c1 V0 0.4018 V4 0.4002 C58H32 c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c5cc(-c6ccc7ccc8cccc9ccc6c7c89)ccc5c4)ccc-2c13
+  g6c2 V0 0.4354 V4 0.4471 C60H32 c1ccc(-c2cc3c(-c4ccc5c6c(cccc46)-c4ccccc4-5)cc4c5ccccc5c5ccc6c(-c7ccc8ccccc8c7)cc7ccc2c2c7c6c5c4c32)cc1
+  g6c3 V0 0.3700 V4 0.3682 C56H30 c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6ccc7cccc8ccc5c6c78)cc5c4ccc4cc6c7c(cccc7c45)-c4ccccc4-6)ccc-2c13
+  g6c4 V0 0.3552 V4 0.3600 C60H32 c1ccc(-c2c3cccc4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c5cc6c(-c7ccc8c9c(cccc79)-c7ccccc7-8)ccc7ccc2c(c76)c5c43)cc1
+gen 6: best g3c2 V0 0.3816 cost $4.72
+  g7c1 V0 0.3875 V4 0.3868 C60H30 c1ccc2c(c1)-c1cccc3c(-c4cc5ccc6ccc7c(-c8ccc9c%10c(cccc8%10)-c8ccccc8-9)cc8c9ccccc9c9ccc4c4c5c6c7c8c94)ccc-2c13
+  g7c2 V0 0.3660 V4 0.3676 C56H30 c1ccc(-c2cc3ccc4c(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc5c(-c6ccccc6)cc6c7ccccc7c7ccc2c2c3c4c5c6c72)cc1
+  rejected grow too similar (Tanimoto 0.81 > 0.75): c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6c7cccc8cccc(c9cccc5c96)c87)c4)ccc-2c13
+  rejected jump too similar (Tanimoto 0.77 > 0.7): c1ccc2c(c1)-c1cccc3c(-c4cc5ccc6c(-c7ccc8ccccc8c7)cc7ccc8c(-c9cccc%10ccccc9%10)cc9ccc4c4c5c6c7c8c94)ccc-2c13
+  g7c3 V0 0.3708 V4 0.3823 C66H36 c1ccc2c(c1)-c1cccc3c(-c4ccc5c(c4)c4cc(-c6ccc7c(c6)-c6cccc8cccc-7c68)ccc4c4ccc(-c6ccc7ccc8cccc9ccc6c7c89)cc45)ccc-2c13
+  rejected jump too similar (Tanimoto 0.81 > 0.7): c1ccc(-c2cc3cc4ccc5c(-c6ccc7ccccc7c6)cc6ccc7cc8cc(-c9ccc%10ccccc%10c9)c9ccc2c2c3c3c4c5c6c7c3c8c92)cc1
+  g7c4 V0 0.3700 V4 0.3690 C54H30O Oc1cc2c3c(ccc(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)c3c1)-c1ccccc1-2
+gen 7: best g3c2 V0 0.3816 cost $5.85
+  g8c1 V0 0.3446 V4 0.3404 C54H30 c1ccc2c(c1)-c1cccc3c(-c4cc(-c5cc6ccc7cccc8ccc(c5)c6c78)cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c4)ccc-2c13
+  g8c2 V0 0.3929 V4 0.3987 C54H30O c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c(ccc7c8ccccc8oc67)c5)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)ccc-2c13
+  rejected grow too similar (Tanimoto 0.79 > 0.75): c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c5c(c4)-c4cc6cccc7ccc8ccc-5c4c8c76)ccc-2c13
+  rejected jump too similar (Tanimoto 0.81 > 0.7): c1ccc2c(c1)-c1cccc3c(-c4cc5ccc6c(-c7ccc8ccccc8c7)cc7ccc8c(-c9ccc%10ccccc%10c9)cc9ccc4c4c9c8c7c6c54)ccc-2c13
+  rejected grow too similar (Tanimoto 0.78 > 0.75): c1ccc(-c2cc3ccc4ccc(-c5cc(-c6ccc7c8c(cccc68)-c6ccccc6-7)cc(-c6ccc7c8c(cccc68)-c6cc8ccccc8cc6-7)c5)c5ccc(c2)c3c45)cc1
+  g8c3 V0 0.3956 V4 0.3926 C63H38 c1ccc2cc(-c3ccc4c(c3)Cc3c5c(c6c(c3-4)Cc3cc(-c4ccc7ccc8cccc9ccc4c7c89)ccc3-6)-c3ccc(-c4ccc6ccccc6c4)cc3C5)ccc2c1
+  g8c4 V0 0.3828 V4 0.3713 C63H38 c1ccc2ccc3ccc(-c4ccc5c(c4)Cc4c6c(c7c(c4-5)-c4ccc(-c5ccc8ccccc8c5)cc4C7)Cc4cc(-c5ccc7ccccc7c5)ccc4-6)c4cc(c1)-c2c34
+gen 8: best g8c3 V0 0.3956 cost $6.77
+  g9c1 V0 0.3830 V4 0.3860 C53H34 c1ccc(-c2ccc3c(c2)Cc2c4c(c5c(c2-3)-c2ccc(-c3ccc6ccccc6c3)cc2C5)Cc2cc(-c3ccc5ccccc5c3)ccc2-4)cc1
+  g9c2 V0 0.4320 V4 0.4633 C60H32O c1ccc(-c2cc3c(-c4ccc5c(ccc6c7ccccc7oc56)c4)cc4c5ccccc5c5ccc6c(-c7ccc8ccccc8c7)cc7ccc2c2c7c6c5c4c32)cc1
+  g9c3 V0 0.3916 V4 0.4156 C75H46 c1ccc(-c2cc3c(cc2-c2ccc4ccccc4c2)Cc2c4c(c5c(c2-3)-c2ccc(-c3ccc6ccc7cccc8ccc3c6c78)cc2C5)-c2c(cc(-c3ccc5ccccc5c3)cc2-c2ccccc2)C4)cc1
+  rejected jump too similar (Tanimoto 1.00 > 0.7): c1ccc(-c2cc3c4cccc5c6cc(-c7ccccc7)cc7c8cc(-c9ccccc9)cc9c%10cccc%11c%12cc(-c%13ccccc%13)cc%13c(c2)c3c2c(c45)c(c67)c(c98)c(c%11%10)c2c%12%13)cc1
+  g9c4 V0 0.3662 V4 0.3646 C80H48 c1ccc(-c2cc(-c3ccccc3)c3c(ccc4c3cc(-c3ccc5ccc6cccc7ccc3c5c67)c3c5c(-c6ccccc6)cc(-c6ccc7c8ccccc8c8ccccc8c7c6)cc5cc(-c5ccccc5)c43)c2)cc1
+gen 9: best g8c3 V0 0.3956 cost $7.55
+stop: max generations cost $ 7.55
+{'gen': 0, 'id': 'g0c2', 'V0': 0.36309, 'smiles': 'c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c4)ccc-2c13'}
+{'gen': 1, 'id': 'g0c2', 'V0': 0.36309, 'smiles': 'c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c4)ccc-2c13'}
+{'gen': 2, 'id': 'g0c2', 'V0': 0.36309, 'smiles': 'c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)c4)ccc-2c13'}
+{'gen': 3, 'id': 'g3c2', 'V0': 0.38157, 'smiles': 'c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)ccc-2c13'}
+{'gen': 4, 'id': 'g3c2', 'V0': 0.38157, 'smiles': 'c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)ccc-2c13'}
+{'gen': 5, 'id': 'g3c2', 'V0': 0.38157, 'smiles': 'c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)ccc-2c13'}
+{'gen': 6, 'id': 'g3c2', 'V0': 0.38157, 'smiles': 'c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)ccc-2c13'}
+{'gen': 7, 'id': 'g3c2', 'V0': 0.38157, 'smiles': 'c1ccc2c(c1)-c1cccc3c(-c4cc(-c5ccc6c7c(cccc57)-c5ccccc5-6)cc(-c5ccc6ccc7cccc8ccc5c6c78)c4)ccc-2c13'}
+{'gen': 8, 'id': 'g8c3', 'V0': 0.39558, 'smiles': 'c1ccc2cc(-c3ccc4c(c3)Cc3c5c(c6c(c3-4)Cc3cc(-c4ccc7ccc8cccc9ccc4c7c89)ccc3-6)-c3ccc(-c4ccc6ccccc6c4)cc3C5)ccc2c1'}
+{'gen': 9, 'id': 'g8c3', 'V0': 0.39558, 'smiles': 'c1ccc2cc(-c3ccc4c(c3)Cc3c5c(c6c(c3-4)Cc3cc(-c4ccc7ccc8cccc9ccc4c7c89)ccc3-6)-c3ccc(-c4ccc6ccccc6c4)cc3C5)ccc2c1'}

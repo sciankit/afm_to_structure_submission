@@ -34,7 +34,7 @@ The key result is the score. We simulate each candidate without point-charge ele
 
 ## Slide 6: What works, what comes next
 
-What works: the agents only write molecules, and physics decides which one wins. Bold jumps move the search where small edits stall: on meteorite M4 one generation of jumps lifted the best score from 0.60 to 0.64. No meteorite candidate is an identification yet. Next we finish the runs on M1 and M3, test the score on more candidates, and hand the best cores to our team's hrafm-search. Thank you.
+What works: the agents only write molecules, and physics decides which one wins. Bold jumps move the search where small edits stall: on meteorite M4 one generation of jumps lifted the best score from 0.60 to 0.64. No meteorite candidate is an identification yet. Next we run the reference molecules through all generations, test the score on more candidates, and hand the best cores to our team's hrafm-search. Thank you.
 
 *70 words*
 
