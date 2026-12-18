@@ -1,0 +1,82 @@
+{
+ "data": "experiments/12_ridge_agent_loop/input/unknown/M11",
+ "formulas_file": "experiments/12_ridge_agent_loop/input/unknown/M11/formulas/Formulas-CnHnNnOn-DBE-Acetone.txt",
+ "bias_V": 0.02,
+ "px_A": 0.13677811550151975,
+ "window_A": [
+  21.3,
+  31.3
+ ],
+ "scans": [
+  942,
+  955,
+  954,
+  953
+ ],
+ "held_out_scan": 956,
+ "z_offsets_A": [
+  0.5,
+  0.4,
+  0.2,
+  0.0
+ ],
+ "held_out_offset_A": 0.6,
+ "gap": 1,
+ "registration_shifts_px": [
+  [
+   2.41,
+   2.43
+  ],
+  [
+   -1.68,
+   -24.16
+  ],
+  [
+   1.07,
+   3.59
+  ],
+  [
+   -20.63,
+   2.12
+  ],
+  [
+   0.0,
+   0.0
+  ]
+ ],
+ "residual_px": [
+  0.16537675504108157,
+  0.2522013473537286,
+  0.04890721593423565
+ ],
+ "footprint": {
+  "length_A": 5.4,
+  "width_A": 4.1,
+  "area_A2": 15
+ },
+ "n_formulas": 16537,
+ "window_source": "exp12 P1 (exp11 blob() + 4 \u00c5 margin)",
+ "centres": [
+  [
+   169.0,
+   177.5
+  ],
+  [
+   168.0,
+   164.5
+  ],
+  [
+   168.5,
+   176.0
+  ],
+  [
+   168.0,
+   154.0
+  ],
+  [
+   168.0,
+   173.5
+  ]
+ ],
+ "authors_crop_rule": true
+}

@@ -1,0 +1,71 @@
+{
+ "experiment": "09",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "backend": "api",
+ "sim": {
+  "z_far": 10.0,
+  "n_planes": 36
+ },
+ "window_min_A": 32.0,
+ "sim_px_A": 0.125,
+ "n_planes": 4,
+ "budget": 40,
+ "beam_k": 4,
+ "per_round": 6,
+ "conf_seed": 7,
+ "parents": 3,
+ "max_edits": 60,
+ "iou_min": 0.5,
+ "footprint_k_sigma": 10.0,
+ "lambda": 0.019,
+ "lambda_source": "06: fitted on simulated Benchmark 1",
+ "off_list_in_sigma": 2.0,
+ "flat_filter": {
+  "c_min": 14,
+  "c_max": 40,
+  "n_max": 2,
+  "o_max": 3,
+  "dbe_per_c": 0.45
+ },
+ "full_rotation": true,
+ "n_refine": 3,
+ "ring_sizes_in_prompt": true,
+ "size_note_for_every_molecule": true,
+ "n_neighbours": 40,
+ "n_isomers": 15,
+ "conf_seeds_sigma_eff": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "resolved_rule": "negative control PASS and agreement PASS and margin >= 2 sigma_eff",
+ "cost_cap_usd": 30.0,
+ "price_per_mtok": {
+  "input": 4.0,
+  "output": 20.0,
+  "cache_read": 0.2,
+  "cache_write": 5.0
+ },
+ "code_sha256": "1f0823b039e1fdc6",
+ "code_files": [
+  "scripts/solve.py",
+  "src/afm2struct/__init__.py",
+  "src/afm2struct/agents.py",
+  "src/afm2struct/data.py",
+  "src/afm2struct/edits.py",
+  "src/afm2struct/flow.py",
+  "src/afm2struct/formulas.py",
+  "src/afm2struct/geom.py",
+  "src/afm2struct/proposer.py",
+  "src/afm2struct/register.py",
+  "src/afm2struct/score.py",
+  "src/afm2struct/search.py",
+  "src/afm2struct/sim.py",
+  "src/afm2struct/xtb_worker.py"
+ ],
+ "frozen_at": "2026-12-17 07:43",
+ "note": "09 FINAL freeze 3: judge canonicalises control SMILES (decoys crashed the M7 judge). Search code identical to freeze 2 (diff limited to stage_judge.sc)."
+}

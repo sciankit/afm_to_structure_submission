@@ -1,0 +1,224 @@
+{
+ "checks": {
+  "at_least_5_heights": true,
+  "single_height": true,
+  "height_steps_positive": true,
+  "centres_consistent": true,
+  "square_pixels": true,
+  "registered_residual_le_1px": true,
+  "footprint_found": true,
+  "footprint_inside_window": true
+ },
+ "passed": true,
+ "used": [
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/H2Pc/scans/119/Au111-clean+1zp-HPc119-Xp-McBSP-Freq.nc",
+   "scan": 119,
+   "bias": 0.01,
+   "dx": 0.10037174721189591,
+   "dy": 0.10037174721189591,
+   "frame": [
+    270,
+    270
+   ],
+   "box": [
+    29,
+    201,
+    34,
+    207
+   ],
+   "centre": [
+    115.0,
+    120.5
+   ],
+   "crop_shape": [
+    253,
+    254
+   ],
+   "z": -34.9,
+   "z_frac": 1.0
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/H2Pc/scans/118/Au111-clean+1zp-HPc118-Xp-McBSP-Freq.nc",
+   "scan": 118,
+   "bias": 0.01,
+   "dx": 0.10037174721189591,
+   "dy": 0.10037174721189591,
+   "frame": [
+    270,
+    270
+   ],
+   "box": [
+    30,
+    223,
+    50,
+    235
+   ],
+   "centre": [
+    126.5,
+    142.5
+   ],
+   "crop_shape": [
+    274,
+    266
+   ],
+   "z": -35.0,
+   "z_frac": 0.9962962962962963
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/H2Pc/scans/117/Au111-clean+1zp-HPc117-Xp-McBSP-Freq.nc",
+   "scan": 117,
+   "bias": 0.01,
+   "dx": 0.10037174721189591,
+   "dy": 0.10037174721189591,
+   "frame": [
+    270,
+    270
+   ],
+   "box": [
+    137,
+    210,
+    155,
+    214
+   ],
+   "centre": [
+    126.5,
+    124.5
+   ],
+   "crop_shape": [
+    154,
+    140
+   ],
+   "z": -35.1,
+   "z_frac": 1.0,
+   "centre_found": [
+    173.5,
+    184.5
+   ]
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/H2Pc/scans/116/Au111-clean+1zp-HPc116-Xp-McBSP-Freq.nc",
+   "scan": 116,
+   "bias": 0.01,
+   "dx": 0.10037174721189591,
+   "dy": 0.10037174721189591,
+   "frame": [
+    270,
+    270
+   ],
+   "box": [
+    50,
+    197,
+    49,
+    196
+   ],
+   "centre": [
+    123.5,
+    122.5
+   ],
+   "crop_shape": [
+    228,
+    228
+   ],
+   "z": -35.2,
+   "z_frac": 1.0
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/H2Pc/scans/115/Au111-clean+1zp-HPc115-Xp-McBSP-Freq.nc",
+   "scan": 115,
+   "bias": 0.01,
+   "dx": 0.10037174721189591,
+   "dy": 0.10037174721189591,
+   "frame": [
+    270,
+    270
+   ],
+   "box": [
+    48,
+    206,
+    47,
+    202
+   ],
+   "centre": [
+    127.0,
+    124.5
+   ],
+   "crop_shape": [
+    239,
+    236
+   ],
+   "z": -35.3,
+   "z_frac": 0.9998227076093894
+  }
+ ],
+ "skipped": [
+  {
+   "scan": 78,
+   "why": "bias/pixel (0.02, 0.136778), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 79,
+   "why": "bias/pixel (0.02, 0.136778), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 80,
+   "why": "bias/pixel (0.02, 0.136778), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 82,
+   "why": "bias/pixel (0.02, 0.136778), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 83,
+   "why": "bias/pixel (0.02, 0.136778), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 84,
+   "why": "bias/pixel (0.02, 0.136778), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 85,
+   "why": "bias/pixel (0.02, 0.136778), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 86,
+   "why": "bias/pixel (0.02, 0.136778), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 87,
+   "why": "bias/pixel (0.02, 0.136778), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 91,
+   "why": "bias/pixel (0.02, 0.100372), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 95,
+   "why": "bias/pixel (0.02, 0.100372), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 96,
+   "why": "bias/pixel (0.02, 0.100372), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 97,
+   "why": "bias/pixel (0.02, 0.100372), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 110,
+   "why": "bias/pixel (0.02, 0.100372), not the chosen (0.01, 0.100372)"
+  },
+  {
+   "scan": 112,
+   "why": "mixed heights in window (0.77 at the mode)"
+  },
+  {
+   "scan": 113,
+   "why": "mixed heights in window (0.84 at the mode)"
+  },
+  {
+   "scan": 114,
+   "why": "mixed heights in window (0.75 at the mode)"
+  }
+ ]
+}

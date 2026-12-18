@@ -1,0 +1,62 @@
+{
+ "name": "M1",
+ "scans_all": [
+  629,
+  628,
+  627,
+  626,
+  625,
+  624,
+  623,
+  622,
+  621,
+  620,
+  619,
+  618,
+  617,
+  616,
+  615,
+  614,
+  613,
+  612,
+  611
+ ],
+ "z_all": [
+  3.8,
+  3.5,
+  3.2,
+  2.9,
+  2.6,
+  2.3,
+  2.0,
+  1.8,
+  1.6,
+  1.4,
+  1.2,
+  1.0,
+  0.8,
+  0.6,
+  0.4,
+  0.3,
+  0.2,
+  0.1,
+  0.0
+ ],
+ "held_index": 14,
+ "px": 0.13677811550151975,
+ "shape": [
+  160,
+  197
+ ],
+ "checks": {
+  "at_least_5_heights": true,
+  "single_height": true,
+  "height_steps_positive": true,
+  "centres_consistent": true,
+  "square_pixels": true,
+  "registered_residual_le_1px": true,
+  "footprint_found": true,
+  "footprint_inside_window": true
+ },
+ "passed": true
+}

@@ -1,0 +1,7 @@
+{
+ "name": "TOAT-Cl-2Br",
+ "smiles": "O=c1c2cc(Cl)cc3c(=O)c4cc(Br)cc5c(=O)c6cc(Br)cc1c6n(c23)c45",
+ "formula": "C21H6Br2ClNO3",
+ "heavy_atoms": 28,
+ "source": "scripts/exp11_known.py TRUTH, drawn by hand from the organisers' structure image and checked against it with RDKit (17 Dec 2026, experiment 11)"
+}

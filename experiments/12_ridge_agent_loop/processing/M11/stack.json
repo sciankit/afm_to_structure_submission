@@ -1,0 +1,38 @@
+{
+ "name": "M11",
+ "scans_all": [
+  958,
+  957,
+  956,
+  942,
+  955,
+  954,
+  953
+ ],
+ "z_all": [
+  1.1,
+  0.8,
+  0.6,
+  0.5,
+  0.4,
+  0.2,
+  0.0
+ ],
+ "held_index": 2,
+ "px": 0.13677811550151975,
+ "shape": [
+  156,
+  229
+ ],
+ "checks": {
+  "at_least_5_heights": true,
+  "single_height": true,
+  "height_steps_positive": true,
+  "centres_consistent": true,
+  "square_pixels": true,
+  "registered_residual_le_1px": true,
+  "footprint_found": true,
+  "footprint_inside_window": true
+ },
+ "passed": true
+}

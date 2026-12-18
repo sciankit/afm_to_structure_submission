@@ -1,0 +1,97 @@
+{
+ "ingest": {
+  "name": "TOAT",
+  "scans_all": [
+   192,
+   191,
+   190,
+   189,
+   188,
+   187,
+   186,
+   184,
+   183,
+   182
+  ],
+  "z_all": [
+   1.1,
+   0.9,
+   0.8,
+   0.7,
+   0.6,
+   0.5,
+   0.4,
+   0.2,
+   0.1,
+   0.0
+  ],
+  "held_index": 5,
+  "px": 0.10022271714922049,
+  "shape": [
+   180,
+   182
+  ],
+  "checks": {
+   "at_least_5_heights": true,
+   "single_height": true,
+   "height_steps_positive": true,
+   "centres_consistent": true,
+   "square_pixels": true,
+   "registered_residual_le_1px": true,
+   "footprint_found": true,
+   "footprint_inside_window": true
+  },
+  "passed": true
+ },
+ "fusion": {
+  "sources_z": [
+   1.1,
+   0.9,
+   0.8,
+   0.7,
+   0.6,
+   0.4,
+   0.2,
+   0.1,
+   0.0
+  ],
+  "current_sign": [
+   1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0
+  ],
+  "px_fine": 0.05011135857461024
+ },
+ "F0": {
+  "n_nodes": 26,
+  "n_edges": 28,
+  "rings": [],
+  "median_bond_A": 1.306
+ },
+ "F1": {
+  "n_nodes": 28,
+  "n_edges": 33,
+  "rings": [
+   6,
+   7,
+   6
+  ],
+  "median_bond_A": 1.297
+ },
+ "F2": {
+  "n_nodes": 32,
+  "n_edges": 37,
+  "rings": [
+   7,
+   6,
+   6
+  ],
+  "median_bond_A": 1.205
+ }
+}

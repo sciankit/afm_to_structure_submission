@@ -1,0 +1,422 @@
+{
+ "molecule": "H2Pc",
+ "cost_usd": 1.2513,
+ "population": {
+  "g0c1": {
+   "id": "g0c1",
+   "gen": 0,
+   "smiles": "c1ccc(-c2cc(-c3ccccc3)c3ccc4c(-c5ccccc5)cc(-c5ccccc5)c5ccc2c3c54)cc1",
+   "formula": "C40H26",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": false,
+   "V0": 0.54456,
+   "V4": 0.54454,
+   "held_out": 0.4211,
+   "iou": 0.7104,
+   "operator": "seed",
+   "parents": [],
+   "reason": "1,3,6,8-tetraphenylpyrene. The four phenyl loops sit on the near-square corners (calculated about 5.6 \u00c5 from the centre, 82/98\u00b0 spacing). The four pyrene ring centres would give the dark cross in the middle, and the short single-bond ridges link each loop to the core.",
+   "seconds": 252.0,
+   "comparison": {
+    "summary": "The 1,3,6,8-tetraphenylpyrene layout fits the measured pinwheel well: a central fused core with four separate peripheral rings at the right positions and spacings. The main misfit is conformational. The candidate's strongly twisted phenyls simulate as edge-on rods and make the core look dim, while the measurement shows four round, face-on ring loops and a bright, well-resolved core. Ridge recall is therefore only 0.05.",
+    "mismatches": [
+     {
+      "region": "B1",
+      "kind": "side group",
+      "evidence": "The measured top ring is a closed round loop (8.9 \u00c5 of ridge, all missing in the simulation) at every height. The simulated phenyl at the same place is a narrow bright rod tilted along the B1 diagonal, i.e. a ring standing nearly edge-on. The ring centre position matches.",
+      "change": "Keep the phenyl at pyrene C1 but reduce its torsion to about 20-35\u00b0. Alternatively, re-simulate with a surface-relaxed geometry so the ring lies nearly flat and images as a loop.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B2",
+      "kind": "other",
+      "evidence": "All 24 \u00c5 of measured core ridge is missing in the simulation. The measured core shows a bright fused-ring rim with an X-shaped dark pattern of ring centres, and the difference map is strongly red around it. In the simulation the pyrene core is a featureless grey area, overwhelmed by the raised phenyl rods.",
+      "change": "Use a flatter conformation (smaller phenyl dihedrals, molecule closer to planar). This lowers the phenyls relative to the core so the pyrene bonds image at the scored heights. Keep the pyrene core, since the X of four dark ring centres is consistent with it.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C2",
+      "kind": "side group",
+      "evidence": "The measured right ring is a round loop (8.8 \u00c5 missing). The simulation instead gives a horizontal bright bar, and 4.4 \u00c5 of extra ridge runs straight through the ring position. This is the signature of an edge-on phenyl.",
+      "change": "Planarise the C6 phenyl (smaller torsion) so its six bonds form a loop. The single-bond attachment is fine: there is a short link and a gap between this loop and the core.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A2",
+      "kind": "side group",
+      "evidence": "The measured left ring is a flat loop (11.1 \u00c5 ridge, all missing) that is brighter than the core. The simulated phenyl is a horizontal rod, and the atoms in the overlay sit on a straight line through the measured ring.",
+      "change": "Reduce the C8 phenyl torsion as for the other three phenyls.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B3",
+      "kind": "side group",
+      "evidence": "The measured bottom ring is a closed loop (10.8 \u00c5 missing). The simulated ring is a tilted rod along the B3 diagonal, and the difference map is blue around the rod.",
+      "change": "Reduce the C3 phenyl torsion so it images face-on.",
+      "confidence": 0.45
+     },
+     {
+      "region": "A3",
+      "kind": "other",
+      "evidence": "The lower-left corner has a deep dark depression at the A3/B3 border and several bright blobs along the bottom edge. Nothing in the candidate is there (closest-plane NCC 0.36, footprint overlap 0.71). These features are disconnected from the four-ring pinwheel, so they are more likely a neighbouring adsorbate or debris than part of the molecule.",
+      "change": "Mask this corner out before scoring rather than adding atoms. Only consider an extra substituent if a bond ridge connects it to the A2 or B3 ring.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.047,
+    "ridge_precision": 0.432,
+    "measured_ridge_A": 66.7,
+    "simulated_ridge_A": 7.8
+   }
+  },
+  "g0c2": {
+   "id": "g0c2",
+   "gen": 0,
+   "smiles": "c1cc(-c2cc(-c3ccncc3)c3ccc4c(-c5ccncc5)cc(-c5ccncc5)c5ccc2c3c54)ccn1",
+   "formula": "C36H22N4",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": false,
+   "V0": 0.52696,
+   "V4": 0.5324,
+   "held_out": 0.3926,
+   "iou": 0.7379,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Same pyrene core and square of four peripheral loops, but each loop is a 4-pyridyl ring. This uses the allowed N in the tilted bright side groups and keeps the flat central cross.",
+   "seconds": 217.5,
+   "comparison": {
+    "summary": "The 1,3,6,8-tetra(4-pyridyl)pyrene layout fits well: four single-bond-linked six-membered rings sit around a central core in the same pinwheel pattern, top (B1), right (C2), left (A2) and bottom (B3), with matching offsets. The fit fails on appearance. The simulation shows the pyridyls as steeply twisted, edge-on bright bars and leaves the pyrene core featureless. The measurement shows face-on ring loops and a clearly resolved core (ridge recall 0.02).",
+    "mismatches": [
+     {
+      "region": "B2",
+      "kind": "other",
+      "evidence": "The measured core shows about 20 \u00c5 of bond ridges, a bright bond network and an X-shaped dark centre at every height. The simulated core is a flat, dark, featureless area with 0 \u00c5 of simulated ridge. The difference map has a red ring all around B2, meaning the measured core is much brighter than simulated.",
+      "change": "Keep the pyrene core but simulate a flatter adsorption geometry, with the pyridyl dihedrals reduced to roughly 20-35\u00b0 so they no longer screen the core. That way the tip probes the core bonds at the scored heights. If the core still stays dark, check that the core is pyrene (four fused rings) and not a smaller unit.",
+      "confidence": 0.65
+     },
+     {
+      "region": "B1",
+      "kind": "ring shape",
+      "evidence": "At +0.30 to +0.00 \u00c5 the measured top ring appears as a round loop with a dark centre, a face-on six-membered ring. The simulated pyridyl is a narrow, elongated bright bar, an edge-on ring tilted almost upright. Missing ridge in B1 is 8.8 of 10.4 \u00c5, and the difference map is blue at the outer end, so the simulation is too bright and protrudes too much there.",
+      "change": "Rotate the 1-position pyridyl toward coplanarity with the pyrene. Use a relaxed on-surface geometry rather than the gas-phase twist of about 60\u00b0.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A2",
+      "kind": "ring shape",
+      "evidence": "The measured left ring is a clear hexagonal loop (11.9 \u00c5 of ridge, all missing in the simulation). The simulation shows a horizontal bright bar, again an edge-on, steeply twisted pyridyl. The difference map is blue at the outer end in A2/A3.",
+      "change": "Flatten the left (6-position) pyridyl dihedral so the full ring loop is imaged.",
+      "confidence": 0.55
+     },
+     {
+      "region": "C2",
+      "kind": "ring shape",
+      "evidence": "The measured right ring is a round loop with a dark centre (12.9 \u00c5 of ridge, all missing). The simulated ring is a bright horizontal bar with blue difference at its tip.",
+      "change": "Flatten the right (3-position) pyridyl. Any N is probably at the outer para position, but it cannot be confirmed until the ring is imaged face-on.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B3",
+      "kind": "ring shape",
+      "evidence": "The measured bottom ring is a compact loop (10.8 \u00c5 of ridge, all missing). The simulated ring is an elongated diagonal bar reaching further out than the measured loop.",
+      "change": "Flatten the 8-position pyridyl. This should also pull its apparent extent inward to match the compact measured loop.",
+      "confidence": 0.5
+     },
+     {
+      "region": "A3",
+      "kind": "other",
+      "evidence": "There is a strong dark depression at the A3/B3 boundary, plus bright blobs along the bottom-left edge of A3 at all heights. The candidate has no atoms there, and these features look like a neighbouring adsorbate or substrate feature rather than part of this molecule.",
+      "change": "No change to the candidate. Mask A3 and the lower-left edge out of the score, or treat them as a separate species.",
+      "confidence": 0.35
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.024,
+    "ridge_precision": 0.309,
+    "measured_ridge_A": 66.7,
+    "simulated_ridge_A": 4.9
+   }
+  },
+  "g0c3": {
+   "id": "g0c3",
+   "gen": 0,
+   "smiles": "c1ccc(-c2nc(-c3ccccc3)c3ccc4c(-c5ccccc5)nc(-c5ccccc5)c5ccc2c3c54)cc1",
+   "formula": "C38H24N2",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": false,
+   "V0": 0.63053,
+   "V4": 0.66424,
+   "held_out": 0.4425,
+   "iou": 0.6542,
+   "operator": "seed",
+   "parents": [],
+   "reason": "1,3,6,8-tetraphenyl-2,7-diazapyrene. The N atoms sit in the core between each pair of phenyls, matching the darker gaps between adjacent loops. The four phenyl loops follow the square corners and the core cross matches the dim centre.",
+   "seconds": 241.4,
+   "comparison": {
+    "summary": "The candidate reproduces the basic motif of four bright outer rings around a dimmer flat core (score 0.63), but the fit is loose (ridge recall 0.40, B2/C2 NCC 0.35/0.22). The measured rings form a more compact, nearly square cross; they appear as flat, well-resolved loops; and the core interior looks different from a dim diazapyrene.",
+    "mismatches": [
+     {
+      "region": "B2",
+      "kind": "position",
+      "evidence": "Measured outer-ring centres lie on a near-square: neighbour spacings about 8.3-8.5 \u00c5 (top-left about 7.3 \u00c5), with perpendicular diagonals of about 11.5 \u00c5. The candidate's 1,3,6,8 pattern instead gives about 7.5 \u00c5 across each N and about 9.7 \u00c5 along the long pyrene sides. Its diagonals are about 12.5 \u00c5 and not perpendicular. As a result the left phenyl sits about 1.8 \u00c5 too low and the right phenyl about 1.5 \u00c5 too high.",
+      "change": "Choose a core and substitution pattern that places the four aryl groups on a square about 5.8 \u00c5 from the centre, rather than pairing them around the two N positions. This means a more compact, close to 4-fold-symmetric central unit.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The measured core shows a dark central hole and an X-shaped dark pattern at +0.2/+0.3 \u00c5. Its left half is brighter (red in the difference map), and ridges do not match: 15 \u00c5 missing and 12 \u00c5 extra, NCC 0.35. The simulated diazapyrene core is uniformly dim and featureless. The measured rings also sit about 0.4-0.7 \u00c5 closer to the centre than the candidate's phenyls.",
+      "change": "Replace the four-ring pyrene core with a smaller or differently shaped central unit, for example a single central six-ring or a naphthalene-sized core. Re-check where the N atoms sit relative to the bright left half of the core.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "other",
+      "evidence": "The simulated right phenyl, like all four, is strongly twisted. It appears as a saturated blob with a blue halo in the difference map. The measured ring is a sharp loop with a dark centre and is brighter at the inner junction (red blob). C2 NCC is 0.22 with 4 \u00c5 of extra ridge. The B1 and A2 rings show the same discrepancy.",
+      "change": "Make the outer rings closer to coplanar with the core. Use a low-torsion conformer, or consider bridging or fusing each aryl to the core so it lies flat and closer in.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B3",
+      "kind": "position",
+      "evidence": "A blue crescent lies along the outer edge of the simulated bottom phenyl, where the simulation is brighter and extends further out. The measured bottom ring is smaller, dimmer and closer to the core. B3 NCC is 0.49, with 6.2 \u00c5 missing and 4.9 \u00c5 extra ridge.",
+      "change": "Bring the bottom ring about 0.5-1 \u00c5 closer to the core centre and reduce its tilt, which follows from the more compact core above.",
+      "confidence": 0.35
+     },
+     {
+      "region": "A2",
+      "kind": "position",
+      "evidence": "A2 has 14 \u00c5 of measured ridge, of which 10.8 \u00c5 is unmatched. The measured left ring is centred about 1.8 \u00c5 higher than the candidate's left phenyl, which falls near the A2/A3 border. A short vertical ridge on its upper-left side and a bright area extending further left at the closest height are not reproduced.",
+      "change": "Move the left aryl attachment point upward toward the centre of A2, consistent with a square arrangement. Check whether a small extra substituent sits on the upper-left of this ring.",
+      "confidence": 0.35
+     },
+     {
+      "region": "A3",
+      "kind": "other",
+      "evidence": "The measured image has bright blobs at the bottom of A3/B3, separated from the molecule by a deep dark depression, plus a saturated feature at the left edge. Nothing in the candidate corresponds to them. They lie outside the molecular footprint and look like a neighbouring adsorbate or tip artefact.",
+      "change": "Most likely ignore this as contamination by masking it out. Only if repeated scans show it connected should you add a substituent on the lower-left aryl.",
+      "confidence": 0.2
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.397,
+    "ridge_precision": 0.462,
+    "measured_ridge_A": 66.7,
+    "simulated_ridge_A": 54.1
+   }
+  },
+  "g0c4": {
+   "id": "g0c4",
+   "gen": 0,
+   "smiles": "c1ccc(-c2nc(-c3ccccc3)c3nc(-c4ccccc4)nc(-c4ccccc4)c3n2)cc1",
+   "formula": "C30H20N4",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": false,
+   "V0": 0.62869,
+   "V4": 0.69801,
+   "held_out": 0.4293,
+   "iou": 0.7219,
+   "operator": "seed",
+   "parents": [],
+   "reason": "2,4,6,8-tetraphenylpyrimido[5,4-d]pyrimidine, the tetraaza analogue of 1,3,5,7-tetraphenylnaphthalene. It has a smaller two-ring core (phenyls about 4.5/5.4 \u00c5 from the centre, 82/98\u00b0 spacing), which fits the compact dark middle and the ridge chain running from the left loop to the bottom loop.",
+   "seconds": 243.8,
+   "comparison": {
+    "summary": "The four outer phenyl lobes (B1, C2, A2, B3) roughly match the four measured ring lobes, so a tetra-aryl motif around a central core is plausible. The pteridine core is the weak point: it simulates as a faint, featureless centre and pulls the lobes too close together, while the measurement shows a resolved, larger and flatter core (B2 ridge recall is very low, total recall 0.16).",
+    "mismatches": [
+     {
+      "region": "B2",
+      "kind": "size",
+      "evidence": "Measured B2 has 25.6 \u00c5 of bond ridges, 20.8 \u00c5 of them missing from the simulation, plus a dark X-shaped ring centre. The difference map is strongly red at the A2/B2 and B2/C2 borders, so the measured core is brighter and better resolved than the simulated one. The candidate's bicyclic pteridine core gives almost no ridges (B2 NCC 0.39). Measured lobe centres are also further apart than simulated: top to bottom about 13.5 \u00c5 versus about 11 \u00c5, and right to bottom about 11 \u00c5 versus about 8.5 \u00c5.",
+      "change": "Use a larger, flat central core, for example one more fused 6-ring along the B1\u2013B3 axis (a pyrazino-quinoxaline-type tricyclic core), with the four phenyls on its outer positions. This pushes the top and bottom phenyls outward and gives a resolvable core.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B3",
+      "kind": "position",
+      "evidence": "The measured bottom ring loop is centred lower in B3, about 2 \u00c5 further from the core than the candidate's bottom phenyl. All 10.7 \u00c5 of B3 measured ridge is missing, and the difference map shows offset blue/red arcs around this ring.",
+      "change": "Attach the bottom phenyl further out from the core centre, for example on an extended core ring, so its centre moves about 2 \u00c5 down along the B2\u2192B3 direction.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B1",
+      "kind": "side group",
+      "evidence": "The simulated B1 (and B3) phenyls are saturated, bright, tilted blobs, whereas the measured B1 lobe is a crisp ring loop with a dark centre, about 1.5 \u00c5 up and to the right of the candidate ring. The difference map shows blue arcs over B1 and red at the B1/B2 border. The measured rings are therefore flatter and less twisted than the crowded candidate phenyls, which sit on adjacent 6,7 positions and at C4 next to N5.",
+      "change": "Reduce ortho/peri crowding by putting the phenyls on non-adjacent positions of the core (a pinwheel or para-like arrangement), so each ring lies flatter and sits further out at the top.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "other",
+      "evidence": "The measured lobes sit at roughly 90\u00b0 intervals around the dark B2 centre, like a square pinwheel. The candidate's asymmetric 2,4,6,7 pattern leaves the top\u2013left and right\u2013bottom lobe pairs 1.2\u20132.5 \u00c5 too close. The C2 ring also simulates brighter than measured (blue ring in the difference map, 7.3 \u00c5 of ridge missing).",
+      "change": "Choose a core and substitution pattern with near-fourfold or twofold symmetric phenyl placement around a single core centre, rather than the 6,7-diphenyl plus 2,4-diphenyl pattern.",
+      "confidence": 0.35
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "At the closest height the measurement shows bright blobs at the lower-left (A3 and the bottom edge) and a deep dark hole at the A3/B3 border. The candidate has no atoms there (A3 NCC 0.42). These features are disconnected from the four lobes and lie near the image edge.",
+      "change": "Most likely a neighbouring adsorbate, so exclude this area from the mask. Only if the core is shown to extend there, add a small substituent at the lower-left of the core.",
+      "confidence": 0.2
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.162,
+    "ridge_precision": 0.461,
+    "measured_ridge_A": 66.7,
+    "simulated_ridge_A": 19.4
+   }
+  },
+  "g0c5": {
+   "id": "g0c5",
+   "gen": 0,
+   "smiles": "c1ccc(-c2cc3c(cc(-c4ccccc4)n3-c3ccccc3)n2-c2ccccc2)cc1",
+   "formula": "C30H22N2",
+   "rings": [
+    5,
+    5,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": false,
+   "V0": 0.58626,
+   "V4": 0.64011,
+   "held_out": 0.3936,
+   "iou": 0.6796,
+   "operator": "seed",
+   "parents": [],
+   "reason": "1,2,4,5-tetraphenyl-1,4-dihydropyrrolo[3,2-b]pyrrole: an alternative 5-5 fused core with two N-phenyl and two C-phenyl groups. The four loops form a parallelogram around a small central bicycle, which tests whether the core is smaller and five-membered rather than a pyrene.",
+   "seconds": 306.4,
+   "comparison": {
+    "summary": "The candidate gets the overall pinwheel of four rings around a central core roughly right, but it fits poorly. Its twisted phenyls simulate as featureless bright blobs, while the measurement shows four flat, round ring loops and a resolved, flatter core (ridge recall 0.025). The core also looks larger than a 5-5 pyrrolopyrrole, and the left and right rings sit in the wrong places.",
+    "mismatches": [
+     {
+      "region": "B1",
+      "kind": "ring shape",
+      "evidence": "At every height the measured B1, A2, C2 and B3 rings are clear donut loops with dark centres, giving 10\u201313 \u00c5 of closed ridge per ring. The simulated rings, especially the N-phenyls at B1 and B3, are large saturated blobs from steeply twisted rings. Missing ridge is 8.7 \u00c5 in B1, 10.8 in B3, 11.9 in A2 and 12.9 in C2, and the simulated ridge total is only 2.3 \u00c5.",
+      "change": "Make the peripheral aryls much closer to coplanar with the core. Remove the steric clash that forces the N-aryl rings perpendicular, for example by attaching the aryls to carbons rather than ring N, or by using a core where adjacent aryls are not crowded. All four rings should then image as flat hexagonal loops of similar brightness.",
+      "confidence": 0.7
+     },
+     {
+      "region": "B2",
+      "kind": "size",
+      "evidence": "The measured core shows about 20 \u00c5 of ridges forming loops around a dark X-shaped centre, and the difference map is red (measured brighter) across B2. Measured ring centres lie about 5.7\u20136.6 \u00c5 from the core centre. The candidate's 5-5 pyrrolo[3,2-b]pyrrole core is small and dim in simulation, and its aryls sit closer to the centre (about 4.5\u20135 \u00c5).",
+      "change": "Use a larger, flat central core, such as two fused 6-membered rings or a bigger fused unit, with the four aryls on its periphery so their centres sit about 6 \u00c5 from the core centre. Keep the same C2/inversion-symmetric pinwheel arrangement.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C2",
+      "kind": "position",
+      "evidence": "The candidate's right C-phenyl lies about 3 \u00c5 up and to the left of the measured C2 ring, near the C1/C2 border inside the gap between the core and the ring. The difference map has a strong blue streak, meaning simulated brighter, along the left inner edge of the C2 ring.",
+      "change": "Attach the right-hand aryl farther out from the core so its centre falls in the middle of C2, about 6 \u00c5 right of the core centre and slightly above it.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A2",
+      "kind": "position",
+      "evidence": "The measured left ring is centred in lower A2. The candidate's left phenyl sits lower and to the right, on the A2/A3 border. The difference map shows red (measured brighter) in A2 and blue (simulated brighter) just below at the A2/A3 border.",
+      "change": "Move the left aryl up and outward, about 1.5\u20132 \u00c5, so its centre sits in lower A2, mirroring the corrected right-hand ring.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B3",
+      "kind": "heteroatom",
+      "evidence": "The top (B1) and bottom (B3) rings are the candidate's N-phenyls. They simulate as the brightest, tallest features, while in the measurement they are no brighter than the A2 and C2 rings and show open centres. This argues against an N-aryl attachment, which typically twists strongly.",
+      "change": "Place the top and bottom aryls on carbon atoms of the core rather than on ring nitrogens, or drop the N atoms from the core, so all four aryls carry the same moderate twist.",
+      "confidence": 0.35
+     },
+     {
+      "region": "A3",
+      "kind": "other",
+      "evidence": "Measured A3 and the A3/B3 boundary contain a deep dark hole, with bright small features below it at the bottom-left. No candidate atoms lie there, and the ridge filter finds no bonds in A3.",
+      "change": "Most likely this is a neighbouring adsorbate or a tip/substrate artefact, so do not add atoms here. If it persists across candidates, check whether a small substituent is attached at the lower-left of the core.",
+      "confidence": 0.2
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.025,
+    "ridge_precision": 0.457,
+    "measured_ridge_A": 66.7,
+    "simulated_ridge_A": 2.3
+   }
+  }
+ },
+ "log": [],
+ "model": "claude-opus-5-5",
+ "cost_cap": 8.0,
+ "early_stop": false,
+ "wall_k": 0.2,
+ "linked": false,
+ "v3": true,
+ "formula_filter": {
+  "c_min": 14,
+  "c_max": 200,
+  "n_max": 2,
+  "o_max": 3,
+  "dbe_per_c": 0.4
+ },
+ "effort": "xhigh",
+ "known": true,
+ "elements": [
+  "C",
+  "H",
+  "N"
+ ],
+ "outline": {
+  "length_A": 15.1,
+  "width_A": 13.4,
+  "area_A2": 149
+ },
+ "forward_dir": "forward_wall0.2_dfoutline",
+ "best_history": [
+  {
+   "gen": 0,
+   "id": "g0c3",
+   "V0": 0.63053,
+   "smiles": "c1ccc(-c2nc(-c3ccccc3)c3ccc4c(-c5ccccc5)nc(-c5ccccc5)c5ccc2c3c54)cc1"
+  }
+ ],
+ "stop": "max generations",
+ "minutes": 27.0
+}

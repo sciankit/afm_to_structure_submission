@@ -1,0 +1,68 @@
+{
+ "molecule": "M1",
+ "run": "run2",
+ "cost_usd": 1.625,
+ "n_candidates": 21,
+ "n_agent_calls": 26,
+ "stop": "no gain over 3 generations",
+ "minutes": 78.6,
+ "leakage_hits": [],
+ "paper_smiles_checked": 0,
+ "top5": [
+  {
+   "id": "g2c1",
+   "V0": 0.60107,
+   "V4": 0.64439,
+   "held_out": 0.4604,
+   "iou": 0.6586,
+   "on_list": true,
+   "formula": "C22H18",
+   "smiles": "Cc1cccc2c1ccc1cc(Cc3ccccc3)ccc12",
+   "operator": "edit"
+  },
+  {
+   "id": "g1c3",
+   "V0": 0.59951,
+   "V4": 0.6361,
+   "held_out": 0.4032,
+   "iou": 0.709,
+   "on_list": true,
+   "formula": "C21H16",
+   "smiles": "c1ccc(Cc2ccc3c(ccc4ccccc43)c2)cc1",
+   "operator": "crossover"
+  },
+  {
+   "id": "g0c5",
+   "V0": 0.58573,
+   "V4": 0.59457,
+   "held_out": 0.449,
+   "iou": 0.6357,
+   "on_list": true,
+   "formula": "C17H14",
+   "smiles": "c1ccc(Cc2ccc3ccccc3c2)cc1",
+   "operator": "seed"
+  },
+  {
+   "id": "g4c3",
+   "V0": 0.5753,
+   "V4": 0.6131,
+   "held_out": 0.3768,
+   "iou": 0.6997,
+   "on_list": true,
+   "formula": "C20H16O",
+   "smiles": "Cc1cccc2c1oc1ccc(Cc3ccccc3)cc12",
+   "operator": "crossover"
+  },
+  {
+   "id": "g0c3",
+   "V0": 0.57148,
+   "V4": 0.56961,
+   "held_out": 0.4009,
+   "iou": 0.7696,
+   "on_list": true,
+   "formula": "C20H14",
+   "smiles": "c1ccc(-c2ccc3c(ccc4ccccc43)c2)cc1",
+   "operator": "seed"
+  }
+ ]
+}

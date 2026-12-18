@@ -1,0 +1,7 @@
+{
+ "name": "H2Pc",
+ "smiles": "c1ccc2c(c1)-c1nc-2nc2[nH]c(nc3nc(nc4[nH]c(n1)c1ccccc41)-c1ccccc1-3)c1ccccc21",
+ "formula": "C32H18N8",
+ "heavy_atoms": 40,
+ "source": "scripts/exp11_known.py TRUTH, drawn by hand from the organisers' structure image and checked against it with RDKit (17 Dec 2026, experiment 11)"
+}

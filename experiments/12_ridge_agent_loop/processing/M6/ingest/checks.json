@@ -1,0 +1,323 @@
+{
+ "checks": {
+  "at_least_5_heights": false
+ },
+ "rows": [
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M6/scans/802/Cu111-Ar5x-802-Xp-McBSP-Freq.nc",
+   "scan": 802,
+   "bias": 0.02,
+   "dx": 0.13026052104208416,
+   "dy": 0.13026052104208416,
+   "frame": [
+    500,
+    500
+   ],
+   "box": [
+    223,
+    324,
+    241,
+    361
+   ],
+   "centre": [
+    273.5,
+    301.0
+   ],
+   "crop_shape": [
+    164,
+    183
+   ],
+   "z": 19.0,
+   "z_frac": 0.8550579768092763
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M6/scans/803/Cu111-Ar5x-803-Xp-McBSP-Freq.nc",
+   "scan": 803,
+   "bias": 0.02,
+   "dx": 0.13026052104208416,
+   "dy": 0.13026052104208416,
+   "frame": [
+    500,
+    500
+   ],
+   "box": [
+    149,
+    262,
+    37,
+    142
+   ],
+   "centre": [
+    205.5,
+    89.5
+   ],
+   "crop_shape": [
+    176,
+    168
+   ],
+   "z": 19.0,
+   "z_frac": 0.9772727272727273
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M6/scans/804/Cu111-Ar5x-804-Xp-McBSP-Freq.nc",
+   "scan": 804,
+   "bias": 0.02,
+   "dx": 0.13026052104208416,
+   "dy": 0.13026052104208416,
+   "frame": [
+    500,
+    500
+   ],
+   "box": [
+    148,
+    262,
+    37,
+    142
+   ],
+   "centre": [
+    205.0,
+    89.5
+   ],
+   "crop_shape": [
+    177,
+    168
+   ],
+   "z": 19.0,
+   "z_frac": 0.9661016949152542
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M6/scans/805/Cu111-Ar5x-805-Xp-McBSP-Freq.nc",
+   "scan": 805,
+   "bias": 0.02,
+   "dx": 0.13026052104208416,
+   "dy": 0.13026052104208416,
+   "frame": [
+    500,
+    500
+   ],
+   "box": [
+    148,
+    261,
+    36,
+    141
+   ],
+   "centre": [
+    204.5,
+    88.5
+   ],
+   "crop_shape": [
+    176,
+    168
+   ],
+   "z": 19.0,
+   "z_frac": 0.9544101731601732
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M6/scans/806/Cu111-Ar5x-806-Xp-McBSP-Freq.nc",
+   "scan": 806,
+   "bias": 0.02,
+   "dx": 0.13026052104208416,
+   "dy": 0.13026052104208416,
+   "frame": [
+    500,
+    500
+   ],
+   "box": [
+    147,
+    261,
+    35,
+    141
+   ],
+   "centre": [
+    204.0,
+    88.0
+   ],
+   "crop_shape": [
+    177,
+    169
+   ],
+   "z": 19.0,
+   "z_frac": 0.954668538762411
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M6/scans/807/Cu111-Ar5x-807-Xp-McBSP-Freq.nc",
+   "scan": 807,
+   "bias": 0.02,
+   "dx": 0.13026052104208416,
+   "dy": 0.13026052104208416,
+   "frame": [
+    500,
+    500
+   ],
+   "box": [
+    147,
+    261,
+    35,
+    140
+   ],
+   "centre": [
+    204.0,
+    87.5
+   ],
+   "crop_shape": [
+    177,
+    168
+   ],
+   "z": 19.0,
+   "z_frac": 0.9546004842615012
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M6/scans/808/Cu111-Ar5x-808-Xp-McBSP-Freq.nc",
+   "scan": 808,
+   "bias": 0.02,
+   "dx": 0.13026052104208416,
+   "dy": 0.13026052104208416,
+   "frame": [
+    500,
+    500
+   ],
+   "box": [
+    146,
+    260,
+    34,
+    140
+   ],
+   "centre": [
+    203.0,
+    87.0
+   ],
+   "crop_shape": [
+    177,
+    169
+   ],
+   "z": 19.0,
+   "z_frac": 0.9322033898305084
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M6/scans/809/Cu111-Ar5x-809-Xp-McBSP-Freq.nc",
+   "scan": 809,
+   "bias": 0.02,
+   "dx": 0.13026052104208416,
+   "dy": 0.13026052104208416,
+   "frame": [
+    500,
+    500
+   ],
+   "box": [
+    146,
+    260,
+    34,
+    139
+   ],
+   "centre": [
+    203.0,
+    86.5
+   ],
+   "crop_shape": [
+    177,
+    168
+   ],
+   "z": 19.0,
+   "z_frac": 0.9320688727468388
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M6/scans/811/Cu111-Ar5x-811-Xp-McBSP-Freq.nc",
+   "scan": 811,
+   "bias": 0.02,
+   "dx": 0.13026052104208416,
+   "dy": 0.13026052104208416,
+   "frame": [
+    500,
+    500
+   ],
+   "box": [
+    145,
+    259,
+    33,
+    138
+   ],
+   "centre": [
+    202.0,
+    85.5
+   ],
+   "crop_shape": [
+    177,
+    168
+   ],
+   "z": 19.0,
+   "z_frac": 0.9320688727468388
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M6/scans/812/Cu111-Ar5x-812-Xp-McBSP-Freq.nc",
+   "scan": 812,
+   "bias": 0.02,
+   "dx": 0.13026052104208416,
+   "dy": 0.13026052104208416,
+   "frame": [
+    500,
+    500
+   ],
+   "box": [
+    144,
+    258,
+    32,
+    138
+   ],
+   "centre": [
+    201.0,
+    85.0
+   ],
+   "crop_shape": [
+    177,
+    169
+   ],
+   "z": 19.0,
+   "z_frac": 0.914117607729081
+  }
+ ],
+ "skipped": [
+  {
+   "scan": 801,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 810,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 802,
+   "why": "mixed heights in window (0.86 at the mode)"
+  },
+  {
+   "scan": 808,
+   "why": "mixed heights in window (0.93 at the mode)"
+  },
+  {
+   "scan": 809,
+   "why": "mixed heights in window (0.93 at the mode)"
+  },
+  {
+   "scan": 811,
+   "why": "mixed heights in window (0.93 at the mode)"
+  },
+  {
+   "scan": 812,
+   "why": "mixed heights in window (0.91 at the mode)"
+  },
+  {
+   "scan": 804,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 805,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 806,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 807,
+   "why": "same height as another scan"
+  }
+ ]
+}

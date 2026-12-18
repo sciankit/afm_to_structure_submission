@@ -1,0 +1,44 @@
+{
+ "name": "H2Pc",
+ "scans_all": [
+  124,
+  123,
+  122,
+  121,
+  120,
+  119,
+  118,
+  117,
+  116,
+  115
+ ],
+ "z_all": [
+  0.9,
+  0.8,
+  0.7,
+  0.6,
+  0.5,
+  0.4,
+  0.3,
+  0.2,
+  0.1,
+  0.0
+ ],
+ "held_index": 5,
+ "px": 0.10037174721189591,
+ "shape": [
+  236,
+  239
+ ],
+ "checks": {
+  "at_least_5_heights": true,
+  "single_height": true,
+  "height_steps_positive": true,
+  "centres_consistent": true,
+  "square_pixels": true,
+  "registered_residual_le_1px": true,
+  "footprint_found": true,
+  "footprint_inside_window": true
+ },
+ "passed": true
+}

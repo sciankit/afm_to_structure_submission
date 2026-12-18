@@ -1,0 +1,38 @@
+{
+ "name": "M2",
+ "scans_all": [
+  651,
+  650,
+  649,
+  648,
+  647,
+  646,
+  645
+ ],
+ "z_all": [
+  1.0,
+  0.8,
+  0.6,
+  0.4,
+  0.2,
+  0.1,
+  0.0
+ ],
+ "held_index": 2,
+ "px": 0.13677811550151975,
+ "shape": [
+  178,
+  190
+ ],
+ "checks": {
+  "at_least_5_heights": true,
+  "single_height": true,
+  "height_steps_positive": true,
+  "centres_consistent": false,
+  "square_pixels": true,
+  "registered_residual_le_1px": true,
+  "footprint_found": true,
+  "footprint_inside_window": true
+ },
+ "passed": false
+}

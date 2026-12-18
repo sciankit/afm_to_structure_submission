@@ -1,0 +1,68 @@
+{
+ "molecule": "M1",
+ "run": "run1",
+ "cost_usd": 2.123,
+ "n_candidates": 21,
+ "n_agent_calls": 27,
+ "stop": "stopped by user after generation 4 (17 Dec 17:00)",
+ "minutes": 31.6,
+ "leakage_hits": [],
+ "paper_smiles_checked": 0,
+ "top5": [
+  {
+   "id": "g4c3",
+   "V0": 0.6597,
+   "V4": 0.66022,
+   "held_out": 0.4415,
+   "iou": 0.634,
+   "on_list": true,
+   "formula": "C28H20O",
+   "smiles": "COc1ccc2c(ccc3c4cc5c(ccc6c(C)cccc65)cc4ccc23)c1",
+   "operator": "crossover"
+  },
+  {
+   "id": "g3c1",
+   "V0": 0.65348,
+   "V4": 0.64855,
+   "held_out": 0.4113,
+   "iou": 0.703,
+   "on_list": true,
+   "formula": "C27H18O",
+   "smiles": "COc1ccc2c(ccc3cc4ccc5c6ccccc6ccc5c4cc32)c1",
+   "operator": "edit"
+  },
+  {
+   "id": "g1c1",
+   "V0": 0.63235,
+   "V4": 0.62965,
+   "held_out": 0.4356,
+   "iou": 0.7128,
+   "on_list": true,
+   "formula": "C27H18O",
+   "smiles": "COc1ccc2c(ccc3cc4c(ccc5c6ccccc6ccc45)cc32)c1",
+   "operator": "edit"
+  },
+  {
+   "id": "g3c3",
+   "V0": 0.62333,
+   "V4": 0.64142,
+   "held_out": 0.3812,
+   "iou": 0.6277,
+   "on_list": true,
+   "formula": "C25H17NO",
+   "smiles": "COc1ccc2c(ccc3[nH]c4ccc5c6ccccc6ccc5c4c32)c1",
+   "operator": "crossover"
+  },
+  {
+   "id": "g2c1",
+   "V0": 0.61217,
+   "V4": 0.62104,
+   "held_out": 0.5457,
+   "iou": 0.6434,
+   "on_list": true,
+   "formula": "C31H20O",
+   "smiles": "Cc1cccc2c1ccc1c3cc4ccc5c6ccc(O)cc6ccc5c4cc3ccc21",
+   "operator": "edit"
+  }
+ ]
+}

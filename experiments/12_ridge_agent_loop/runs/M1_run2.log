@@ -1,0 +1,33 @@
+generation 0: design agent
+  g0c1 V0 0.4788 V4 0.4785 C18H12 c1ccc2cc3c(ccc4ccccc43)cc2c1
+  g0c2 V0 0.4727 V4 0.4752 C18H12 c1ccc2c(c1)ccc1c3ccccc3ccc21
+  g0c3 V0 0.5715 V4 0.5696 C20H14 c1ccc(-c2ccc3c(ccc4ccccc43)c2)cc1
+  g0c4 V0 0.5686 V4 0.5829 C18H12O c1ccc(-c2ccc3oc4ccccc4c3c2)cc1
+  g0c5 V0 0.5857 V4 0.5946 C17H14 c1ccc(Cc2ccc3ccccc3c2)cc1
+gen 0: best g0c5 V0 0.5857 cost $0.32
+  g1c1 V0 0.5520 V4 0.5456 C23H16 Cc1ccc2c(ccc3c2ccc2c4ccccc4ccc23)c1
+  g1c2 V0 0.5603 V4 0.5442 C23H16 Cc1ccc2c(ccc3cc4ccc5ccccc5c4cc32)c1
+  g1c3 V0 0.5995 V4 0.6361 C21H16 c1ccc(Cc2ccc3c(ccc4ccccc43)c2)cc1
+  g1c4 V0 0.5127 V4 0.5209 C20H12O c1ccc2c(c1)ccc1oc3ccc4ccccc4c3c12
+gen 1: best g1c3 V0 0.5995 cost $0.64
+  g2c1 V0 0.6011 V4 0.6444 C22H18 Cc1cccc2c1ccc1cc(Cc3ccccc3)ccc12
+  g2c2 V0 0.5632 V4 0.5812 C21H16 c1ccc2cc(Cc3ccc4ccccc4c3)ccc2c1
+  g2c3 V0 0.5649 V4 0.5675 C25H18O c1ccc(Cc2ccc3oc4ccc(-c5ccccc5)cc4c3c2)cc1
+  g2c4 V0 0.5222 V4 0.5464 C21H15N Cc1cccc2c1ccc1[nH]c3ccc4ccccc4c3c12
+gen 2: best g2c1 V0 0.6011 cost $0.98
+  g3c1 V0 0.5287 V4 0.5254 C22H14 c1ccc2c(c1)ccc1c2ccc2c3ccccc3ccc21
+  g3c2 V0 0.5640 V4 0.5590 C22H14 c1ccc2c(c1)ccc1cc3c(ccc4ccccc43)cc12
+  g3c3 V0 0.5635 V4 0.5709 C21H16 Cc1cccc2c1ccc1cc(-c3ccccc3)ccc12
+  g3c4 V0 0.4596 V4 0.4635 C22H14 c1ccc(-c2ccc3ccc4cccc5ccc2c3c45)cc1
+gen 3: best g2c1 V0 0.6011 cost $1.30
+  g4c1 V0 0.5715 V4 0.5955 C22H18 Cc1ccc2c(ccc3cc(Cc4ccccc4)ccc32)c1
+  g4c2 V0 0.4849 V4 0.5071 C22H18 Cc1ccccc1Cc1ccc2c(ccc3ccccc32)c1
+  g4c3 V0 0.5753 V4 0.6131 C20H16O Cc1cccc2c1oc1ccc(Cc3ccccc3)cc12
+  g4c4 V0 0.5652 V4 0.5897 C21H14O O=C(c1ccccc1)c1ccc2c(ccc3ccccc32)c1
+gen 4: best g2c1 V0 0.6011 cost $1.62
+stop: no gain over 3 generations cost $ 1.62
+{'gen': 0, 'id': 'g0c5', 'V0': 0.58573, 'smiles': 'c1ccc(Cc2ccc3ccccc3c2)cc1'}
+{'gen': 1, 'id': 'g1c3', 'V0': 0.59951, 'smiles': 'c1ccc(Cc2ccc3c(ccc4ccccc43)c2)cc1'}
+{'gen': 2, 'id': 'g2c1', 'V0': 0.60107, 'smiles': 'Cc1cccc2c1ccc1cc(Cc3ccccc3)ccc12'}
+{'gen': 3, 'id': 'g2c1', 'V0': 0.60107, 'smiles': 'Cc1cccc2c1ccc1cc(Cc3ccccc3)ccc12'}
+{'gen': 4, 'id': 'g2c1', 'V0': 0.60107, 'smiles': 'Cc1cccc2c1ccc1cc(Cc3ccccc3)ccc12'}

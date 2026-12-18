@@ -1,0 +1,22 @@
+{
+ "scans": [
+  828,
+  827,
+  826,
+  825,
+  824
+ ],
+ "scans_09": [
+  828,
+  827,
+  826,
+  825,
+  824
+ ],
+ "same_scans": true,
+ "answer": "c1ccc2c(c1)ccc1cc3c(ccc4ccccc43)cc12",
+ "score": 0.66933,
+ "score_09": 0.67201,
+ "score_diff": 0.00268,
+ "T1": "PASS"
+}

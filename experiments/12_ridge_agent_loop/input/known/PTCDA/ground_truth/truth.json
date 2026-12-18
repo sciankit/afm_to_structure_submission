@@ -1,0 +1,7 @@
+{
+ "name": "PTCDA",
+ "smiles": "O=C1OC(=O)c2ccc3c4ccc5c6c(ccc(c7ccc1c2c73)c64)C(=O)OC5=O",
+ "formula": "C24H8O6",
+ "heavy_atoms": 30,
+ "source": "scripts/exp11_known.py TRUTH, drawn by hand from the organisers' structure image and checked against it with RDKit (17 Dec 2026, experiment 11)"
+}

@@ -1,0 +1,111 @@
+{
+ "checks": {
+  "at_least_5_heights": false
+ },
+ "rows": [
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M8/scans/842/Cu111-Ar5x-842-Xp-McBSP-Freq.nc",
+   "scan": 842,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    122,
+    198,
+    40,
+    123
+   ],
+   "centre": [
+    160.0,
+    81.5
+   ],
+   "crop_shape": [
+    135,
+    142
+   ],
+   "z": 22.7,
+   "z_frac": 0.9221178925404278
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M8/scans/845/Cu111-Ar5x-845-Xp-McBSP-Freq.nc",
+   "scan": 845,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    82,
+    204,
+    109,
+    254
+   ],
+   "centre": [
+    143.0,
+    181.5
+   ],
+   "crop_shape": [
+    181,
+    204
+   ],
+   "z": 22.0,
+   "z_frac": 0.9171270718232044
+  }
+ ],
+ "skipped": [
+  {
+   "scan": 836,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 837,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 838,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 839,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 840,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 841,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 843,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 844,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 846,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 847,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 842,
+   "why": "mixed heights in window (0.92 at the mode)"
+  },
+  {
+   "scan": 845,
+   "why": "mixed heights in window (0.92 at the mode)"
+  }
+ ]
+}

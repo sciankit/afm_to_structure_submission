@@ -1,0 +1,9 @@
+generation 0: design agent
+  g0c1 V0 0.7219 V4 0.7020 C18H9NO3 c1cc2c3c(c1)Oc1cccc4c1N3c1c(cccc1O4)O2
+  g0c2 V0 0.8341 V4 0.8312 C18H12 c1ccc2c(c1)c1ccccc1c1ccccc21
+  g0c3 V0 0.7660 V4 0.7312 C21H9NO3 O=c1c2cccc3c(=O)c4cccc5c(=O)c6cccc1c6n(c23)c45
+  g0c4 V0 0.8299 V4 0.8249 C18H12N4 c1cc2c3c(c1)Nc1cccc4c1N3c1c(cccc1N4)N2
+  g0c5 V0 0.8366 V4 0.8428 C12H6N6 c1cnc2c(n1)c1nccnc1c1nccnc21
+gen 0: best g0c5 V0 0.8366 cost $1.02
+stop: max generations cost $ 1.02
+{'gen': 0, 'id': 'g0c5', 'V0': 0.83656, 'smiles': 'c1cnc2c(n1)c1nccnc1c1nccnc21'}

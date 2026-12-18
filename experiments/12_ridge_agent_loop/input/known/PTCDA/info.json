@@ -1,0 +1,252 @@
+{
+ "molecule": "PTCDA",
+ "kind": "known",
+ "source": "eval_dataset/raw/bnlbox_KYHRaHm9jJLqWpr/PTCDA",
+ "n_scans": 1,
+ "n_full_scans": 1,
+ "n_with_authors_crop": 0,
+ "bias_V": {
+  "0.04": 1
+ },
+ "other_files": [
+  "Ag111-PTCD-figure2.png"
+ ],
+ "scans": [
+  {
+   "scan": "1342",
+   "files": {
+    "topo": [
+     "Ag111-PTCDA1342-M-Xp-Topo.nc"
+    ],
+    "freq": [
+     "Ag111-PTCDA1342-Xp-McBSP-Freq.nc"
+    ],
+    "freq_aligned_layer_png": [
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z0.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z1.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z10.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z11.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z12.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z13.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z14.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z2.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z3.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z4.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z5.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z6.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z7.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z8.png",
+     "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z9.png"
+    ],
+    "current": [
+     "Ag111-PTCDA1342-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      400,
+      400
+     ],
+     "dx_A": 0.12531,
+     "dy_A": 0.12531,
+     "bias_V": 0.04,
+     "unit": "\u00c5",
+     "date": "Tue Aug  4 01:26:29 2020",
+     "z_mode_A": -6.5,
+     "z_mode_frac_frame": 0.48
+    },
+    "freq": {
+     "shape": [
+      400,
+      400
+     ],
+     "dx_A": 0.12531,
+     "dy_A": 0.12531,
+     "bias_V": 0.04,
+     "unit": "Hz",
+     "date": "Tue Aug  4 01:26:29 2020",
+     "min": -9.189,
+     "max": 1.3588
+    },
+    "current": {
+     "shape": [
+      400,
+      400
+     ],
+     "dx_A": 0.12531,
+     "dy_A": 0.12531,
+     "bias_V": 0.04,
+     "unit": "V",
+     "date": "Tue Aug  4 01:26:29 2020",
+     "min": -1.1537,
+     "max": 0.4132
+    }
+   },
+   "organisers_autoz": {
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z0.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.332,
+      "close": 0.367,
+      "far": 0.291,
+      "good": 0.01,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z1.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.612,
+      "close": 0.055,
+      "far": 0.311,
+      "good": 0.021,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z10.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.484,
+      "close": 0.0,
+      "far": 0.405,
+      "good": 0.111,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z11.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.363,
+      "close": 0.021,
+      "far": 0.547,
+      "good": 0.069,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z12.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.367,
+      "close": 0.073,
+      "far": 0.54,
+      "good": 0.021,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z13.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.495,
+      "close": 0.0,
+      "far": 0.426,
+      "good": 0.08,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z14.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.599,
+      "close": 0.01,
+      "far": 0.388,
+      "good": 0.003,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z2.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.561,
+      "close": 0.007,
+      "far": 0.429,
+      "good": 0.003,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z3.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.467,
+      "close": 0.038,
+      "far": 0.467,
+      "good": 0.028,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z4.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.502,
+      "close": 0.035,
+      "far": 0.412,
+      "good": 0.052,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z5.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.394,
+      "close": 0.031,
+      "far": 0.574,
+      "good": 0.0,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z6.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.419,
+      "close": 0.069,
+      "far": 0.512,
+      "good": 0.0,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z7.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.464,
+      "close": 0.0,
+      "far": 0.512,
+      "good": 0.024,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z8.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.384,
+      "close": 0.038,
+      "far": 0.509,
+      "good": 0.069,
+      "limited": 0.0
+     }
+    },
+    "Ag111-PTCDA1342-Xp-McBSP-Freq_Aligned_25Ax25A_Z9.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.439,
+      "close": 0.014,
+      "far": 0.509,
+      "good": 0.038,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Ag111-PTCDA"
+   ],
+   "has_freq_topo_current": true
+  }
+ ],
+ "ground_truth": {
+  "name": "PTCDA",
+  "smiles": "O=C1OC(=O)c2ccc3c4ccc5c6c(ccc(c7ccc1c2c73)c64)C(=O)OC5=O",
+  "formula": "C24H8O6",
+  "heavy_atoms": 30,
+  "source": "scripts/exp11_known.py TRUTH, drawn by hand from the organisers' structure image and checked against it with RDKit (17 Dec 2026, experiment 11)"
+ }
+}

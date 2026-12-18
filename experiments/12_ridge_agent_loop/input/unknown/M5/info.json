@@ -1,0 +1,4665 @@
+{
+ "molecule": "M5",
+ "kind": "unknown",
+ "source": "eval_dataset/raw/zenodo_18891055/maps/M5",
+ "n_scans": 40,
+ "n_full_scans": 38,
+ "n_with_authors_crop": 12,
+ "bias_V": {
+  "0.02": 38
+ },
+ "other_files": [
+  "Cu111-Ar5x-756-VP001-VP.vpdata",
+  "Cu111-Ar5x-757-VP001-VP.vpdata",
+  "Cu111-Ar5x-785-VP001-VP.vpdata",
+  "Cu111-Ar5x-785-VP002-VP.vpdata",
+  "Cu111-Ar5x-785-VP003-VP.vpdata",
+  "Cu111-Ar5x-785-VP004-VP.vpdata",
+  "Cu111-Ar5x-785-VP005-VP.vpdata",
+  "Cu111-Ar5x-785-VP006-VP.vpdata",
+  "Cu111-Ar5x-785-VP007-VP.vpdata",
+  "M5afm.gif"
+ ],
+ "scans": [
+  {
+   "scan": "753",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-753-M-Xp-Topo.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      500,
+      500
+     ],
+     "dx_A": 0.7014,
+     "dy_A": 0.7014,
+     "bias_V": 0.1,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 19:19:57 2024",
+     "z_mode_A": 0.0,
+     "z_mode_frac_frame": 0.018
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": false
+  },
+  {
+   "scan": "754",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-754-M-Xp-Topo.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      100,
+      100
+     ],
+     "dx_A": 0.60606,
+     "dy_A": 0.60606,
+     "bias_V": 0.1,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 19:32:52 2024",
+     "z_mode_A": 17.305,
+     "z_mode_frac_frame": 0.006
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": false
+  },
+  {
+   "scan": "758",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-758-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-758-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-758-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-758-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-758-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-758-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 19:38:24 2024",
+     "z_mode_A": 17.2,
+     "z_mode_frac_frame": 0.302
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 19:38:24 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 19:38:24 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 19:38:24 2024",
+     "min": -11.2667,
+     "max": 49.5828
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 19:38:24 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 19:38:24 2024",
+     "min": -0.0185,
+     "max": -0.0002
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "760",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-760-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-760-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-760-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-760-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-760-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-760-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 19:52:49 2024",
+     "z_mode_A": 18.0,
+     "z_mode_frac_frame": 0.658
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 19:52:49 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 19:52:49 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 19:52:49 2024",
+     "min": -6.9338,
+     "max": 21.8555
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 19:52:49 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 19:52:49 2024",
+     "min": -0.0091,
+     "max": 0.0013
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "761",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-761-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-761-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-761-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-761-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-761-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-761-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 20:13:14 2024",
+     "z_mode_A": 17.9,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 20:13:14 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 20:13:14 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 20:13:14 2024",
+     "min": -7.9007,
+     "max": 49.5983
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 20:13:14 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 20:13:14 2024",
+     "min": -0.0106,
+     "max": 0.0012
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "762",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-762-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-762-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-762-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-762-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-762-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-762-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 20:34:47 2024",
+     "z_mode_A": 18.1,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 20:34:47 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 20:34:47 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 20:34:47 2024",
+     "min": -7.5218,
+     "max": 22.0698
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 20:34:47 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 20:34:47 2024",
+     "min": -0.0093,
+     "max": 0.0013
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "763",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-763-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-763-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-763-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-763-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-763-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-763-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 20:55:57 2024",
+     "z_mode_A": 18.3,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 20:55:57 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 20:55:57 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 20:55:57 2024",
+     "min": -7.1385,
+     "max": 49.6055
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 20:55:57 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 20:55:57 2024",
+     "min": -0.0077,
+     "max": 0.0014
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "764",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-764-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-764-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-764-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-764-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-764-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-764-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-764-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-764-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-764-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-764-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-764-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-764-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-764-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 21:17:03 2024",
+     "z_mode_A": 18.5,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 21:17:03 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 21:17:03 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 21:17:03 2024",
+     "min": -6.7608,
+     "max": 17.1341
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Thu Feb  1 21:17:03 2024",
+     "min": -6.7608,
+     "max": 17.1341
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 21:17:03 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 21:17:03 2024",
+     "min": -0.0067,
+     "max": 0.0015
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-764-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.615,
+      "close": 0.299,
+      "far": 0.078,
+      "good": 0.009,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-764-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.693,
+      "close": 0.214,
+      "far": 0.05,
+      "good": 0.043,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-764-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.617,
+      "close": 0.186,
+      "far": 0.045,
+      "good": 0.152,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "765",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-765-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-765-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-765-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-765-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-765-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-765-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-765-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-765-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-765-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-765-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-765-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-765-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-765-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 21:38:34 2024",
+     "z_mode_A": 18.7,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 21:38:34 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 21:38:34 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 21:38:34 2024",
+     "min": -4.7379,
+     "max": 16.0816
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Thu Feb  1 21:38:34 2024",
+     "min": -4.7379,
+     "max": 16.0816
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 21:38:34 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 21:38:34 2024",
+     "min": -0.0058,
+     "max": 0.0015
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-765-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.736,
+      "close": 0.201,
+      "far": 0.054,
+      "good": 0.009,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-765-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.79,
+      "close": 0.089,
+      "far": 0.05,
+      "good": 0.071,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-765-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.773,
+      "close": 0.132,
+      "far": 0.011,
+      "good": 0.084,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "766",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-766-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-766-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-766-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-766-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-766-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-766-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-766-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-766-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-766-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-766-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "render_svg": [
+     "Cu111-Ar5x-766-Xp-McBSP-FreqX1-r8-color.svg"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-766-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-766-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-766-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 22:00:08 2024",
+     "z_mode_A": 19.0,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 22:00:08 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 22:00:08 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 22:00:08 2024",
+     "min": -5.5413,
+     "max": 11.1225
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Thu Feb  1 22:00:08 2024",
+     "min": -5.5413,
+     "max": 11.1225
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 22:00:08 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 22:00:08 2024",
+     "min": -0.0055,
+     "max": 0.0015
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-766-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.766,
+      "close": 0.078,
+      "far": 0.128,
+      "good": 0.028,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-766-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.745,
+      "close": 0.147,
+      "far": 0.063,
+      "good": 0.045,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-766-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.604,
+      "close": 0.262,
+      "far": 0.041,
+      "good": 0.093,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "767",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-767-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-767-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-767-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-767-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-767-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-767-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-767-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-767-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-767-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-767-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-767-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-767-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-767-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 22:21:44 2024",
+     "z_mode_A": 19.2,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 22:21:44 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 22:21:44 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 22:21:44 2024",
+     "min": -6.0127,
+     "max": 8.0416
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Thu Feb  1 22:21:44 2024",
+     "min": -6.0127,
+     "max": 8.0416
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 22:21:44 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 22:21:44 2024",
+     "min": -0.0055,
+     "max": 0.0017
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-767-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.812,
+      "close": 0.009,
+      "far": 0.145,
+      "good": 0.035,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-767-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.595,
+      "close": 0.277,
+      "far": 0.037,
+      "good": 0.091,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-767-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.424,
+      "close": 0.433,
+      "far": 0.026,
+      "good": 0.117,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "768",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-768-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-768-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-768-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-768-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-768-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-768-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-768-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-768-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-768-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-768-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-768-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-768-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-768-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 22:43:21 2024",
+     "z_mode_A": 19.4,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 22:43:21 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 22:43:21 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 22:43:21 2024",
+     "min": -6.8596,
+     "max": 6.6045
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Thu Feb  1 22:43:21 2024",
+     "min": -6.8596,
+     "max": 6.6045
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 22:43:21 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 22:43:21 2024",
+     "min": -0.0055,
+     "max": 0.0019
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-768-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.797,
+      "close": 0.063,
+      "far": 0.093,
+      "good": 0.048,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-768-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.387,
+      "close": 0.385,
+      "far": 0.16,
+      "good": 0.067,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-768-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.446,
+      "close": 0.4,
+      "far": 0.022,
+      "good": 0.132,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "769",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-769-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-769-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-769-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-769-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-769-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-769-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-769-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-769-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-769-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-769-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-769-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-769-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-769-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 23:04:57 2024",
+     "z_mode_A": 19.6,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 23:04:57 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 23:04:57 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 23:04:57 2024",
+     "min": -8.2371,
+     "max": 5.4255
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Thu Feb  1 23:04:57 2024",
+     "min": -8.2371,
+     "max": 5.4255
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 23:04:57 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 23:04:57 2024",
+     "min": -0.0055,
+     "max": 0.0019
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-769-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.833,
+      "close": 0.048,
+      "far": 0.119,
+      "good": 0.0,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-769-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.478,
+      "close": 0.318,
+      "far": 0.162,
+      "good": 0.041,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-769-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.329,
+      "close": 0.407,
+      "far": 0.152,
+      "good": 0.113,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "770",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-770-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-770-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-770-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-770-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-770-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-770-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-770-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-770-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-770-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-770-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-770-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-770-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-770-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 23:26:33 2024",
+     "z_mode_A": 19.9,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 23:26:33 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 23:26:33 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 23:26:33 2024",
+     "min": -8.4916,
+     "max": 4.6954
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Thu Feb  1 23:26:33 2024",
+     "min": -8.4916,
+     "max": 4.6637
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 23:26:33 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 23:26:33 2024",
+     "min": -0.0055,
+     "max": 0.0018
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-770-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.844,
+      "close": 0.004,
+      "far": 0.152,
+      "good": 0.0,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-770-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.182,
+      "close": 0.537,
+      "far": 0.271,
+      "good": 0.011,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-770-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "good",
+     "frac": {
+      "background": 0.182,
+      "close": 0.364,
+      "far": 0.087,
+      "good": 0.368,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "771",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-771-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-771-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-771-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-771-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-771-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-771-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-771-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-771-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-771-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-771-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-771-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-771-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-771-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Thu Feb  1 23:48:09 2024",
+     "z_mode_A": 20.2,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 23:48:09 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Thu Feb  1 23:48:09 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Thu Feb  1 23:48:09 2024",
+     "min": -6.3077,
+     "max": 4.9544
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Thu Feb  1 23:48:09 2024",
+     "min": -6.3077,
+     "max": 4.9544
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Thu Feb  1 23:48:09 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Thu Feb  1 23:48:09 2024",
+     "min": -0.0055,
+     "max": 0.002
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-771-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.968,
+      "close": 0.0,
+      "far": 0.032,
+      "good": 0.0,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-771-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.067,
+      "close": 0.665,
+      "far": 0.247,
+      "good": 0.022,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-771-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "good",
+     "frac": {
+      "background": 0.022,
+      "close": 0.266,
+      "far": 0.052,
+      "good": 0.66,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "772",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-772-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-772-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-772-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-772-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-772-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-772-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-772-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-772-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-772-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-772-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-772-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-772-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-772-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 00:09:46 2024",
+     "z_mode_A": 20.5,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 00:09:46 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 00:09:46 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 00:09:46 2024",
+     "min": -3.7259,
+     "max": 5.0947
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Fri Feb  2 00:09:46 2024",
+     "min": -3.549,
+     "max": 5.0947
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 00:09:46 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 00:09:46 2024",
+     "min": -0.0055,
+     "max": 0.0019
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-772-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.948,
+      "close": 0.048,
+      "far": 0.004,
+      "good": 0.0,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-772-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.063,
+      "close": 0.602,
+      "far": 0.299,
+      "good": 0.037,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-772-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "good",
+     "frac": {
+      "background": 0.119,
+      "close": 0.258,
+      "far": 0.089,
+      "good": 0.535,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "773",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-773-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-773-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-773-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-773-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-773-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-773-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-773-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-773-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-773-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-773-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-773-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-773-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-773-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 00:31:22 2024",
+     "z_mode_A": 20.8,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 00:31:22 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 00:31:22 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 00:31:22 2024",
+     "min": -3.6907,
+     "max": 5.1957
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Fri Feb  2 00:31:22 2024",
+     "min": -0.9871,
+     "max": 5.178
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 00:31:22 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 00:31:22 2024",
+     "min": -0.0055,
+     "max": 0.002
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-773-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "far",
+     "frac": {
+      "background": 0.939,
+      "close": 0.013,
+      "far": 0.035,
+      "good": 0.013,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-773-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.0,
+      "close": 0.66,
+      "far": 0.245,
+      "good": 0.095,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-773-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "good",
+     "frac": {
+      "background": 0.258,
+      "close": 0.19,
+      "far": 0.015,
+      "good": 0.537,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "774",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-774-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-774-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-774-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-774-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-774-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-774-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-774-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-774-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-774-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-774-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-774-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-774-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-774-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 00:52:59 2024",
+     "z_mode_A": 21.1,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 00:52:59 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 00:52:59 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 00:52:59 2024",
+     "min": -3.6552,
+     "max": 5.3282
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Fri Feb  2 00:52:59 2024",
+     "min": 0.6674,
+     "max": 5.3282
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 00:52:59 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 00:52:59 2024",
+     "min": -0.0055,
+     "max": 0.002
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-774-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.725,
+      "close": 0.093,
+      "far": 0.089,
+      "good": 0.093,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-774-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.004,
+      "close": 0.673,
+      "far": 0.236,
+      "good": 0.087,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-774-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "good",
+     "frac": {
+      "background": 0.262,
+      "close": 0.097,
+      "far": 0.0,
+      "good": 0.641,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "775",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-775-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-775-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-775-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-775-Xp-McBSP-Freq.nc"
+    ],
+    "render_pdf": [
+     "Cu111-Ar5x-775-Xp-McBSP-FreqX1-orig.pdf",
+     "Cu111-Ar5x-775-Xp-McBSP-FreqXLogr8.pdf",
+     "Cu111-Ar5x-775-Xp-McBSP-FreqXLogr8r5.pdf"
+    ],
+    "render_png": [
+     "Cu111-Ar5x-775-Xp-McBSP-FreqX1-orig.png",
+     "Cu111-Ar5x-775-Xp-McBSP-FreqXLogr8.png",
+     "Cu111-Ar5x-775-Xp-McBSP-FreqXLogr8r5.png"
+    ],
+    "freq_crop": [
+     "Cu111-Ar5x-775-Xp-McBSP-FreqX1.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-775-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-775-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 01:14:35 2024",
+     "z_mode_A": 21.4,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 01:14:35 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 01:14:35 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 01:14:35 2024",
+     "min": -3.6214,
+     "max": 5.3598
+    },
+    "freq_crop": {
+     "shape": [
+      210,
+      219
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": NaN,
+     "unit": "Hz",
+     "date": "Fri Feb  2 01:14:35 2024",
+     "min": 1.5964,
+     "max": 5.3598
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 01:14:35 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 01:14:35 2024",
+     "min": -0.0055,
+     "max": 0.0019
+    }
+   },
+   "organisers_autoz": {
+    "Cu111-Ar5x-775-Xp-McBSP-FreqX1-orig.png": {
+     "verdict": "good",
+     "frac": {
+      "background": 0.437,
+      "close": 0.203,
+      "far": 0.121,
+      "good": 0.238,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-775-Xp-McBSP-FreqXLogr8.png": {
+     "verdict": "close",
+     "frac": {
+      "background": 0.03,
+      "close": 0.576,
+      "far": 0.134,
+      "good": 0.26,
+      "limited": 0.0
+     }
+    },
+    "Cu111-Ar5x-775-Xp-McBSP-FreqXLogr8r5.png": {
+     "verdict": "good",
+     "frac": {
+      "background": 0.463,
+      "close": 0.05,
+      "far": 0.032,
+      "good": 0.455,
+      "limited": 0.0
+     }
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "776",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-776-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-776-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-776-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-776-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-776-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-776-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 01:36:11 2024",
+     "z_mode_A": 21.7,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 01:36:11 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 01:36:11 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 01:36:11 2024",
+     "min": -3.5962,
+     "max": 5.5317
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 01:36:11 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 01:36:11 2024",
+     "min": -0.0055,
+     "max": 0.002
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "777",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-777-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-777-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-777-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-777-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-777-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-777-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 01:57:47 2024",
+     "z_mode_A": 21.9,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 01:57:47 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 01:57:47 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 01:57:47 2024",
+     "min": -3.5894,
+     "max": 5.4976
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 01:57:47 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 01:57:47 2024",
+     "min": -0.0055,
+     "max": 0.002
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "778",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-778-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-778-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-778-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-778-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-778-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-778-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 02:19:24 2024",
+     "z_mode_A": 22.2,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 02:19:24 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 02:19:24 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 02:19:24 2024",
+     "min": -3.5861,
+     "max": 5.5763
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 02:19:24 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 02:19:24 2024",
+     "min": -0.0055,
+     "max": 0.0019
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "779",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-779-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-779-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-779-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-779-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-779-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-779-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 02:41:00 2024",
+     "z_mode_A": 22.5,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 02:41:00 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 02:41:00 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 02:41:00 2024",
+     "min": -3.5832,
+     "max": 5.6148
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 02:41:00 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 02:41:00 2024",
+     "min": -0.0055,
+     "max": 0.0019
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "780",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-780-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-780-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-780-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-780-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-780-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-780-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 03:02:37 2024",
+     "z_mode_A": 22.9,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 03:02:37 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 03:02:37 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 03:02:37 2024",
+     "min": -3.5808,
+     "max": 5.6715
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 03:02:37 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 03:02:37 2024",
+     "min": -0.0055,
+     "max": 0.0019
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "781",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-781-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-781-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-781-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-781-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-781-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-781-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 03:24:13 2024",
+     "z_mode_A": 23.9,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 03:24:13 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 03:24:13 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 03:24:13 2024",
+     "min": -3.5759,
+     "max": 5.894
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 03:24:13 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 03:24:13 2024",
+     "min": -0.0055,
+     "max": 0.0019
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "782",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-782-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-782-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-782-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-782-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-782-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-782-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 03:45:49 2024",
+     "z_mode_A": 27.9,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 03:45:49 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 03:45:49 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 03:45:49 2024",
+     "min": -3.5722,
+     "max": 6.0947
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 03:45:49 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 03:45:49 2024",
+     "min": -0.0055,
+     "max": 0.0019
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "783",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-783-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-783-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-783-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-783-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-783-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-783-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 04:07:25 2024",
+     "z_mode_A": 37.9,
+     "z_mode_frac_frame": 0.45
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 04:07:25 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 04:07:25 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 04:07:25 2024",
+     "min": -3.5653,
+     "max": 6.2524
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 04:07:25 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 04:07:25 2024",
+     "min": -0.0055,
+     "max": 0.002
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "784",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-784-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-784-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-784-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-784-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-784-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-784-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 07:51:16 2024",
+     "z_mode_A": 37.9,
+     "z_mode_frac_frame": 0.241
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 07:51:16 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 07:51:16 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 07:51:16 2024",
+     "min": -6.7091,
+     "max": 6.1627
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 07:51:16 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 07:51:16 2024",
+     "min": -0.0055,
+     "max": 0.0019
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "785",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-785-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-785-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-785-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-785-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-785-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-785-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 08:01:46 2024",
+     "z_mode_A": 18.5,
+     "z_mode_frac_frame": 0.315
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 08:01:46 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 08:01:46 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 08:01:46 2024",
+     "min": -5.6731,
+     "max": 22.2912
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 08:01:46 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 08:01:46 2024",
+     "min": -0.0077,
+     "max": 0.0016
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "786",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-786-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-786-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-786-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-786-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-786-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-786-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 08:33:26 2024",
+     "z_mode_A": 18.5,
+     "z_mode_frac_frame": 0.319
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 08:33:26 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 08:33:26 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 08:33:26 2024",
+     "min": -5.9464,
+     "max": 23.1804
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 08:33:26 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 08:33:26 2024",
+     "min": -0.0082,
+     "max": 0.0015
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "787",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-787-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-787-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-787-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-787-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-787-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-787-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 08:45:55 2024",
+     "z_mode_A": 18.6,
+     "z_mode_frac_frame": 0.296
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 08:45:55 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 08:45:55 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 08:45:55 2024",
+     "min": -5.5991,
+     "max": 22.8169
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 08:45:55 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 08:45:55 2024",
+     "min": -0.0078,
+     "max": 0.0016
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "788",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-788-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-788-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-788-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-788-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-788-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-788-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 09:00:11 2024",
+     "z_mode_A": 18.7,
+     "z_mode_frac_frame": 0.296
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 09:00:11 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 09:00:11 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 09:00:11 2024",
+     "min": -5.3478,
+     "max": 21.8553
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 09:00:11 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 09:00:11 2024",
+     "min": -0.0072,
+     "max": 0.0016
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "789",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-789-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-789-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-789-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-789-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-789-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-789-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 09:14:27 2024",
+     "z_mode_A": 18.8,
+     "z_mode_frac_frame": 0.296
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 09:14:27 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 09:14:27 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 09:14:27 2024",
+     "min": -5.0884,
+     "max": 20.913
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 09:14:27 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 09:14:27 2024",
+     "min": -0.0069,
+     "max": 0.0017
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "790",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-790-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-790-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-790-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-790-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-790-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-790-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 09:28:44 2024",
+     "z_mode_A": 18.9,
+     "z_mode_frac_frame": 0.296
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 09:28:44 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 09:28:44 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 09:28:44 2024",
+     "min": -5.3123,
+     "max": 19.758
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 09:28:44 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 09:28:44 2024",
+     "min": -0.0065,
+     "max": 0.0018
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "791",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-791-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-791-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-791-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-791-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-791-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-791-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 09:43:00 2024",
+     "z_mode_A": 19.0,
+     "z_mode_frac_frame": 0.296
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 09:43:00 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 09:43:00 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 09:43:00 2024",
+     "min": -5.157,
+     "max": 51.0
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 09:43:00 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 09:43:00 2024",
+     "min": -0.0062,
+     "max": 0.0017
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "792",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-792-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-792-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-792-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-792-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-792-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-792-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 09:57:16 2024",
+     "z_mode_A": 19.1,
+     "z_mode_frac_frame": 0.296
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 09:57:16 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 09:57:16 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 09:57:16 2024",
+     "min": -4.9989,
+     "max": 26.7108
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 09:57:16 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 09:57:16 2024",
+     "min": -0.006,
+     "max": 0.0018
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "793",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-793-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-793-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-793-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-793-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-793-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-793-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 10:11:32 2024",
+     "z_mode_A": 19.2,
+     "z_mode_frac_frame": 0.296
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 10:11:32 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 10:11:32 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 10:11:32 2024",
+     "min": -5.1317,
+     "max": 16.8256
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 10:11:32 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 10:11:32 2024",
+     "min": -0.0055,
+     "max": 0.0018
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "794",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-794-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-794-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-794-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-794-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-794-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-794-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 10:25:48 2024",
+     "z_mode_A": 19.3,
+     "z_mode_frac_frame": 0.296
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 10:25:48 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 10:25:48 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 10:25:48 2024",
+     "min": -4.6814,
+     "max": 15.5203
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 10:25:48 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 10:25:48 2024",
+     "min": -0.0055,
+     "max": 0.0017
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "795",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-795-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-795-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-795-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-795-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-795-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-795-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 10:40:05 2024",
+     "z_mode_A": 19.4,
+     "z_mode_frac_frame": 0.296
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 10:40:05 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 10:40:05 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 10:40:05 2024",
+     "min": -5.1815,
+     "max": 14.148
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 10:40:05 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 10:40:05 2024",
+     "min": -0.0055,
+     "max": 0.0017
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  },
+  {
+   "scan": "796",
+   "files": {
+    "topo": [
+     "Cu111-Ar5x-796-M-Xp-Topo.nc"
+    ],
+    "amplitude": [
+     "Cu111-Ar5x-796-Xp-McBSP-Ampl.nc"
+    ],
+    "excitation": [
+     "Cu111-Ar5x-796-Xp-McBSP-Exec.nc"
+    ],
+    "freq": [
+     "Cu111-Ar5x-796-Xp-McBSP-Freq.nc"
+    ],
+    "phase": [
+     "Cu111-Ar5x-796-Xp-McBSP-Phase.nc"
+    ],
+    "current": [
+     "Cu111-Ar5x-796-Xp-MixmIn-0mITunnel.nc"
+    ]
+   },
+   "notes": [],
+   "meta": {
+    "topo": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "\u00c5",
+     "date": "Fri Feb  2 10:54:21 2024",
+     "z_mode_A": 19.6,
+     "z_mode_frac_frame": 0.296
+    },
+    "amplitude": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 10:54:21 2024"
+    },
+    "excitation": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "mV",
+     "date": "Fri Feb  2 10:54:21 2024"
+    },
+    "freq": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "Hz",
+     "date": "Fri Feb  2 10:54:21 2024",
+     "min": -5.5272,
+     "max": 10.692
+    },
+    "phase": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "deg",
+     "date": "Fri Feb  2 10:54:21 2024"
+    },
+    "current": {
+     "shape": [
+      330,
+      330
+     ],
+     "dx_A": 0.13678,
+     "dy_A": 0.13678,
+     "bias_V": 0.02,
+     "unit": "pA",
+     "date": "Fri Feb  2 10:54:21 2024",
+     "min": -0.0055,
+     "max": 0.0017
+    }
+   },
+   "name_stem": [
+    "Cu111-Ar5x-"
+   ],
+   "has_freq_topo_current": true
+  }
+ ],
+ "formulas": {
+  "files": [
+   "Formulas-CnHnNnOn-DBE-Acetone.txt",
+   "Murchison_combined_formulas_final.csv",
+   "Murchison_combined_formulas_final_negESI.csv"
+  ],
+  "used_in_09": "Formulas-CnHnNnOn-DBE-Acetone.txt"
+ },
+ "ground_truth": null
+}

@@ -1,0 +1,228 @@
+{
+ "TOAT": {
+  "n": 5,
+  "amp_median": 0.916,
+  "truth_rank": {
+   "V0": 4,
+   "A1": 5,
+   "A2": 5,
+   "A3": 5,
+   "A3c": 5
+  },
+  "rows": {
+   "g0c1": {
+    "smiles": "c1cc2c3c(c1)Oc1cccc4c1N3c1c(cccc1O4)O2",
+    "formula": "C18H9NO3",
+    "truth": false,
+    "V0": 0.72194,
+    "amp": 0.916,
+    "A1": 1.654,
+    "A2": 1.643,
+    "A3": 0.7069,
+    "A3c": 0.7081
+   },
+   "g0c2": {
+    "smiles": "c1ccc2c(c1)c1ccccc1c1ccccc21",
+    "formula": "C18H12",
+    "truth": false,
+    "V0": 0.83413,
+    "amp": 0.768,
+    "A1": 1.413,
+    "A2": 1.222,
+    "A3": 0.5524,
+    "A3c": 0.5721
+   },
+   "g0c3": {
+    "smiles": "O=c1c2cccc3c(=O)c4cccc5c(=O)c6cccc1c6n(c23)c45",
+    "formula": "C21H9NO3",
+    "truth": true,
+    "V0": 0.76599,
+    "amp": 1.209,
+    "A1": 1.921,
+    "A2": 1.894,
+    "A3": 0.7236,
+    "A3c": 0.7428
+   },
+   "g0c4": {
+    "smiles": "c1cc2c3c(c1)Nc1cccc4c1N3c1c(cccc1N4)N2",
+    "formula": "C18H12N4",
+    "truth": false,
+    "V0": 0.82987,
+    "amp": 0.935,
+    "A1": 1.438,
+    "A2": 1.43,
+    "A3": 0.5918,
+    "A3c": 0.5936
+   },
+   "g0c5": {
+    "smiles": "c1cnc2c(n1)c1nccnc1c1nccnc21",
+    "formula": "C12H6N6",
+    "truth": false,
+    "V0": 0.83656,
+    "amp": 0.855,
+    "A1": 1.363,
+    "A2": 1.306,
+    "A3": 0.5702,
+    "A3c": 0.5748
+   }
+  }
+ },
+ "TOAT-Cl-2Br": {
+  "n": 6,
+  "amp_median": 0.829,
+  "truth_rank": {
+   "V0": 1,
+   "A1": 4,
+   "A2": 5,
+   "A3": 4,
+   "A3c": 4
+  },
+  "rows": {
+   "g0c1": {
+    "smiles": "O=c1c2cc(Br)cc3c(=O)c4cc(Br)cc5c(=O)c6cc(Br)cc1c6n(c23)c45",
+    "formula": "C21H6Br3NO3",
+    "truth": false,
+    "V0": 0.75898,
+    "amp": 0.836,
+    "A1": 2.032,
+    "A2": 2.016,
+    "A3": 0.7912,
+    "A3c": 0.7993
+   },
+   "g0c2": {
+    "smiles": "Brc1cc2c3c(c1)Oc1cc(Br)cc4c1N3c1c(cc(Br)cc1O4)O2",
+    "formula": "C18H6Br3NO3",
+    "truth": false,
+    "V0": 0.72039,
+    "amp": 0.825,
+    "A1": 2.082,
+    "A2": 2.065,
+    "A3": 0.8171,
+    "A3c": 0.8245
+   },
+   "g0c3": {
+    "smiles": "Brc1ccc2c(c1)c1ccc(Br)cc1c1ccc(Br)cc21",
+    "formula": "C18H9Br3",
+    "truth": false,
+    "V0": 0.69008,
+    "amp": 0.754,
+    "A1": 1.825,
+    "A2": 1.743,
+    "A3": 0.7636,
+    "A3c": 0.7658
+   },
+   "g0c4": {
+    "smiles": "Brc1cc2c3cc(Br)c(Br)cc3c3cc(Br)c(Br)cc3c2cc1Br",
+    "formula": "C18H6Br6",
+    "truth": false,
+    "V0": 0.66906,
+    "amp": 0.466,
+    "A1": 2.604,
+    "A2": 1.588,
+    "A3": 0.7605,
+    "A3c": 0.9249
+   },
+   "g0c5": {
+    "smiles": "Brc1cnc2c(n1)c1ncc(Br)nc1c1ncc(Br)nc21",
+    "formula": "C12H3Br3N6",
+    "truth": false,
+    "V0": 0.73569,
+    "amp": 0.839,
+    "A1": 1.801,
+    "A2": 1.774,
+    "A3": 0.7498,
+    "A3c": 0.7508
+   },
+   "truth": {
+    "smiles": "O=c1c2cc(Cl)cc3c(=O)c4cc(Br)cc5c(=O)c6cc(Br)cc1c6n(c23)c45",
+    "formula": "C21H6Br2ClNO3",
+    "truth": true,
+    "V0": 0.77462,
+    "amp": 0.834,
+    "A1": 2.051,
+    "A2": 2.035,
+    "A3": 0.7878,
+    "A3c": 0.8
+   }
+  }
+ },
+ "H2Pc": {
+  "n": 6,
+  "amp_median": 0.559,
+  "truth_rank": {
+   "V0": 1,
+   "A1": 1,
+   "A2": 1,
+   "A3": 1,
+   "A3c": 1
+  },
+  "rows": {
+   "g0c1": {
+    "smiles": "c1ccc(-c2cc(-c3ccccc3)c3ccc4c(-c5ccccc5)cc(-c5ccccc5)c5ccc2c3c54)cc1",
+    "formula": "C40H26",
+    "truth": false,
+    "V0": 0.54456,
+    "amp": 0.456,
+    "A1": 2.455,
+    "A2": 2.232,
+    "A3": 0.9606,
+    "A3c": 0.9628
+   },
+   "g0c2": {
+    "smiles": "c1cc(-c2cc(-c3ccncc3)c3ccc4c(-c5ccncc5)cc(-c5ccncc5)c5ccc2c3c54)ccn1",
+    "formula": "C36H22N4",
+    "truth": false,
+    "V0": 0.52696,
+    "amp": 0.419,
+    "A1": 2.529,
+    "A2": 2.232,
+    "A3": 0.962,
+    "A3c": 0.9683
+   },
+   "g0c3": {
+    "smiles": "c1ccc(-c2nc(-c3ccccc3)c3ccc4c(-c5ccccc5)nc(-c5ccccc5)c5ccc2c3c54)cc1",
+    "formula": "C38H24N2",
+    "truth": false,
+    "V0": 0.63053,
+    "amp": 0.55,
+    "A1": 2.29,
+    "A2": 2.067,
+    "A3": 0.9032,
+    "A3c": 0.9035
+   },
+   "g0c4": {
+    "smiles": "c1ccc(-c2nc(-c3ccccc3)c3nc(-c4ccccc4)nc(-c4ccccc4)c3n2)cc1",
+    "formula": "C30H20N4",
+    "truth": false,
+    "V0": 0.62869,
+    "amp": 0.623,
+    "A1": 2.236,
+    "A2": 2.141,
+    "A3": 0.9073,
+    "A3c": 0.917
+   },
+   "g0c5": {
+    "smiles": "c1ccc(-c2cc3c(cc(-c4ccccc4)n3-c3ccccc3)n2-c2ccccc2)cc1",
+    "formula": "C30H22N2",
+    "truth": false,
+    "V0": 0.58626,
+    "amp": 0.569,
+    "A1": 2.296,
+    "A2": 2.16,
+    "A3": 0.9378,
+    "A3c": 0.9378
+   },
+   "truth": {
+    "smiles": "c1ccc2c(c1)-c1nc-2nc2[nH]c(nc3nc(nc4[nH]c(n1)c1ccccc41)-c1ccccc1-3)c1ccccc21",
+    "formula": "C32H18N8",
+    "truth": true,
+    "V0": 0.81487,
+    "amp": 1.009,
+    "A1": 1.434,
+    "A2": 1.434,
+    "A3": 0.6363,
+    "A3c": 0.725
+   }
+  }
+ }
+}

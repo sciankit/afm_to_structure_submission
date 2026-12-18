@@ -1,0 +1,256 @@
+{
+ "checks": {
+  "at_least_5_heights": true,
+  "single_height": true,
+  "height_steps_positive": true,
+  "centres_consistent": true,
+  "square_pixels": true,
+  "registered_residual_le_1px": true,
+  "footprint_found": true,
+  "footprint_inside_window": true
+ },
+ "passed": true,
+ "used": [
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M5/scans/768/Cu111-Ar5x-768-Xp-McBSP-Freq.nc",
+   "scan": 768,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    23,
+    174,
+    89,
+    210
+   ],
+   "centre": [
+    98.5,
+    149.5
+   ],
+   "crop_shape": [
+    210,
+    180
+   ],
+   "z": 19.4,
+   "z_frac": 0.9904761904761905
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M5/scans/767/Cu111-Ar5x-767-Xp-McBSP-Freq.nc",
+   "scan": 767,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    21,
+    177,
+    88,
+    214
+   ],
+   "centre": [
+    99.0,
+    151.0
+   ],
+   "crop_shape": [
+    215,
+    185
+   ],
+   "z": 19.2,
+   "z_frac": 0.9906976744186047
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M5/scans/766/Cu111-Ar5x-766-Xp-McBSP-Freq.nc",
+   "scan": 766,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    18,
+    181,
+    86,
+    218
+   ],
+   "centre": [
+    99.5,
+    152.0
+   ],
+   "crop_shape": [
+    222,
+    191
+   ],
+   "z": 19.0,
+   "z_frac": 0.963963963963964
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M5/scans/765/Cu111-Ar5x-765-Xp-McBSP-Freq.nc",
+   "scan": 765,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    37,
+    156,
+    102,
+    210
+   ],
+   "centre": [
+    96.5,
+    156.0
+   ],
+   "crop_shape": [
+    178,
+    167
+   ],
+   "z": 18.7,
+   "z_frac": 1.0
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M5/scans/764/Cu111-Ar5x-764-Xp-McBSP-Freq.nc",
+   "scan": 764,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    36,
+    159,
+    102,
+    213
+   ],
+   "centre": [
+    97.5,
+    157.5
+   ],
+   "crop_shape": [
+    182,
+    170
+   ],
+   "z": 18.5,
+   "z_frac": 1.0
+  }
+ ],
+ "skipped": [
+  {
+   "scan": 758,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 760,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 761,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 762,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 763,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 776,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 777,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 778,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 779,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 780,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 781,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 782,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 783,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 784,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 785,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 786,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 787,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 788,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 789,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 790,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 791,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 792,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 793,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 794,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 795,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 796,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  }
+ ]
+}

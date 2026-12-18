@@ -1,0 +1,72 @@
+{
+ "ingest": {
+  "name": "M7",
+  "scans_all": [
+   828,
+   827,
+   826,
+   825,
+   824
+  ],
+  "z_all": [
+   1.2,
+   0.9,
+   0.6,
+   0.3,
+   0.0
+  ],
+  "held_index": 0,
+  "px": 0.13677811550151975,
+  "shape": [
+   167,
+   128
+  ],
+  "checks": {
+   "at_least_5_heights": true,
+   "single_height": true,
+   "height_steps_positive": true,
+   "centres_consistent": true,
+   "square_pixels": true,
+   "registered_residual_le_1px": true,
+   "footprint_found": true,
+   "footprint_inside_window": true
+  },
+  "passed": true
+ },
+ "fusion": {
+  "sources_z": [
+   0.9,
+   0.6,
+   0.3,
+   0.0
+  ],
+  "current_sign": [
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0
+  ],
+  "px_fine": 0.06838905775075987
+ },
+ "F0": {
+  "n_nodes": 31,
+  "n_edges": 33,
+  "rings": [
+   8,
+   7
+  ],
+  "median_bond_A": 1.328
+ },
+ "F1": {
+  "n_nodes": 27,
+  "n_edges": 28,
+  "rings": [],
+  "median_bond_A": 1.337
+ },
+ "F2": {
+  "n_nodes": 29,
+  "n_edges": 29,
+  "rings": [],
+  "median_bond_A": 1.398
+ }
+}

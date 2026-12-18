@@ -1,0 +1,17 @@
+{
+ "TOAT": {
+  "error": "no truth pose yet (experiment 11 has not scored the truth)"
+ },
+ "TOAT-Cl-2Br": {
+  "error": "no truth pose yet (experiment 11 has not scored the truth)"
+ },
+ "H2Pc": {
+  "error": "no truth pose yet (experiment 11 has not scored the truth)"
+ },
+ "T2": {
+  "scored": [],
+  "passing": [],
+  "no_worse_than_F0": true,
+  "status": "INCOMPLETE"
+ }
+}

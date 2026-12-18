@@ -1,0 +1,7 @@
+{
+ "name": "TOAT",
+ "smiles": "O=c1c2cccc3c(=O)c4cccc5c(=O)c6cccc1c6n(c23)c45",
+ "formula": "C21H9NO3",
+ "heavy_atoms": 25,
+ "source": "scripts/exp11_known.py TRUTH, drawn by hand from the organisers' structure image and checked against it with RDKit (17 Dec 2026, experiment 11)"
+}

@@ -1,0 +1,13 @@
+[project]
+name = "afm2struct"
+version = "0.1.0"
+description = "Molecular structures from HR-AFM with an LLM-guided, simulation-checked search"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "rdkit", "ase", "pydantic", "matplotlib", "ppafm[opencl]", "tblite", "mace-torch", "anthropic", "pydantic-ai-slim[anthropic]==2.82.0", "pydantic-graph==2.82.0"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

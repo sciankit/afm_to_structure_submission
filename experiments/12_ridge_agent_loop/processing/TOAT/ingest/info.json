@@ -1,0 +1,82 @@
+{
+ "data": "experiments/12_ridge_agent_loop/input/known/TOAT",
+ "formulas_file": "eval_dataset/raw/zenodo_18891055/Formulas-CnHnNnOn-DBE-Acetone.txt",
+ "bias_V": 0.001,
+ "px_A": 0.10022271714922049,
+ "window_A": [
+  18.0,
+  18.2
+ ],
+ "scans": [
+  186,
+  184,
+  183,
+  182
+ ],
+ "held_out_scan": 187,
+ "z_offsets_A": [
+  0.4,
+  0.2,
+  0.1,
+  0.0
+ ],
+ "held_out_offset_A": 0.5,
+ "gap": 1,
+ "registration_shifts_px": [
+  [
+   3.51,
+   -6.67
+  ],
+  [
+   3.16,
+   -6.59
+  ],
+  [
+   0.65,
+   -0.52
+  ],
+  [
+   1.18,
+   -0.47
+  ],
+  [
+   0.0,
+   0.0
+  ]
+ ],
+ "residual_px": [
+  0.010245836962829524,
+  0.01997674634216449,
+  0.009088145136027723
+ ],
+ "footprint": {
+  "length_A": 9.7,
+  "width_A": 9.7,
+  "area_A2": 70
+ },
+ "n_formulas": 16537,
+ "window_source": "exp12 P1 (exp11 blob() + 4 \u00c5 margin)",
+ "centres": [
+  [
+   224.5,
+   213.0
+  ],
+  [
+   224.5,
+   214.5
+  ],
+  [
+   219.0,
+   214.0
+  ],
+  [
+   219.0,
+   215.5
+  ],
+  [
+   219.5,
+   216.5
+  ]
+ ],
+ "authors_crop_rule": false
+}

@@ -1,0 +1,107 @@
+{
+ "ingest": {
+  "name": "H2Pc",
+  "scans_all": [
+   124,
+   123,
+   122,
+   121,
+   120,
+   119,
+   118,
+   117,
+   116,
+   115
+  ],
+  "z_all": [
+   0.9,
+   0.8,
+   0.7,
+   0.6,
+   0.5,
+   0.4,
+   0.3,
+   0.2,
+   0.1,
+   0.0
+  ],
+  "held_index": 5,
+  "px": 0.10037174721189591,
+  "shape": [
+   236,
+   239
+  ],
+  "checks": {
+   "at_least_5_heights": true,
+   "single_height": true,
+   "height_steps_positive": true,
+   "centres_consistent": true,
+   "square_pixels": true,
+   "registered_residual_le_1px": true,
+   "footprint_found": true,
+   "footprint_inside_window": true
+  },
+  "passed": true
+ },
+ "fusion": {
+  "sources_z": [
+   0.9,
+   0.8,
+   0.7,
+   0.6,
+   0.5,
+   0.3,
+   0.2,
+   0.1,
+   0.0
+  ],
+  "current_sign": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0
+  ],
+  "px_fine": 0.05018587360594796
+ },
+ "F0": {
+  "n_nodes": 40,
+  "n_edges": 41,
+  "rings": [
+   6
+  ],
+  "median_bond_A": 1.24
+ },
+ "F1": {
+  "n_nodes": 62,
+  "n_edges": 71,
+  "rings": [
+   8,
+   8,
+   7,
+   7,
+   8,
+   7,
+   7
+  ],
+  "median_bond_A": 1.27
+ },
+ "F2": {
+  "n_nodes": 61,
+  "n_edges": 70,
+  "rings": [
+   6,
+   8,
+   7,
+   7,
+   8,
+   6,
+   8
+  ],
+  "median_bond_A": 1.281
+ }
+}

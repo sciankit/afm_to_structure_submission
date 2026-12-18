@@ -1,0 +1,36 @@
+{
+ "name": "M3",
+ "scans_all": [
+  700,
+  699,
+  698,
+  697,
+  696,
+  695
+ ],
+ "z_all": [
+  1.0,
+  0.8,
+  0.6,
+  0.4,
+  0.2,
+  0.0
+ ],
+ "held_index": 1,
+ "px": 0.13677811550151975,
+ "shape": [
+  221,
+  222
+ ],
+ "checks": {
+  "at_least_5_heights": true,
+  "single_height": true,
+  "height_steps_positive": true,
+  "centres_consistent": true,
+  "square_pixels": true,
+  "registered_residual_le_1px": true,
+  "footprint_found": true,
+  "footprint_inside_window": true
+ },
+ "passed": true
+}

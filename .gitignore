@@ -1,0 +1,35 @@
+# secrets
+.env
+*.key
+# Python and OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# raw data (download it yourself, see README) and third-party code and weights
+eval_dataset/
+/external
+*.pt
+*.pth
+*.model
+*.ckpt
+# experiment 12 inputs: links to the raw files and the organisers' images stay local; only metadata is tracked
+experiments/12_*/input/**
+!experiments/12_*/input/**/
+!experiments/12_*/input/README.md
+!experiments/12_*/input/manifest.json
+!experiments/12_*/input/**/info.json
+!experiments/12_*/input/**/truth.smi
+!experiments/12_*/input/**/truth.json
+experiments/12_*/input/**/paper_sealed/
+experiments/**/paper_gt/
+# arrays built from the measurements and simulation caches (regenerable)
+experiments/12_*/processing/**/*.npz
+experiments/12_*/processing/**/*.npy
+experiments/12_*/processing/**/forward*/
+*.lock
+# check images that show the organisers' structure drawings or paper figures
+experiments/12_*/processing/**/asd.png
+experiments/12_*/processing/first_guess.png
+experiments/12_*/runs/**/best_vs_paper.png
+evals/results/

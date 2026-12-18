@@ -1,0 +1,1699 @@
+{
+ "molecule": "M1",
+ "cost_usd": 1.9372,
+ "population": {
+  "g0c1": {
+   "id": "g0c1",
+   "gen": 0,
+   "smiles": "c1ccc2c(c1)ccc1c2ccc2c3ccccc3ccc21",
+   "formula": "C22H14",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.52873,
+   "V4": 0.52541,
+   "held_out": 0.4553,
+   "iou": 0.7592,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Picene: a zigzag chain of five rings following the diagonal ridge band. The left ring matches the dark-centred left lobe, the terminal ring matches the right oval loop, and a bay region sits at the lower-middle notch.",
+   "seconds": 45.2,
+   "comparison": {
+    "summary": "The compact five-ring zigzag C22H14 (picene-type) covers only the central A2\u2013B2\u2013C2 band. The measured molecule is much larger, about 2.5\u00d7 the ridge length, and bent around the dark B3 hollow. It has extra rings in the lower-left (A3) and lower-right (C3) and a bright protrusion at A1, so the fit is poor (ridge recall 0.19).",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "Bright parallel ring ridges continue diagonally from C2 down into C3. C3 has 8.5 \u00c5 of measured ridge, all of it missing from the simulation, and closest-plane ncc is -0.21. The difference map is strongly red along this lower-right arm.",
+      "change": "Extend the right end of the ring system with one or two angularly fused benzene rings running down-right into C3, so the right arm bends downward instead of ending at C2.",
+      "confidence": 0.75
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "A lower-left lobe with ring-like ridges appears in A3 (5.3 \u00c5, all missing; ncc -0.46). The difference map shows a red band along the A3/B3 top edge.",
+      "change": "Fuse an additional six-membered ring on the lower side of the left terminal ring so the left end also bends downward. Together with the C3 arm, this gives a U/bay shape around B3.",
+      "confidence": 0.65
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "An isolated, very bright, compact feature sits at the top-left (A1). Its brightness suggests it protrudes above the plane. A1 has 5.1 \u00c5 of 6.4 \u00c5 measured ridge missing, and the difference map shows a strong red blob there.",
+      "change": "Add a small substituent (e.g., methyl or another short group) on the upper-left position of the left terminal ring, pointing into A1.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The measured image is curved, with arms wrapping around a dark hollow at B3. The candidate is a straight-ish zigzag band. B2 is blue in the difference map (simulation too bright at the centre), with 15.5 \u00c5 missing and 7.6 \u00c5 extra.",
+      "change": "Rearrange the annulation into a bent, phenanthrene-like bay/helical topology centred over B3. Avoid a linear zigzag strip.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B1",
+      "kind": "position",
+      "evidence": "The candidate places ring edges up in B1 (4.4 \u00c5 extra ridge), where the measured contrast is weak. Measured bright ridges sit lower in the A2\u2013B2 band.",
+      "change": "Shift or rotate the core so the upper ring row lies in row 2 rather than protruding into B1.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "size",
+      "evidence": "The overall footprint is too small: simulated ridge length is 34 \u00c5 against 86 \u00c5 measured, and footprint overlap is 0.76. Elongated stripes in C2 (13.2 of 14.8 \u00c5 missing) indicate more fused rings than C22H14 provides.",
+      "change": "Move to a larger PAH, roughly seven to eight rings (around C30+), that covers A3, C2 and C3 as well as the central band.",
+      "confidence": 0.5
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.192,
+    "ridge_precision": 0.455,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 34.3
+   }
+  },
+  "g0c2": {
+   "id": "g0c2",
+   "gen": 0,
+   "smiles": "c1ccc2c(c1)ccc1cc3c(ccc4ccccc43)cc12",
+   "formula": "C22H14",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.56399,
+   "V4": 0.55902,
+   "held_out": 0.4998,
+   "iou": 0.7537,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Dibenz[a,h]anthracene: a central anthracene unit spans the middle ridges, with angular benzo rings at both ends giving the kink. The left and right terminal rings map onto the end lobes.",
+   "seconds": 43.6,
+   "comparison": {
+    "summary": "The compact five-ring C22H14 candidate covers only the central band (A2\u2013C2) of a much larger, bent molecule. The measured image extends into A1, A3 and C3 with a concave dark bay at B3, so ridge recall is only 0.24 and several regions have negative correlation.",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "Measured shows a right-hand arm of diagonal bright bond stripes running from C2 down into C3 (8.5 \u00c5 of ridge in C3, all missing). There is strong red in the difference map at C3, and C3 ncc is -0.22. The simulation ends at C2.",
+      "change": "Extend the right end with about 2 more fused six-membered rings angled down-right into C3, so that arm bends downward.",
+      "confidence": 0.75
+     },
+     {
+      "region": "B3",
+      "kind": "ring shape",
+      "evidence": "Measured outline is a bent, boomerang-like molecule: a dark concave bay sits at B3 between the left (A2/A3) and right (C2/C3) arms. The candidate is a nearly straight, elongated ribbon centred in row 2.",
+      "change": "Replace the linear/zigzag pentacyclic core with a curved (helicene- or bay-region-rich) fused framework whose two ends both bend toward row 3 around B3.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "Measured ridges and bright lobes continue into A3 (5.3 \u00c5 of ridge, all missing). There is red in the difference map at lower left, and A3 ncc is -0.72. The simulation has no density there.",
+      "change": "Add a ring fused on the lower-left side of the left terminal ring so the left arm extends down into A3.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "A bright, larger round protrusion sits at the upper-left tip in A1, with strong red in the difference map. Missing ridge is 6.2 of 6.4 \u00c5. Its brightness suggests a protruding substituent rather than a flat ring.",
+      "change": "Attach a substituent (e.g. a methyl or other small non-planar group) or one extra ring at the upper-left end of the left terminal ring.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B2",
+      "kind": "position",
+      "evidence": "The difference map is strongly blue at B2, meaning the simulation is brighter there than measured. Candidate atoms are packed in the upper-middle of the image, while measured density spreads lower and wider; the candidate's dense central rings do not line up with the measured ring pattern.",
+      "change": "After enlarging the core, re-centre it so the middle ring lies lower in B2 above the B3 bay. Avoid stacking three rings of the central acene through B2.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "size",
+      "evidence": "Overall the candidate is too small: simulated ridge length is 34.7 \u00c5 versus 85.9 \u00c5 measured, and footprint overlap is 0.75. In C2, 13.0 of 14.8 \u00c5 of measured ridge is unmatched.",
+      "change": "Use a larger polycyclic aromatic of about 7\u20139 rings (roughly C30\u2013C36), keeping a bent topology, rather than C22H14.",
+      "confidence": 0.65
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.244,
+    "ridge_precision": 0.541,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 34.7
+   }
+  },
+  "g0c3": {
+   "id": "g0c3",
+   "gen": 0,
+   "smiles": "c1ccc2c(c1)ccc1oc3ccc4ccccc4c3c12",
+   "formula": "C20H12O",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.51931,
+   "V4": 0.53023,
+   "held_out": 0.3335,
+   "iou": 0.6164,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Dinaphthofuran: two naphthalene wings flank a central furan ring. The O-containing five-membered ring sits at the lower-middle notch, and the naphthalenes follow the left lobe and the right oval loop.",
+   "seconds": 80.5,
+   "comparison": {
+    "summary": "Poor fit: the compact five-ring C20H12O candidate covers only the centre (B1\u2013B2\u2013C2) of a much larger, elongated molecule that extends from A1 to C3. Ridge recall is 0.26 and footprint overlap 0.62, and large measured regions on both ends have no candidate atoms.",
+    "mismatches": [
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "A1/A2/A3 contain a large bright fused-ring lobe with 17 \u00c5 of measured ridge in A2 (15 \u00c5 missing) and 5\u20136 \u00c5 in A1 and A3, all unmatched. No candidate atoms lie left of the B column, and the difference map is strongly red in A2.",
+      "change": "Extend the left end of the aromatic core by roughly two more fused six-membered rings, for example turning the terminal naphthalene unit into a phenanthrene or chrysene-like unit reaching into A1\u2013A3.",
+      "confidence": 0.8
+     },
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "Parallel bright bars descend diagonally from C2 into C3, like a ladder of fused rings, with 7.4 \u00c5 of 8.5 \u00c5 ridge missing in C3. The difference map has a strong red streak along C2\u2013C3, but the candidate atoms stop at the top of C2.",
+      "change": "Add one or two rings fused in a row toward the lower right, continuing the diagonal C2\u2192C3 direction.",
+      "confidence": 0.75
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The measured centre shows a series of parallel, diagonally oriented bond bars, as in a stretched angular or linear ring row. The candidate's compact furan-fused cluster gives extra simulated ridges (6.8 \u00c5) and blue (simulated too bright) patches in B2/C2.",
+      "change": "Replace the compact dinaphthofuran core with a more elongated, zigzag ring row oriented from upper left to lower right. Reconsider whether the five-membered furan belongs at this position.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "An isolated, very bright small protrusion sits at the top-left tip (A1) and stays bright at every height, consistent with a protruding substituent. No candidate atom is near it, and closest-plane NCC is 0.13.",
+      "change": "Add a substituent such as a methyl or other small group at the upper-left terminal ring of the extended core.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B1",
+      "kind": "heteroatom",
+      "evidence": "The candidate O sits at the upper edge of the core in B1, where the measured image shows no distinct feature. The ridge mismatch there is about 3 \u00c5 each way.",
+      "change": "Move the furan O, or remove it, so that the heteroatom ends up in a bay/edge position matching the measured contrast. Consider an all-carbon or different-ring-size analogue.",
+      "confidence": 0.3
+     },
+     {
+      "region": "A3",
+      "kind": "size",
+      "evidence": "Overall the measured molecule spans about twice the candidate length (86 \u00c5 vs 38 \u00c5 total ridge). A3 shows ridges with a negative closest-plane NCC (\u22120.47), indicating the candidate's footprint ends well short of the lower-left edge.",
+      "change": "Test larger candidates of roughly C28\u2013C32 with about 7\u20138 fused rings in a bent, elongated arrangement.",
+      "confidence": 0.6
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.264,
+    "ridge_precision": 0.566,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 37.8
+   }
+  },
+  "g0c4": {
+   "id": "g0c4",
+   "gen": 0,
+   "smiles": "c1ccc2c(c1)ccc1[nH]c3ccc4ccccc4c3c12",
+   "formula": "C20H13N",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.52314,
+   "V4": 0.53569,
+   "held_out": 0.3566,
+   "iou": 0.6255,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Dibenzo[c,g]carbazole: the pyrrole N-H ring sits in the middle at the notch edge, and the bent naphthalene arms reproduce the kinked diagonal outline and both end lobes.",
+   "seconds": 85.6,
+   "comparison": {
+    "summary": "The candidate fits poorly. The compact dibenzocarbazole covers only the centre (B1\u2013B3) of a much larger, elongated molecule, so measured ridges in A1, A2/A3 and C2/C3 go unexplained (ridge recall 0.27, footprint overlap 0.63).",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "The measured image shows a long arm of four parallel bright, tilted bars running from C2 down to C3. Nothing is simulated there: 8.1 of 8.5 \u00c5 of ridge is missing, with a strong red residual.",
+      "change": "Extend the aromatic system toward the lower right by fusing one or two more benzo rings (a linear or angular extension) onto the ring now ending near the B2/C2 border.",
+      "confidence": 0.75
+     },
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "A ring outline with a dark centre sits at the A2/A3 boundary, and bright bonds fill A2. Of 17.3 \u00c5 of measured ridge in A2, 10.8 \u00c5 is missing; A3 has 5.3 \u00c5 measured, all missing, and NCC \u22120.59. There is a strong red residual in A2.",
+      "change": "Fuse an additional six-membered ring on the left side of the core so the molecule reaches into A2/A3.",
+      "confidence": 0.7
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "A small, isolated bright knob in A1 at the upper-left end has no simulated counterpart: 6.4 \u00c5 of ridge missing, NCC 0.13. Its brightness and roundness suggest a protruding substituent.",
+      "change": "Add a small substituent, such as a methyl, or a terminal ring at the upper-left end of the new left-hand ring.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B2",
+      "kind": "size",
+      "evidence": "The measured molecule spans about 3 grid columns diagonally and has 85.9 \u00c5 of ridge, against 36.7 \u00c5 simulated. The candidate is a compact C20 unit centred in B2.",
+      "change": "Choose a larger polycyclic aromatic with roughly 7\u20138 rings, arranged as an elongated diagonal from upper-left to lower-right, rather than the compact five-ring curl.",
+      "confidence": 0.7
+     },
+     {
+      "region": "B2",
+      "kind": "heteroatom",
+      "evidence": "Strong blue residuals in B2 and at the B2/C3 corner show the simulation is brighter than the measurement around the pyrrole NH and inner bay. The measured centre is dimmer and shows no distinct five-ring feature.",
+      "change": "Reconsider the five-membered NH ring at the centre: try moving the pyrrole/heteroatom toward the periphery, or use an all-six-ring core in the middle.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "ring shape",
+      "evidence": "Measured ridges in C2 form a stepped zigzag of parallel bonds (10.1 \u00c5 missing, 4.6 \u00c5 extra). The candidate's right-hand naphthalene curls upward toward C1 instead.",
+      "change": "Re-orient the right-hand ring unit so its fused rings continue downward and rightward in a zigzag (phenanthrene-like) progression toward C3.",
+      "confidence": 0.45
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.273,
+    "ridge_precision": 0.605,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 36.7
+   }
+  },
+  "g0c5": {
+   "id": "g0c5",
+   "gen": 0,
+   "smiles": "O=C1c2ccc3ccccc3c2-c2ccc3ccccc3c21",
+   "formula": "C21H12O",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.52732,
+   "V4": 0.51691,
+   "held_out": 0.341,
+   "iou": 0.7446,
+   "operator": "seed",
+   "parents": [],
+   "reason": "Dibenzofluorenone: a five-membered ring with C=O on the edge sits in the middle, which could explain the bright edge feature. The naphthalene units cover the left and right lobes, including the strong right oval ridge.",
+   "seconds": 41.3,
+   "comparison": {
+    "summary": "The compact C21H12O dinaphthofluorenone covers only the central part of the measured molecule (recall 0.25, footprint overlap 0.74). The measured molecule is larger and runs as a bent ribbon from A1 to C3, with extra bright lobes at A1, A3 and C3 that the candidate does not reproduce.",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "The measured image shows two or three bright, elongated ring ridges running down-right into C3 (8.5 \u00c5 of ridge, all missing; ncc 0.03; strong red residual in C2\u2013C3). The simulated molecule ends in lower C2.",
+      "change": "Extend the right-hand naphthalene by annulating one or two more six-membered rings toward C3, for example making it a phenanthrene or chrysene-like arm that bends downward.",
+      "confidence": 0.7
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "There is a measured bright lobe and 5.3 \u00c5 of ridge in A3 with no simulated counterpart (ncc -0.43). The red residual wraps around from A2 into A3.",
+      "change": "Fuse an additional six-membered ring onto the lower edge of the left naphthalene so the left end extends down into A3.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "A small, very bright protrusion sits at the top-left of A1 (6.0 of 6.4 \u00c5 of ridge missing; ncc 0.30; red residual). Its brightness suggests a raised or substituent group rather than a flat ring.",
+      "change": "Add a substituent (for example methyl or another small group), or a terminal ring, at the upper-left end of the left naphthalene, pointing into A1.",
+      "confidence": 0.5
+     },
+     {
+      "region": "A2",
+      "kind": "size",
+      "evidence": "Measured ridges in A2 total 17.3 \u00c5, of which 15.3 \u00c5 are missing. The measured left half is broader and denser than the candidate's single naphthalene.",
+      "change": "Enlarge the left aromatic unit, for example to a phenanthrene or a benzo-annulated system, so it fills A2 and connects to A1 and A3.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B1",
+      "kind": "heteroatom",
+      "evidence": "The candidate places a carbonyl O at the top of B1, but the measured B1 is dark there. The region has 3.6 \u00c5 of extra simulated ridge, and the B2 centre is blue (simulated brighter).",
+      "change": "Reconsider the C=O on the five-membered ring. Try a CH2 (fluorene-type) bridge or a six-membered ring in place of the fluorenone ketone, or move the O to the molecular periphery.",
+      "confidence": 0.35
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The measured molecule is a diagonal, bent ribbon running from top-left to bottom-right, with a dark notch in B3. The candidate is a compact, roughly horizontal block with a 5-ring bay, and 13.1 \u00c5 of measured ridge in B2 is missing.",
+      "change": "Use a longer, kinked cata-condensed backbone (about 6\u20137 rings) that runs diagonally, rather than the compact 5-ring fluorenone core.",
+      "confidence": 0.45
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.252,
+    "ridge_precision": 0.512,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 42.5
+   }
+  },
+  "g1c1": {
+   "id": "g1c1",
+   "gen": 1,
+   "smiles": "COc1ccc2c(ccc3cc4c(ccc5c6ccccc6ccc45)cc32)c1",
+   "formula": "C27H18O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.63235,
+   "V4": 0.62965,
+   "held_out": 0.4356,
+   "iou": 0.7128,
+   "operator": "edit",
+   "parents": [
+    "g0c2"
+   ],
+   "reason": "Extends the right arm of g0c2 with an angular benzo ring toward C3 (6 rings). Adds a methoxy at the far terminal ring as the bright A1 protrusion. Formula C27H18O is on the list.",
+   "seconds": 0.0,
+   "comparison": {
+    "summary": "The six-ring methoxy chain roughly covers the central band (B2/C2), but the measured molecule is larger. It has extra lobes at the upper-left (A1) and lower-left (A3), and a longer extension into C3. Overall ridge recall is only 0.35 and footprint overlap 0.71, so the candidate looks too small and probably wrongly shaped at both ends.",
+    "mismatches": [
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "A bright lobe appears below the left terminal ring. All 5.3 \u00c5 of measured ridge there is unmatched, closest-plane NCC is -0.46, and the difference map shows a strong red patch. The candidate has no atoms in A3.",
+      "change": "Fuse an additional six-membered ring onto the lower-left edge of the left terminal ring, making the left end angular or branched instead of a single terminal ring.",
+      "confidence": 0.7
+     },
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "The measured image continues down-right into C3 as elongated bright bands, with 8.1 of 8.5 \u00c5 of ridge missing. The candidate ends there with only a methoxy group, which simulates as a compact bright blob instead.",
+      "change": "Replace the terminal OCH3 with one or two more fused aromatic rings extending the chain toward the lower-right corner of C3.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "An isolated bright protrusion sits at the upper-left, shown in red in the difference map. 3.5 of 6.4 \u00c5 of ridge is missing there, and no candidate atom reaches it.",
+      "change": "Add a substituent on the upper-left ring pointing up-left, such as a methyl or a small protruding group. If the A1 lobe is ring-sized, add a fused ring there instead.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The measured core shows diagonal bond stripes running down-right, with 13.1 \u00c5 of ridge missing and 10.1 \u00c5 extra in B2. The candidate's rings form a fairly straight horizontal chain whose bond pattern does not overlay these stripes.",
+      "change": "Re-arrange the central rings into a stair-step (more kinked or zigzag) annulation descending toward C3, so the ring axis follows the measured diagonal.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C2",
+      "kind": "position",
+      "evidence": "10.2 \u00c5 of measured ridge is missing and 7.6 \u00c5 is extra. The difference map alternates red and blue across C2, which suggests the right-hand rings are offset from the measured ring centres.",
+      "change": "Shift or reorient the rightmost rings, for example by changing the fusion position (linear vs angular) of the ring adjacent to the methoxy-bearing ring.",
+      "confidence": 0.45
+     },
+     {
+      "region": "A2",
+      "kind": "size",
+      "evidence": "A2 has 17.3 \u00c5 of measured ridge but 10.6 \u00c5 of it is missing. The bright measured area there is broader than the candidate's two left rings.",
+      "change": "Enlarge the left part of the molecule, consistent with the added A3 ring and A1 substituent, so the left end spans the full A1\u2013A3 height.",
+      "confidence": 0.4
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.346,
+    "ridge_precision": 0.55,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 57.0
+   }
+  },
+  "g1c2": {
+   "id": "g1c2",
+   "gen": 1,
+   "smiles": "c1ccc2c(c1)ccc1c2ccc2oc3ccc4ccccc4c3c21",
+   "formula": "C24H14O",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.59268,
+   "V4": 0.60708,
+   "held_out": 0.4524,
+   "iou": 0.7225,
+   "operator": "crossover",
+   "parents": [
+    "g0c3",
+    "g0c1"
+   ],
+   "reason": "Keeps the bent dinaphthofuran bay of g0c3 and attaches the zigzag phenanthrene-type extension of g0c1 on one side. The longer arm reaches C2\u2013C3. Formula C24H14O is on the list.",
+   "seconds": 0.0,
+   "comparison": {
+    "summary": "The candidate (a compact C24H14O dinaphthofuran-like core) covers only the centre of the measured molecule. It misses the bright elongated lobes at the lower right (C2/C3) and the upper-left protrusion and lower-left extension (A1/A2/A3), and the measured footprint is clearly larger. Ridge recall is low (0.26), so the real molecule probably has one or two more rings or substituents at both ends.",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "A strong red residual sits at C3, where the measured image shows a bright elongated lobe extending down-right. Simulated ridge there is almost zero: 8.1 of 8.5 \u00c5 missing, ncc 0.21.",
+      "change": "Extend the right-hand naphthalene by annulating another benzene ring (or adding a bulky or tilted substituent) toward the lower-right, so the core reaches into C3.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "The measured lobe at the lower left has no simulated counterpart (5.3 of 5.3 \u00c5 missing, ncc -0.49). The red residual extends from A2 into A3.",
+      "change": "Add a fused ring or substituent on the left-hand terminal ring, pointing down-left toward A3.",
+      "confidence": 0.5
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "A bright, compact, protruding blob at the upper left is unreproduced (4.4 of 6.4 \u00c5 missing, red residual). Its brightness suggests a tilted or protruding group rather than a flat ring.",
+      "change": "Attach a methyl or other small side group (or a ring) at the upper-left terminal position of the left-hand naphthalene.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C2",
+      "kind": "ring shape",
+      "evidence": "The measured image shows parallel slanted bright bars (a zigzag or phenanthrene-like stacking) running toward the lower right. The candidate's ring arrangement there is shorter and oriented differently, with 9.6 \u00c5 missing.",
+      "change": "Rearrange the right-hand rings into an angular, kinked annulation that runs diagonally down-right instead of a compact cluster.",
+      "confidence": 0.4
+     },
+     {
+      "region": "B2",
+      "kind": "heteroatom",
+      "evidence": "Blue residuals in B1/B2 mean the simulation is brighter than the measurement around the furan oxygen and the bay region. There are 10.3 \u00c5 of extra ridges in B2 and 5.6 \u00c5 in B1.",
+      "change": "Reconsider the furan placement: move the O to a different ring position, or replace the five-membered ring with a six-membered carbocycle so the central region is less bright.",
+      "confidence": 0.35
+     },
+     {
+      "region": "B3",
+      "kind": "position",
+      "evidence": "The measured image has a distinct dark pocket at B3 below the core, and the measured molecule bends around it. The candidate's lower edge does not follow this concave shape (3.5 \u00c5 missing).",
+      "change": "Reorient or reshape the core so the left and right ring arms flank an open bay above B3, for example as a U- or crescent-shaped annulation.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.257,
+    "ridge_precision": 0.483,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 45.5
+   }
+  },
+  "g1c3": {
+   "id": "g1c3",
+   "gen": 1,
+   "smiles": "Cc1ccc2c(ccc3[nH]c4ccc5c6ccccc6ccc5c4c32)c1",
+   "formula": "C25H17N",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.59025,
+   "V4": 0.59779,
+   "held_out": 0.4149,
+   "iou": 0.6868,
+   "operator": "mutation",
+   "parents": [
+    "g0c4"
+   ],
+   "reason": "Untried combination: a 6-ring aza-helical carbazole framework, extended with angular benzo toward C3, plus a methyl substituent for the bright A1 knob. Formula C25H17N is on the list.",
+   "seconds": 0.0,
+   "comparison": {
+    "summary": "Poor fit: the measured molecule is a much larger, bent band of fused rings running from A1 to C3, while the candidate covers only the A2/B2/B3 core. Ridge recall is 0.23, and the measured ridge length is about 86 \u00c5 against 39 \u00c5 simulated.",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "Bright, elongated ring ridges extend into C2\u2013C3 (8.3 of 8.5 \u00c5 missing, NCC 0.16). The difference map shows a strong red loop in C3, and no candidate atoms lie there.",
+      "change": "Extend the aromatic system with one or two additional fused six-membered rings from the right side of the core down toward C3, forming the lower-right arm.",
+      "confidence": 0.8
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "Measured ridges in A3 have no simulated counterpart (5.3 of 5.3 \u00c5 missing, NCC \u22120.43). Red blobs appear at the A2/A3 boundary.",
+      "change": "Add a fused ring on the lower-left side of the left-hand naphthalene/tolyl end so the core extends into A3.",
+      "confidence": 0.7
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "A bright knob protrudes at the top left (A1) and stays bright at all heights. 4.3 \u00c5 of ridge is missing there, the difference map is red, and the candidate has no atoms in A1.",
+      "change": "Place a substituent (e.g., a methyl or a small fused ring) at the upper-left ring position pointing into A1, instead of the methyl currently on the left ring.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B3",
+      "kind": "position",
+      "evidence": "The candidate's lower ring chain and terminal atoms descend into B3, where the measurement shows a dark pocket (a bay/fjord between the left and right arms).",
+      "change": "Re-route the lower-right rings so they head toward C3 rather than straight down into B3, leaving the B3 pocket empty (a bent/helical topology with a bay at B3).",
+      "confidence": 0.55
+     },
+     {
+      "region": "B2",
+      "kind": "heteroatom",
+      "evidence": "B2 has 10.5 \u00c5 of extra simulated ridges and blue (simulated brighter) patches in the difference map around the pyrrole/NH region at the B2/C2 border.",
+      "change": "Move the five-membered NH ring (or the N position) so the central rings match the measured ridge pattern; consider a carbazole N facing the bay rather than the upper edge.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "size",
+      "evidence": "Overall, the measured ridge length is about 86 \u00c5 versus 39 \u00c5 simulated, footprint overlap is 0.69, and 11.4 \u00c5 is missing in C2. The candidate (C25H17N, 6 rings) is too small for the imaged footprint.",
+      "change": "Test larger candidates of roughly 8\u20139 fused rings (e.g., a dibenzo-extended aza-helicene or carbazole) spanning A1\u2192C3 diagonally.",
+      "confidence": 0.65
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.234,
+    "ridge_precision": 0.494,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 39.3
+   }
+  },
+  "g1c4": {
+   "id": "g1c4",
+   "gen": 1,
+   "smiles": "Cc1cccc2ccc3c4cc5ccc6cc(O)ccc6c5cc4ccc3c12",
+   "formula": "C27H18O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.59231,
+   "V4": 0.58613,
+   "held_out": 0.4574,
+   "iou": 0.7106,
+   "operator": "mutation",
+   "parents": [
+    "g1c1"
+   ],
+   "reason": "code fill: 09 neighbour",
+   "seconds": 0.0,
+   "comparison": {
+    "summary": "The candidate's straight six-ring row covers only the upper-middle band (A2\u2013C2). The measured molecule is larger and bent, with clear unmatched features at C3, A3 and A1. Ridge recall is low (0.39), and the difference map shows strong red at C3, A1 and A3 with blue across B2.",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "A bright, elongated ring-like feature extends down-right into C3 at all heights. All 8.5 \u00c5 of ridge there is essentially missing (7.8 \u00c5), the region correlation is -0.09, and the difference map has its strongest red lobe there. The candidate ends at the OH on the C2/C3 border.",
+      "change": "Replace the terminal OH-bearing end with an additional fused benzene ring angled down-right into C3. If oxygen is needed, keep it as a substituent on that new ring.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "Lower-left lobes and 5.3 \u00c5 of measured ridge in A3 have no simulated counterpart (5.3 \u00c5 missing). Region correlation is -0.12 and the difference map shows a red patch. Candidate atoms stop at the A2/A3 border.",
+      "change": "Fuse an extra ring onto the lower edge of the left terminal ring so the left end spans A2\u2013A3, giving a phenanthrene-like angular end.",
+      "confidence": 0.5
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "An isolated bright, rounded protrusion sits at the top-left corner outside every candidate atom and shows a strong red lobe in the difference map. It looks like a protruding substituent rather than a flat ring.",
+      "change": "Move the methyl, or another small protruding group such as CH3/OH, onto the upper-left carbon of the left terminal ring so it points into A1.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The measured rings run as a diagonal band descending from upper-left to lower-right, with slanted bond ridges. The candidate is an almost straight horizontal row. In B2, 12.8 \u00c5 of ridge is missing and 10.7 \u00c5 is extra, with a blue stripe along the candidate's central axis.",
+      "change": "Use a more angular, zigzag fusion pattern so the ring chain steps downward from left to right, instead of the linear/anthracene-like middle section.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "position",
+      "evidence": "The measured C2 bonds are tilted and continue into C3 (7.6 \u00c5 missing, 5.3 \u00c5 extra). The candidate's right-end rings sit too high and too horizontal.",
+      "change": "Shift or rotate the right-hand rings downward so they join the C3 ring along the measured diagonal.",
+      "confidence": 0.35
+     },
+     {
+      "region": "B1",
+      "kind": "other",
+      "evidence": "Top-edge ridges in B1 are mostly unmatched (3.1 of 4.5 \u00c5 missing), and there is a red patch near the B1/B2 boundary. This suggests the upper edge of the core is offset from the candidate's ring bonds.",
+      "change": "Re-evaluate the ring connectivity along the top edge once the angular rearrangement is made; a bay/fjord carbon arrangement there may match better.",
+      "confidence": 0.25
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.392,
+    "ridge_precision": 0.516,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 58.8
+   }
+  },
+  "g2c1": {
+   "id": "g2c1",
+   "gen": 2,
+   "smiles": "Cc1cccc2c1ccc1c3cc4ccc5c6ccc(O)cc6ccc5c4cc3ccc21",
+   "formula": "C31H20O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.61217,
+   "V4": 0.62104,
+   "held_out": 0.5457,
+   "iou": 0.6434,
+   "operator": "edit",
+   "parents": [
+    "g1c1"
+   ],
+   "reason": "Fixes the C3, A1 and A3 mismatches: replaces the methoxy end with a fused angular benzo ring reaching into C3, adds a methyl pointing into A1, and kinks the left end so it spans A2\u2013A3. Stair-step 7-ring chain, C31H20O.",
+   "seconds": 85.7,
+   "comparison": {
+    "summary": "The candidate's near-linear seven-ring chain covers the central A2\u2013B2\u2013C2 band but not the measured branched outline. The image shows an extra lobe hanging into A3 around a dark bay at B3, a bright protrusion at A1, and a longer bright end at C3. Ridge recall (0.37), footprint overlap (0.64) and NCC in A3 (\u22120.51) all indicate a different ring topology.",
+    "mismatches": [
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright ring-like lobe at the lower left (5.3 \u00c5 of ridge, all missing; NCC \u22120.51). The difference map is strongly red there, and the simulation has no atoms in A3.",
+      "change": "Fuse one or two extra six-membered rings onto the left-end ring, pointing down into A3, so the left end becomes a branched or angular benzo-annulated unit rather than a single terminal ring.",
+      "confidence": 0.7
+     },
+     {
+      "region": "B3",
+      "kind": "ring shape",
+      "evidence": "The measured molecule wraps around a dark concave bay at B3, with the A3 lobe on one side and the C3 end on the other. The candidate is a straight, gently zigzagging strip that leaves the whole lower band empty.",
+      "change": "Use a bent, U- or V-shaped ring arrangement in which both the left and right ends turn downward, instead of a linear acene/phenacene-like chain.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "The measured image has an isolated, very bright protrusion at the top left. The difference map shows a strong red spot there, and the candidate has only ring carbons and the OH oxygen at the left edge of A2.",
+      "change": "Place a protruding substituent (e.g. the methyl, or the OH moved) on the upper-left ring pointing into A1, rather than putting the OH at the left edge of A2.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C3",
+      "kind": "size",
+      "evidence": "The measured right end is a long, bright, elongated lobe reaching further down and to the right; the difference map is red along it. The simulated chain ends with a small methyl-capped ring that falls short (5.9 \u00c5 of ridge missing).",
+      "change": "Extend the right end by one more fused ring toward lower-right C3, or replace the methyl with a larger or tilted group at that terminus.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The measured B2\u2013C2 region shows parallel diagonal bright stripes tilted down-right. The simulation shows a row of round hexagons whose centres are too bright (blue spots in the difference map), with 12.3 \u00c5 of ridge missing and 8.9 \u00c5 extra.",
+      "change": "Re-orient the central rings so that their shared bonds run diagonally, as in a more strongly kinked or staggered fusion, rather than a nearly horizontal ring row.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "position",
+      "evidence": "There are 12.0 \u00c5 of extra simulated ridge in C2: the candidate's upper-right ring sits where the measured image is weak, while the measured bonds lie lower, toward C3.",
+      "change": "Shift the right-hand ring cluster down by roughly one ring row, toward C3, consistent with the right arm bending downward.",
+      "confidence": 0.35
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.365,
+    "ridge_precision": 0.469,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 62.3
+   }
+  },
+  "g2c2": {
+   "id": "g2c2",
+   "gen": 2,
+   "smiles": "Cc1cccc2c1ccc1c2ccc2oc3ccc4ccc5ccccc5c4c3c21",
+   "formula": "C29H18O",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.53783,
+   "V4": 0.57997,
+   "held_out": 0.4595,
+   "iou": 0.7031,
+   "operator": "edit",
+   "parents": [
+    "g1c2"
+   ],
+   "reason": "Extends the right naphthalene to a phenanthrene so the rings run diagonally into C2/C3, and adds a methyl on the left terminal ring for the A1 protrusion. C29H18O.",
+   "seconds": 169.3,
+   "comparison": {
+    "summary": "The candidate fits poorly. It is too compact (footprint overlap 0.70, ridge recall 0.29) and covers only the central A2\u2013C2 band. The measured molecule is a longer flat chain running from a knob in A1 to an angled arm in C3. The simulation also splits into two bright lobes, which a twisted fjord/helicene-like core would produce but the continuous flat measured image does not show.",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "The measured image shows a row of parallel bright diagonal ridges extending down-right into C3 (8.5 \u00c5 measured, 7.7 \u00c5 missing, ncc 0.23). The candidate has no atoms there, and the difference map is strongly red in C3.",
+      "change": "Extend the right end of the core with about 2 more annulated rings forming an arm angled down-right into C3, for example by continuing the naphtho end as a phenanthrene-like kinked chain.",
+      "confidence": 0.75
+     },
+     {
+      "region": "B2",
+      "kind": "size",
+      "evidence": "The measured molecule spans almost the full grid diagonally. The candidate atoms occupy only the middle of B1\u2013B3 and A2, giving 35 \u00c5 of simulated ridge against 86 \u00c5 measured and missing 16.8 \u00c5 in B2 alone.",
+      "change": "Use a larger, more elongated PAH (roughly C36\u2013C40 or more, 9\u201310 rings) laid out along the A1\u2013C3 diagonal rather than a compact 7-ring cluster.",
+      "confidence": 0.7
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The simulation shows two separate bright blobs with a dark gap at B2, and an over-bright protrusion at C2 (deep blue in the difference map). This is typical of an out-of-plane twist from the crowded fjord where the naphtho and phenanthro units overlap. The measured bonds are continuous and uniformly flat across B2.",
+      "change": "Rearrange the ring fusion so there is no fjord or [5]-helicene-type overlap, giving a planar cata-condensed topology (zigzag rather than helical turn).",
+      "confidence": 0.6
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "A bright isolated protruding knob sits at the upper-left tip in A1 (5.0 \u00c5 of ridge missing, red in the difference map). No candidate atoms are there.",
+      "change": "Place a methyl group or a terminal ring at the upper-left end of the chain in A1, moving the methyl from its current inner position.",
+      "confidence": 0.5
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "The measured image has ridges in A3 at the lower-left (5.3 \u00c5, all missing; ncc 0.09). The candidate's left end stops in A2.",
+      "change": "Add a ring fused on the lower-left side of the left end so the core extends into A3.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B1",
+      "kind": "heteroatom",
+      "evidence": "The candidate's furan O sits on the top edge in B1. Here the measured image has 4.5 \u00c5 of unmatched ridge, and a red patch appears at the B1/B2 boundary, suggesting carbon ring bonds rather than a recessed furan edge.",
+      "change": "Move the furan O, or replace the five-membered furan ring with a six-membered carbocycle at the top edge, so that B1 carries a full ring of bonds.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.287,
+    "ridge_precision": 0.644,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 35.2
+   }
+  },
+  "g2c3": {
+   "id": "g2c3",
+   "gen": 2,
+   "smiles": "Cc1ccc2c(ccc3[nH]c4ccc5cc6ccccc6cc5c4c32)c1",
+   "formula": "C25H17N",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.53988,
+   "V4": 0.58573,
+   "held_out": 0.4568,
+   "iou": 0.6396,
+   "operator": "crossover",
+   "parents": [
+    "g1c3",
+    "g1c1"
+   ],
+   "reason": "Keeps g1c3's methylated carbazole left/central part with the bay at B3. Grafts on a longer, g1c1-like extended acene arm (anthracene instead of phenanthrene) to reach the C3 lobe. C29H19N.",
+   "seconds": 165.9,
+   "comparison": {
+    "summary": "Poor fit: the candidate is too small and compact. It covers mainly B2, while the measured molecule is an elongated multi-ring band running from A1 to C3, with an extra arm toward A3. Ridge recall is only 0.22 and footprint overlap 0.64.",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "Measured C3 shows bright, elongated ring ridges (8.5 \u00c5 measured, 8.4 \u00c5 missing). The difference map is strongly red there, and the candidate has no atoms in C3.",
+      "change": "Annulate one or two additional six-membered rings onto the C2 end of the core so the aromatic band continues down-right into C3.",
+      "confidence": 0.8
+     },
+     {
+      "region": "A2",
+      "kind": "size",
+      "evidence": "The A1/A2 region holds 23.7 \u00c5 of measured ridge, of which 20.7 \u00c5 is unmatched, including a bright lobe at A1. The candidate's left edge stops at the A2/B2 border.",
+      "change": "Extend the conjugated system by one or two rings toward the upper-left, with a terminal ring or protruding group reaching A1.",
+      "confidence": 0.75
+     },
+     {
+      "region": "B3",
+      "kind": "position",
+      "evidence": "The candidate places a chain of atoms reaching down into B3, but the measured image there is a dark hole with almost no bonded density.",
+      "change": "Remove or relocate the branch pointing into B3, for example by moving the methylated ring or that side of the carbazole unit so it lies along the A1\u2013C3 diagonal band.",
+      "confidence": 0.65
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "Measured rings form an extended, roughly linear-to-zigzag strip of ridges crossing A2\u2013B2\u2013C2. The candidate's curved, compact helical-type fusion produces only two bright blobs, and the difference map shows a blue spot in mid-B2.",
+      "change": "Rearrange the fusion pattern into a longer, more linear or zigzag (phenacene-like) chain of rings, keeping the five-membered ring inside the band rather than at a bend.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "Measured ridges in A3 total 5.3 \u00c5 with no match at all (closest-plane NCC \u22120.41); a lower-left arm is visible in the measurement.",
+      "change": "Add a ring or side group extending from the left part of the core toward the lower-left (A3).",
+      "confidence": 0.5
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "The A1 feature is brighter and rounder than the flat rings, suggesting a protruding substituent. The candidate's methyl is not located there.",
+      "change": "Move the methyl, or place an alkyl substituent, at the upper-left terminus near A1.",
+      "confidence": 0.4
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.216,
+    "ridge_precision": 0.477,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 38.4
+   }
+  },
+  "g2c4": {
+   "id": "g2c4",
+   "gen": 2,
+   "smiles": "Cc1ccc2c(c1)cc1ccc3c4ccc(O)cc4cc4ccc2c1c43",
+   "formula": "C25H16O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.52262,
+   "V4": 0.52697,
+   "held_out": 0.4322,
+   "iou": 0.7012,
+   "operator": "mutation",
+   "parents": [
+    "g1c1"
+   ],
+   "reason": "Tries a pericondensed dibenzo[a,h]pyrene core, which the population has not covered. It is elongated and stepped diagonally, with a methyl at one end (A1) and an OH at the far end (C3). C25H16O.",
+   "seconds": 82.3,
+   "comparison": {
+    "summary": "The candidate is a compact peri-fused hexacycle that covers only the central part of the measured footprint (overlap 0.70, ridge recall 0.25). The measured molecule is longer and bent, with ring lobes in A3 and C2\u2013C3 and a darker, less condensed centre.",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "Measured shows a row of slanted bright bars running from C2 down into C3, consistent with one or two further annulated rings. C3 has 8.1 of 8.5 \u00c5 of ridge missing, and the difference map is strongly red there. The simulation ends in C2 with a round methyl blob.",
+      "change": "Extend the right end by annulating one or two more six-membered rings, catacondensed so they step down-right into C3. Drop or relocate the terminal methyl.",
+      "confidence": 0.7
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "Measured has a bright lobe with ring-like ridges in the lower left. A3 has 5.3 \u00c5 of ridge, all of it missing, and the difference map is red there with NCC -0.59. The candidate has no atoms below row 2 on the left.",
+      "change": "Fuse an additional six-membered ring onto the lower edge of the left-end ring so the molecule extends down into A3.",
+      "confidence": 0.6
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The simulated centre is a bright, compact pyrene-like peri-fused block, and the difference map is strongly blue in B2 (NCC 0.26, 14.3 \u00c5 of extra ridge). Measured shows a darker centre and a dark bay pocket at B3, between left and right lobes that both bend downward.",
+      "change": "Replace the peri-fused core with a more catacondensed, bent (bay- or U-shaped) ring arrangement, leaving an open bay at the B3 edge between the A3 and C3 lobes.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "Measured has a separate bright, protruding knob at the upper-left tip (red in the difference map, 4.2 \u00c5 of ridge missing). The candidate's OH sits on the A2 left edge and simulates weakly.",
+      "change": "Put a protruding substituent (e.g. methyl or OH) at the upper-left tip in A1, or extend the left ring toward A1, rather than placing OH at the mid-left A2 edge.",
+      "confidence": 0.45
+     },
+     {
+      "region": "C2",
+      "kind": "side group",
+      "evidence": "At 0.00 \u00c5 the simulation shows a bright round methyl spot near the B2/C2 boundary. Measured C2 instead shows parallel bond bars of fused rings, with 10.7 \u00c5 of ridge missing.",
+      "change": "Remove the methyl from this position. Let ring bonds fill C2, placing any methyl at the far terminal ring if needed.",
+      "confidence": 0.4
+     },
+     {
+      "region": "B2",
+      "kind": "size",
+      "evidence": "Measured ridge length is 85.9 \u00c5 against 50.1 \u00c5 simulated, and the measured outline is a longer diagonal from A1 to C3. The six-ring C25 candidate is too small.",
+      "change": "Consider a larger aromatic of about 7\u20138 rings (roughly C30\u2013C34) with an elongated, bent backbone.",
+      "confidence": 0.5
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.251,
+    "ridge_precision": 0.46,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 50.1
+   }
+  },
+  "g3c1": {
+   "id": "g3c1",
+   "gen": 3,
+   "smiles": "COc1ccc2c(ccc3cc4ccc5c6ccccc6ccc5c4cc32)c1",
+   "formula": "C27H18O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.65348,
+   "V4": 0.64855,
+   "held_out": 0.4113,
+   "iou": 0.703,
+   "operator": "edit",
+   "parents": [
+    "g1c1"
+   ],
+   "reason": "Keeps the elite's formula (C27H18O, on the list) and its methoxy. The S-shaped dibenz[a,h] fusion becomes a U-shaped dibenz[a,j]-type fusion, so both arms turn the same way: down into A3 and C3 around an open bay at B3. The extra terminal ring lengthens the C3 arm, and the methoxy sits on the far end ring for the A1 knob.",
+   "seconds": 159.0,
+   "comparison": {
+    "summary": "The candidate covers only the central A2\u2013C2 band (footprint overlap 0.70, ridge recall 0.44). The measured molecule also extends into a lower-left lobe (A3), a top-left protrusion (A1) and a longer lower-right arm (C3), so the six-ring chain is too compact and probably the wrong shape.",
+    "mismatches": [
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright lobe with ridges (5.5 \u00c5, all missing) running down from A2 into A3. No candidate atoms lie there, and closest-plane NCC is -0.53. The difference map is strongly red along the lower-left edge.",
+      "change": "Add a ring fused angularly to the lower edge of the left terminal ring so the skeleton branches down into A3. An extra kink, as in a phenanthrene/benzo[c] unit, would also do this.",
+      "confidence": 0.7
+     },
+     {
+      "region": "A1",
+      "kind": "missing ring",
+      "evidence": "A bright, rounded protrusion sits at the top-left of the measured image (A1, 4.1 of 6.4 \u00c5 of ridge missing). There is a red blob in the difference map, and the simulation ends before it.",
+      "change": "Extend the left end upward into A1 with an extra fused ring, or a substituent such as methyl or methoxy attached to the top-left ring.",
+      "confidence": 0.6
+     },
+     {
+      "region": "C3",
+      "kind": "side group",
+      "evidence": "The measured image shows an elongated, bright, ring-sized arm reaching to the lower-right corner of C3 and continuing the diagonal stripes from C2. The candidate has only a small OMe there (O near the C2/C3 border). The difference map is red across C3 and the lower part of C2.",
+      "change": "Replace the methoxy with a fused ring, or extend the arm by one ring toward the lower right. If a methoxy is kept, place it at the very tip of that extended arm.",
+      "confidence": 0.55
+     },
+     {
+      "region": "C2",
+      "kind": "ring shape",
+      "evidence": "In C2 the measured image shows parallel tilted bright bars (a zigzag of rings turning downward), with 7.4 \u00c5 of ridge missing. The simulation instead shows a straight ring row with a dark gap below it. The difference map has red/blue alternation there.",
+      "change": "Make the right part bend down into C3 with angular (zigzag) annelation instead of continuing linearly along row 2.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B1",
+      "kind": "position",
+      "evidence": "All 4.5 \u00c5 of simulated ridge in B1 is extra: the candidate's upper ring edge in B1 sits above the measured ridges. Blue appears in B1/B2 in the difference map.",
+      "change": "Shift or remove the upper ring in B1 and move that ring mass downward/left toward A2\u2013A3, consistent with the missing lower-left lobe.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B2",
+      "kind": "other",
+      "evidence": "B2 has 13.1 \u00c5 of ridge missing and 8.4 \u00c5 extra. Simulated hexagon centres do not line up with the measured bright bonds, and there are blue patches (simulation too bright) in the middle.",
+      "change": "Re-register the central rings after fixing the ends. Likely a different fusion topology, with more angular junctions, is needed rather than this chrysene-like linear core.",
+      "confidence": 0.4
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.442,
+    "ridge_precision": 0.614,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 56.6
+   }
+  },
+  "g3c2": {
+   "id": "g3c2",
+   "gen": 3,
+   "smiles": "COc1ccc2c(ccc3cc4ccc5ccccc5c4cc32)c1",
+   "formula": "C23H16O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.56944,
+   "V4": 0.57264,
+   "held_out": 0.4785,
+   "iou": 0.7014,
+   "operator": "edit",
+   "parents": [
+    "g0c2"
+   ],
+   "reason": "Smaller U-shaped dibenz[a,j]anthracene carrying a methoxy (C23H16O, on the list). This tests whether the 16.2 x 9.2 \u00c5 outline fits a five-ring bent core better. It gives the open B3 bay between the A3 and C3 lobes, with the protruding OMe providing the bright A1 feature.",
+   "seconds": 157.4,
+   "comparison": {
+    "summary": "The candidate's five-ring core only roughly covers the central B2/C2 band (footprint overlap 0.70, ridge recall 0.24). The measured molecule is larger and reaches A1, A3 and C3, where the candidate has no atoms. The candidate's methoxy and upper ring are also placed where the image shows different structure.",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "The measured image has a bright elongated lobe and parallel diagonal bars running into C3. The difference map is strongly red there, ncc is 0.25 and 7.2 of 8.5 \u00c5 of measured ridge is missing. The candidate ring chain stops at the C2/C3 border.",
+      "change": "Extend the lower-right end of the ring chain by one more fused six-membered ring, or a substituent, pointing into C3.",
+      "confidence": 0.65
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "Ridges are measured in A3 (5.3 \u00c5, all missing) and ncc is -0.44. The difference map shows a red band along the lower left. The candidate has no atoms in A3.",
+      "change": "Add a fused ring on the lower-left side of the core so that the left end forms a ring network covering A2\u2013A3.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A2",
+      "kind": "side group",
+      "evidence": "The candidate places only a methoxy (the O atom) at A2. The measured A2 shows 17.3 \u00c5 of branched ridges, 14.8 \u00c5 of them missing, i.e. ring-like bonding rather than a single small group.",
+      "change": "Replace the methoxy with an additional fused aromatic ring (possibly still bearing O) extending to the left.",
+      "confidence": 0.5
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "There is a bright, compact knob at the top-left tip, which is red in the difference map with 5.4 of 6.4 \u00c5 of ridge missing. This looks like a protruding substituent; the candidate has nothing there.",
+      "change": "Add a small substituent (e.g. methyl or methoxy) on the upper-left ring pointing into A1.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B1",
+      "kind": "position",
+      "evidence": "The candidate's upper ring produces 6.6 \u00c5 of extra ridges in B1, while the measured B1 is mostly dark with weak ridges.",
+      "change": "Move the angular ring now at the top of the core down or right, so the core runs diagonally from upper-left to lower-right instead of bulging upward.",
+      "confidence": 0.4
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The difference map is blue (simulation brighter) along the B2\u2013C2 core. Measured C2 shows a series of parallel diagonal bond bars, whereas the candidate's ring arrangement gives mismatched ridges (17.6 \u00c5 missing, 10.1 \u00c5 extra in B2).",
+      "change": "Rearrange the central fusion pattern to a more linear diagonal ring band running from B2 to C3, rather than the current kinked arrangement.",
+      "confidence": 0.35
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.236,
+    "ridge_precision": 0.404,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 43.8
+   }
+  },
+  "g3c3": {
+   "id": "g3c3",
+   "gen": 3,
+   "smiles": "COc1ccc2c(ccc3[nH]c4ccc5c6ccccc6ccc5c4c32)c1",
+   "formula": "C25H17NO",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.62333,
+   "V4": 0.64142,
+   "held_out": 0.3812,
+   "iou": 0.6277,
+   "operator": "crossover",
+   "parents": [
+    "g1c1",
+    "g1c3"
+   ],
+   "reason": "Combines the elite's methoxy terminus with g1c3's bent, carbazole-containing ring skeleton (C25H17NO, on the list). The five-membered pyrrole ring forces an angular bend that may reproduce the dark B3 pocket. OMe replaces the methyl to give a larger, brighter knob at the end.",
+   "seconds": 238.7,
+   "comparison": {
+    "summary": "The candidate covers only the central and right part of the molecule (B2/C2). The measured footprint is clearly larger: ridge recall is 0.37 and simulated ridge length is 50 \u00c5 against 86 \u00c5 measured. Ring structure is missing on the left (A1\u2013A3) and at the lower-right tip (C3).",
+    "mismatches": [
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "The measured image shows a bright ring-like lobe at lower left (5.3 \u00c5 of ridge, all missing). Closest-plane NCC there is -0.57, and the candidate has no atoms in A3.",
+      "change": "Fuse an additional benzo ring on the left side of the core so that it extends down into A3, rather than ending in the methoxyphenyl ring near A2/B2.",
+      "confidence": 0.7
+     },
+     {
+      "region": "A2",
+      "kind": "missing ring",
+      "evidence": "A2 has 17.3 \u00c5 of measured ridges, of which 13.7 \u00c5 are missing. The measured image shows full ring contrast across A2, but the candidate has only a methoxy O and one ring edge there.",
+      "change": "Replace the OMe-substituted terminal ring with a larger fused aromatic unit, for example a naphtho unit, that fills A2.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "A bright, protruding knob sits at the top-left corner (5.1 of 6.4 \u00c5 of ridge missing; red in the difference map). The candidate puts its only substituent (OMe) lower down, in A2.",
+      "change": "Move the methoxy, or another small substituent such as a methyl, to the upper-left ring position so that it points into A1.",
+      "confidence": 0.55
+     },
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "The measured diagonal band of rings continues to the lower-right corner of C3 (6.5 \u00c5 missing). The simulated image ends earlier and puts 4.0 \u00c5 of extra ridge in the wrong place; the difference map is red along the C2/C3 outer edge.",
+      "change": "Extend the right-hand angular arm by one more fused ring toward the lower right, or rotate the terminal benzo ring so that it follows the measured diagonal.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B2",
+      "kind": "position",
+      "evidence": "The difference map shows blue spots in B2 (simulated brighter), and 10.3 \u00c5 of ridge is missing alongside 5.2 \u00c5 extra. The pyrrole and ring junction of the candidate do not line up with the measured bonds.",
+      "change": "Relocate the five-membered NH ring away from the B1/B2 top edge, or shift the core left once the left-hand rings are added so that ring centres match the measured dark spots.",
+      "confidence": 0.4
+     },
+     {
+      "region": "B1",
+      "kind": "other",
+      "evidence": "Measured ridges along the top edge in B1 are almost all missing (4.4 of 4.5 \u00c5), while the candidate adds 2.3 \u00c5 of ridge in other places.",
+      "change": "Adjust the top-edge ring orientation, for example by changing the fusion of the ring bearing the NH, so that the bonds run along the measured upper contour.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.367,
+    "ridge_precision": 0.592,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 49.7
+   }
+  },
+  "g3c4": {
+   "id": "g3c4",
+   "gen": 3,
+   "smiles": "Cc1cccc2c1ccc1cc3ccc4cc(O)ccc4c3cc12",
+   "formula": "C23H16O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.58712,
+   "V4": 0.57414,
+   "held_out": 0.4075,
+   "iou": 0.7107,
+   "operator": "mutation",
+   "parents": [
+    "g1c4"
+   ],
+   "reason": "Not yet covered: a U-shaped dibenz[a,j]anthracene core with a methyl on one terminal ring (A1 knob) and an OH on the opposite terminal ring (C3 end), C23H16O, on the list. It keeps g1c4's methyl/hydroxy substituent pattern but on a bent backbone with a bay rather than a linear one.",
+   "seconds": 80.6,
+   "comparison": {
+    "summary": "The candidate's five-ring chain covers only the central upper band of the measured molecule. The measurement is larger and wider, with additional lobes in A1, A3 and C3 and an elongated ring row running down into C3. Overall fit is moderate (ridge recall 0.30, footprint overlap 0.71).",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "The measured image shows a bright elongated ring or chain extending down-right into C3, with 8.5 \u00c5 of ridge, none of it matched. The difference map is strongly red there. The candidate ends with only the OH oxygen at the C2/C3 border.",
+      "change": "Extend the right end of the core downward into C3 with an extra fused six-membered ring (or rings) in place of the terminal OH, continuing the angled ring row seen from C2 to C3.",
+      "confidence": 0.65
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "A3 has 5.3 \u00c5 of measured ridge with no simulated counterpart, and its NCC is -0.78. A bright lobe and ring outline sit below-left of the candidate's methyl ring, but the simulation has nothing there.",
+      "change": "Add a fused ring on the lower-left of the leftmost ring, extending the core into A3 so the left end becomes a bent, phenalene- or pyrene-like cluster rather than a single terminal ring.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "The measured image has a bright protruding knob at the far upper left in A1, with 4.7 \u00c5 of ridge missing and red in the difference map. The candidate's methyl points from the left ring toward A2 rather than up-left into A1.",
+      "change": "Move the methyl (or another substituent such as OH or CH2) to the upper-left position of the terminal ring so that it projects into A1.",
+      "confidence": 0.5
+     },
+     {
+      "region": "C2",
+      "kind": "ring shape",
+      "evidence": "The measured ridges in C2 form a series of parallel slanted bright bars running down-right, like a tilted ring row. The candidate's right rings are oriented differently, giving 10.2 \u00c5 missing and 5.6 \u00c5 extra ridge.",
+      "change": "Re-annulate the right part as a zigzag/angular chain that turns downward toward C3 rather than staying in the upper band.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B2",
+      "kind": "position",
+      "evidence": "The candidate's central rings sit higher than the measured bright ring row in B2 (15.4 \u00c5 missing, 10.1 \u00c5 extra), and blue in the difference map shows the simulation too bright here. The measured core is lower and spreads toward B3.",
+      "change": "Shift the ring system so the central rings run along the middle of B2, consistent with a bent rather than near-linear arrangement.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C3",
+      "kind": "heteroatom",
+      "evidence": "The OH oxygen sits at the C2/C3 border, but the measured image shows extended carbon framework there rather than a small terminal group.",
+      "change": "Relocate the OH elsewhere, or replace it with ring carbon as part of the C3 extension.",
+      "confidence": 0.35
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.299,
+    "ridge_precision": 0.532,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 46.3
+   }
+  },
+  "g4c1": {
+   "id": "g4c1",
+   "gen": 4,
+   "smiles": "Oc1cccc2c1ccc1ccc3cc4ccc5c6ccccc6ccc5c4cc3c12",
+   "formula": "C30H18O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.58982,
+   "V4": 0.62684,
+   "held_out": 0.4586,
+   "iou": 0.6565,
+   "operator": "edit",
+   "parents": [
+    "g3c1"
+   ],
+   "reason": "Adds an angular benzo ring at the left end so the skeleton branches down into A3. Replaces the mid-chain OMe with a terminal OH on the new outer ring, which can project toward A1. Formula C30H18O is on the list.",
+   "seconds": 160.5,
+   "comparison": {
+    "summary": "Poor fit (score 0.59, ridge recall 0.31). The candidate is too small and too compact: it lacks the upper-left knob and the lower-left lobe, and its right end hooks down into B3/C3 where the measurement shows a diagonal run of bright bars toward the lower right. Measured ridge length (86 \u00c5) far exceeds the simulated ridge length (59 \u00c5), so the real molecule probably has more rings.",
+    "mismatches": [
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "The measurement has a bright lower-left lobe with 5.1 \u00c5 of ridges, none of which the simulation matches (closest-plane NCC \u22120.71). The candidate's footprint stops at the A2/A3 border.",
+      "change": "Fuse an additional six-membered ring onto the lower-left side of the left terminal ring, extending the core into A3.",
+      "confidence": 0.65
+     },
+     {
+      "region": "A1",
+      "kind": "missing ring",
+      "evidence": "A bright compact knob at the upper left is strongly red in the difference map. Of 6.7 \u00c5 of measured ridge here, 6.0 \u00c5 is missing; no candidate atoms lie there.",
+      "change": "Add a ring, or a bright protruding substituent such as a methyl group, on the upper-left corner of the left terminal ring so the molecule reaches into A1.",
+      "confidence": 0.6
+     },
+     {
+      "region": "C3",
+      "kind": "ring shape",
+      "evidence": "The measured right end is a diagonal series of parallel bright bars running down-right to the C2/C3 edge (red in the difference map). The candidate's terminal rings instead curl down into B3/C3, where the difference map is strongly blue (simulated brighter).",
+      "change": "Re-route the right-hand ring sequence so it continues diagonally toward the lower right as a linear or slightly zigzag row of rings, rather than hooking down into B3/C3.",
+      "confidence": 0.55
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The centre is blue in the difference map (simulation too bright). The measurement shows a darker bay above the dark pocket in B3, and 16.1 \u00c5 of measured B2 ridge is missing.",
+      "change": "Rearrange the central fusion so a concave bay opens toward B3 instead of a dense, fully fused centre; for example, shift the annulation so the B2 rings sit higher.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B1",
+      "kind": "position",
+      "evidence": "The candidate has 5.1 \u00c5 of extra ridge in B1, while 3.5 \u00c5 of measured ridge there is missing. The simulated upper edge does not follow the measured upper contour.",
+      "change": "Shift the upper rings of the candidate slightly left and down, or remove the ring protruding into B1, to match the measured upper edge.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C3",
+      "kind": "heteroatom",
+      "evidence": "The OH sits at the bottom of the B3/C3 hook, a region that is blue (simulated brighter) in the difference map. No distinct OH-like feature appears there in the measurement.",
+      "change": "Move the OH (or drop it) once the right-end ring layout is corrected; place any heteroatom at the measured terminal ring.",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.305,
+    "ridge_precision": 0.47,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 58.7
+   }
+  },
+  "g4c2": {
+   "id": "g4c2",
+   "gen": 4,
+   "smiles": "Cc1cccc2c1ccc1c2ccc2[nH]c3ccc4c5ccccc5ccc4c3c21",
+   "formula": "C29H19N",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.60772,
+   "V4": 0.64224,
+   "held_out": 0.4055,
+   "iou": 0.6703,
+   "operator": "edit",
+   "parents": [
+    "g3c3"
+   ],
+   "reason": "Replaces the methoxyphenyl end with a methyl-naphtho unit to fill A2/A3, with the methyl pointing into the A1 knob. Keeps the carbazole core and the angular right arm toward C3. Formula C29H19N is on the list.",
+   "seconds": 131.1,
+   "comparison": {
+    "summary": "The candidate covers only the central part of the measured molecule. The image shows a longer, diagonally stretched ribbon running from a bright knob at A1 to a tail at C3, with an extra lobe at A3. The simulated compact U-shaped heptacycle misses those ends and puts too much density in B1/B2, giving low ridge recall (0.34) and footprint overlap (0.67).",
+    "mismatches": [
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "The measured image has a ring-like lobe with 5.3 \u00c5 of ridges at lower left. No candidate atoms or simulated ridges are there, and closest-plane NCC is -0.08, the worst of all regions.",
+      "change": "Fuse an additional six-membered ring onto the lower-left edge of the leftmost ring, pointing into A3, so the left end becomes a bent (phenanthrene-like) terminus.",
+      "confidence": 0.65
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "A bright, protruding knob sits at the top-left, shown red in the difference map, with 4.9 of 6.4 \u00c5 of ridge missing. No candidate atom lies in A1.",
+      "change": "Place a substituent (e.g. the methyl, or a further ring) on the upper-left ring so that it points into A1, rather than having the methyl buried in A2/B2.",
+      "confidence": 0.55
+     },
+     {
+      "region": "C3",
+      "kind": "ring shape",
+      "evidence": "The measured image shows an elongated tail of parallel bond stripes running diagonally down-right, with 6.2 \u00c5 missing. The simulated end is a rounded blob with misplaced ridges (4.7 \u00c5 extra) and a blue/red dipole in the difference map.",
+      "change": "Reorient the terminal naphthalene unit so that the rings continue linearly or diagonally toward the lower right, instead of folding back down.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B2",
+      "kind": "heteroatom",
+      "evidence": "Strong blue spots in B2 near the pyrrole NH (simulated brighter than measured), and 12.9 \u00c5 of measured ridges are unmatched. The measured B2 shows parallel tilted stripes rather than a five-membered-ring pattern.",
+      "change": "Move the [nH] five-membered ring away from the central bay, or replace it with a six-membered ring, and shift the nitrogen toward the periphery (e.g. the C2 edge).",
+      "confidence": 0.4
+     },
+     {
+      "region": "B1",
+      "kind": "extra ring",
+      "evidence": "The simulation places ring atoms high in B1 (3.5 \u00c5 of extra ridge), but no measured ridge matches there (4.5 \u00c5 measured, all missing). The measured top edge in B1 is darker and recessed.",
+      "change": "Remove or relocate the ring that protrudes upward into B1, moving that ring density toward the A3/C3 ends so the backbone becomes a diagonal ribbon.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "size",
+      "evidence": "Red at the right edge of C2/C3 shows measured brightness extending further right than the simulation, and 6.4 \u00c5 of ridge is missing.",
+      "change": "Extend the molecule by about one ring width along the right side, consistent with a longer overall skeleton (e.g. an eight-ring system).",
+      "confidence": 0.3
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.337,
+    "ridge_precision": 0.509,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 51.8
+   }
+  },
+  "g4c3": {
+   "id": "g4c3",
+   "gen": 4,
+   "smiles": "COc1ccc2c(ccc3c4cc5c(ccc6c(C)cccc65)cc4ccc23)c1",
+   "formula": "C28H20O",
+   "rings": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.6597,
+   "V4": 0.66022,
+   "held_out": 0.4415,
+   "iou": 0.634,
+   "operator": "crossover",
+   "parents": [
+    "g3c1",
+    "g1c4"
+   ],
+   "reason": "Combines the methyl-capped angular left end of g1c4 (A1 knob, kinked left terminus) with the methoxy-terminated right arm of g3c1, giving a bent six-ring chain. Formula C28H20O is on the list.",
+   "seconds": 89.3,
+   "comparison": {
+    "summary": "The candidate's zigzag hexacyclic chain with a terminal methoxy matches the right end well (C3, B1, B3), but the measured molecule extends further on the left. There, a bright protrusion in A1 and ring-like ridges in A2/A3 are not reproduced, giving low recall (0.47) and footprint overlap (0.63).",
+    "mismatches": [
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "Measured ridges in A3 (5.1 \u00c5) have no simulated counterpart; closest-plane NCC is -0.70. The measured image shows bright ring-like contrast below the left end of the chain, where the simulation is empty background.",
+      "change": "Fuse an additional six-membered ring onto the lower-left edge of the terminal (methyl-bearing) ring so the core extends down-left into A3.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A1",
+      "kind": "side group",
+      "evidence": "There is a strong red residual and a bright compact lobe protruding up-left in A1 (4.7 of 6.8 \u00c5 of ridge missing). The candidate's methyl sits at the left edge of A2 instead and gives only a weak simulated spot.",
+      "change": "Move the methyl, or another small protruding substituent such as CH3 or OCH3, to the ring position pointing up-left into A1, at the tip of the left lobe.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A2",
+      "kind": "ring shape",
+      "evidence": "13.1 of 17.4 \u00c5 of measured ridge is missing, with a red residual on the left of A2. The measured left end is a broader cluster of bonds than the single terminal ring of the candidate.",
+      "change": "Make the left terminus a wider angular fused unit (for example benzo-annulated phenanthrene-like) rather than a single naphthalene end, consistent with the added A3 ring.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B2",
+      "kind": "position",
+      "evidence": "16.1 \u00c5 of measured ridge in B2 is missing and 6.7 \u00c5 of simulated ridge is extra. The measured rings appear as diagonal stripes tilted down-right, whereas the simulated rings form a flatter zigzag offset from them; blue/red alternating residuals appear across B2.",
+      "change": "Change the annulation pattern of the central rings so the chain runs more steeply down-right (more linear/catacondensed segment in the middle) to align ring centres with the measured stripes.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "size",
+      "evidence": "There is a red residual at the top of C2, and 4.7 \u00c5 of measured ridge is missing there. The measured bright bonds extend higher, toward C1/C2, than the simulated right-hand rings.",
+      "change": "Shift the ring adjacent to the methoxy-bearing ring upward, or add a CH at that ring's upper edge; check the alternative attachment position of the methoxy ring.",
+      "confidence": 0.3
+     },
+     {
+      "region": "B1",
+      "kind": "extra ring",
+      "evidence": "3.8 \u00c5 of extra simulated ridge in B1, along the upper edge of the chain, has no measured match.",
+      "change": "Shift the upper-edge rings of the zigzag down by one annulation position, consistent with the B2 re-arrangement.",
+      "confidence": 0.25
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.469,
+    "ridge_precision": 0.71,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 59.7
+   }
+  },
+  "g4c4": {
+   "id": "g4c4",
+   "gen": 4,
+   "smiles": "COc1ccc2c3c(ccc2c1)-c1ccc2ccccc2c1C3",
+   "formula": "C22H16O",
+   "rings": [
+    5,
+    6,
+    6,
+    6,
+    6
+   ],
+   "on_list": true,
+   "V0": 0.54644,
+   "V4": 0.56932,
+   "held_out": 0.4234,
+   "iou": 0.7503,
+   "operator": "mutation",
+   "parents": [
+    "g3c2"
+   ],
+   "reason": "Tries an untested motif: a CH2-bridged five-membered ring (dibenzofluorene type) that bends the ring band. The sp3 CH2 would appear as a bright protruding feature and could explain the A1 or edge knob. Methoxy sits at the far terminus. Formula C22H16O is on the list.",
+   "seconds": 90.9,
+   "comparison": {
+    "summary": "The candidate's compact, roughly horizontal pentacyclic core with a methoxy group covers only the central band (footprint overlap 0.75, ridge recall 0.23). The measured molecule is longer and bent: it has extra ring-like features at the upper-left (A1), lower-left (A2/A3) and lower-right (C3) ends, and a dimmer, flatter centre than the simulation.",
+    "mismatches": [
+     {
+      "region": "C3",
+      "kind": "missing ring",
+      "evidence": "The measured image shows a chain of diagonal bright bars running from C2 down into C3, ending in a large lobe at the lower right. C3 has 7.7 of 8.5 \u00c5 of ridge missing, and there is strong red residual in C3. The candidate has only an OMe group there (red O atom near the C2/C3 border).",
+      "change": "Replace the methoxy group with an aromatic ring fused at that end, so the system continues diagonally down-right into C3 as a stepped (zigzag) row of rings.",
+      "confidence": 0.6
+     },
+     {
+      "region": "A1",
+      "kind": "missing ring",
+      "evidence": "A distinct bright protrusion at the upper left (A1) has no candidate atoms. All 6.4 \u00c5 of ridge there is missing, NCC is 0.17, and the residual is strongly red.",
+      "change": "Extend the left end of the core toward A1 with an additional fused ring or a protruding substituent (e.g. a methyl or ring) at the upper-left corner.",
+      "confidence": 0.55
+     },
+     {
+      "region": "A3",
+      "kind": "missing ring",
+      "evidence": "Ring-like ridges at the lower left (A2 bottom / A3) are not covered by the candidate. A3 has 5.3 of 5.3 \u00c5 missing and NCC \u22120.61, and A2 has 13.1 of 17.3 \u00c5 missing.",
+      "change": "Add a ring fused on the lower-left side of the left naphthalene unit, so the molecule extends down into A2/A3.",
+      "confidence": 0.5
+     },
+     {
+      "region": "B2",
+      "kind": "ring shape",
+      "evidence": "The simulated centre is much brighter than the measurement (blue residual blobs across B2; 12 \u00c5 of extra ridge). The candidate's CH2-bridged five-membered ring and the straight horizontal row of rings do not reproduce the measured diagonal stripes.",
+      "change": "Replace the sp3 CH2-bridged five-membered ring with a fully planar fused-ring arrangement. Reorient the rings into an angular/zigzag (bent) sequence rather than a straight horizontal row.",
+      "confidence": 0.45
+     },
+     {
+      "region": "B3",
+      "kind": "ring shape",
+      "evidence": "The measured molecule is boomerang-shaped, wrapping around a dark bay in B3, with its arms reaching A1/A3 and C3. The candidate is a short, nearly linear horizontal strip confined to the A2\u2013C2 band.",
+      "change": "Use a more strongly bent (kinked) polycyclic topology with a bay facing B3, with the arms extending to the upper-left and lower-right.",
+      "confidence": 0.4
+     },
+     {
+      "region": "C2",
+      "kind": "position",
+      "evidence": "In C2, 11.1 of 14.8 \u00c5 of measured ridge is missing. The measured parallel diagonal ring bonds sit further right and lower than the candidate's right-hand ring.",
+      "change": "Shift or extend the right-hand ring system further into C2 along the diagonal direction.",
+      "confidence": 0.35
+     }
+    ]
+   },
+   "ridge_summary": {
+    "ridge_recall": 0.228,
+    "ridge_precision": 0.427,
+    "measured_ridge_A": 85.9,
+    "simulated_ridge_A": 44.2
+   }
+  }
+ },
+ "log": [
+  {
+   "gen": 0,
+   "review_notes": "All gen-0 candidates are compact 5-ring C20\u2013C22 systems. They cover only the central band of a larger, bent molecule, with roughly 35 \u00c5 of simulated ridge against 86 \u00c5 measured. Missing density sits in A3, C3 and C2, and a bright protrusion at A1 hints at a substituent such as methyl or methoxy. The next step is to test 6\u20137-ring bent cata-condensed frameworks. Large pure hydrocarbons are mostly absent from the formula list, so these use an O or N heteroatom or a substituent to stay on the list.",
+   "resumed": true
+  },
+  {
+   "gen": 1,
+   "rejected": {
+    "operator": "edit",
+    "parents": [
+     "g0c5"
+    ],
+    "smiles": "O=C1c2ccc3c4ccccc4ccc3c2-c2ccc3c4ccccc3ccc3c21",
+    "reason": "Turns both naphthalene arms of the fluorenone into angular phenanthrenes. This makes a 7-ring bent framework whose two arms reach down into A3 and C3. Formula C29H16O is on the list.",
+    "rejected": "invalid"
+   }
+  },
+  {
+   "gen": 1,
+   "review_notes": "All candidates so far are too small. The measured molecule needs ring density at C3 (lower-right extension), at A3 (lower-left), and a compact protrusion at A1 (likely a methyl), with a stair-step or diagonal ring axis and a bay or dark pocket at B3. Straight six-ring rows and compact five-ring heterocycles with no substituents are ruled out by low ridge recall (0.23\u20130.39). Next I test 7-ring zigzag chains with a methyl, extended carbazole and furan cores, and a new pericondensed dibenzopyrene core."
+  },
+  {
+   "gen": 2,
+   "review_notes": "All mismatch reports point to the same fix. The measured molecule looks bent (U/V-shaped): lobes reach down into A3 and C3 around a dark bay at B3, and there is a bright protruding knob (probably methoxy or methyl) at A1. Linear, S-shaped (dibenz[a,h]-type), compact peri-fused and twisted fjord cores all fit worse. The tunnelling outline (16.2 x 9.2 \u00c5) points to about 5\u20136 cata-condensed rings plus one substituent, not a 9\u201310 ring PAH. The children therefore test dibenz[a,j]anthracene-type U topologies carrying the methoxy of the elite."
+  },
+  {
+   "gen": 3,
+   "review_notes": "Methoxy/hydroxy-substituted cata-condensed six-ring chains score best (~0.65), but every report flags missing density in the same places: a lower-left lobe (A3), a top-left knob (A1) and a diagonal arm into the lower-right (C3). The likely fix is a more angular, branched skeleton with a small substituent at the top-left. Pyrene-based cores (g2c4) and N/O five-ring heterocycles have scored lower so far, so effort stays on carbocyclic zigzag chains, plus one untested CH2-bridged fluorene-type core."
+  }
+ ],
+ "best_history": [
+  {
+   "gen": 0,
+   "id": "g0c2",
+   "V0": 0.56399,
+   "smiles": "c1ccc2c(c1)ccc1cc3c(ccc4ccccc43)cc12"
+  },
+  {
+   "gen": 1,
+   "id": "g1c1",
+   "V0": 0.63235,
+   "smiles": "COc1ccc2c(ccc3cc4c(ccc5c6ccccc6ccc45)cc32)c1"
+  },
+  {
+   "gen": 2,
+   "id": "g1c1",
+   "V0": 0.63235,
+   "smiles": "COc1ccc2c(ccc3cc4c(ccc5c6ccccc6ccc45)cc32)c1"
+  },
+  {
+   "gen": 3,
+   "id": "g3c1",
+   "V0": 0.65348,
+   "smiles": "COc1ccc2c(ccc3cc4ccc5c6ccccc6ccc5c4cc32)c1"
+  },
+  {
+   "gen": 4,
+   "id": "g4c3",
+   "V0": 0.6597,
+   "smiles": "COc1ccc2c(ccc3c4cc5c(ccc6c(C)cccc65)cc4ccc23)c1"
+  }
+ ],
+ "minutes": 31.6,
+ "stop": "stopped by user after generation 4 (17 Dec 17:00)"
+}

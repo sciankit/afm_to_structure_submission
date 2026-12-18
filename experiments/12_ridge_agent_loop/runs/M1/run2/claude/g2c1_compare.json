@@ -1,0 +1,32 @@
+{
+ "agent": "compare_agent",
+ "candidate": "g2c1",
+ "system": "You help identify an unknown flat organic molecule from constant-height CO-tip non-contact AFM images (frequency shift, \u0394f) and tunnelling-current maps. The molecule comes from the acetone extract of a carbonaceous meteorite, deposited on Cu(111). In \u0394f images at the closest tip height, bonds of a flat aromatic core appear as bright lines and ring centres darker; protruding or tilted groups look brighter and larger. The bond-ridge map is a Hessian ridge filter of the \u0394f images averaged over heights: bright lines follow bonds. Every candidate is simulated (ppafm, CO tip) and scored against the images by masked high-pass correlation, best over rotation, mirror, shift and height.",
+ "prompt": [
+  "Candidate g2c1: Cc1cccc2c1ccc1cc(Cc3ccccc3)ccc12 (C22H18, rings [6, 6, 6, 6]). Score (higher is better) 0.6011; footprint overlap 0.66.\nImage 1: measured (top) and this candidate simulated (bottom) at the scored heights, at its best pose; the 3 x 3 grid (columns A-C left to right, rows 1-3 top to bottom) marks regions.\nImage 2: left, ridges of the measured (orange) and simulated (cyan) images; middle, candidate atoms on the closest measured image; right, measured minus simulated at the closest height (red: measured brighter).\nRidge table per region (missing_A: measured ridge length with no simulated ridge nearby; extra_A: the reverse):\n[{\"region\": \"A1\", \"measured_ridge_A\": 6.4, \"missing_A\": 3.8, \"extra_A\": 1.6, \"closest_plane_ncc\": 0.79}, {\"region\": \"B1\", \"measured_ridge_A\": 4.5, \"missing_A\": 3.0, \"extra_A\": 2.1, \"closest_plane_ncc\": 0.49}, {\"region\": \"C1\", \"measured_ridge_A\": 0.3, \"missing_A\": 0.3, \"extra_A\": 0.0, \"closest_plane_ncc\": 0.77}, {\"region\": \"A2\", \"measured_ridge_A\": 17.3, \"missing_A\": 12.2, \"extra_A\": 6.9, \"closest_plane_ncc\": 0.83}, {\"region\": \"B2\", \"measured_ridge_A\": 25.0, \"missing_A\": 14.7, \"extra_A\": 7.3, \"closest_plane_ncc\": 0.53}, {\"region\": \"C2\", \"measured_ridge_A\": 14.8, \"missing_A\": 9.0, \"extra_A\": 1.9, \"closest_plane_ncc\": 0.51}, {\"region\": \"A3\", \"measured_ridge_A\": 5.3, \"missing_A\": 5.3, \"extra_A\": 0.0, \"closest_plane_ncc\": -0.46}, {\"region\": \"B3\", \"measured_ridge_A\": 3.8, \"missing_A\": 3.8, \"extra_A\": 0.0, \"closest_plane_ncc\": 0.61}, {\"region\": \"C3\", \"measured_ridge_A\": 8.5, \"missing_A\": 8.5, \"extra_A\": 0.0, \"closest_plane_ncc\": 0.24}]\nTotals: {\"ridge_recall\": 0.295, \"ridge_precision\": 0.538, \"measured_ridge_A\": 85.9, \"simulated_ridge_A\": 43.1}\n\nList the mismatches between the candidate and the measurement, most important first (at most 6). Be concrete: for example a straight row of rings where the image shows a zigzag, a ring that is missing, a side group in the wrong place."
+ ],
+ "n_images": 2,
+ "response": "{\"summary\":\"Poor fit: the candidate covers only the upper-left/central part of the measured footprint. The measured molecule is a larger, mostly planar fused system extending down-right into C3 and down-left into A3, whereas the candidate is a phenanthrene plus a CH2-linked phenyl. Simulated ridge length is half the measured length (43 vs 86 \u00c5) and ridge recall is 0.30.\",\"mismatches\":[{\"region\":\"C3\",\"kind\":\"missing ring\",\"evidence\":\"Measured shows several parallel, slanted bright bond bars running from C2 down into C3, like a fused ring row. The candidate's benzyl phenyl ends in C2, so C3 has 8.5 \u00c5 of ridge missing with no extra ridge. The difference map is strongly red along C2-C3.\",\"change\":\"Replace the terminal benzyl phenyl with one or two rings fused in a row heading down-right, so the aromatic core reaches C3.\",\"confidence\":0.75},{\"region\":\"B2\",\"kind\":\"ring shape\",\"evidence\":\"The measured bond ridges are continuous across B2 into C2, which indicates a conjugated, fused connection. The candidate's sp3 CH2 linker breaks the core, leaving a gap and a separately tilted ring. B2 has 14.7 \u00c5 of ridge missing and an NCC of 0.53, with a red/blue dipole in the difference map.\",\"change\":\"Remove the CH2 bridge and fuse or directly bond the right-hand ring(s) to the phenanthrene core, keeping the core planar.\",\"confidence\":0.6},{\"region\":\"A3\",\"kind\":\"missing ring\",\"evidence\":\"Measured has a lobe with bond ridges at the lower left (5.3 \u00c5 missing). Here the candidate has nothing, and the NCC is -0.46.\",\"change\":\"Add a ring fused on the lower-left edge of the left ring system, or move the left ring so it extends into A3, giving an angular rather than straight left end.\",\"confidence\":0.55},{\"region\":\"A2\",\"kind\":\"position\",\"evidence\":\"There is 12.2 \u00c5 of missing and 6.9 \u00c5 of extra ridge in A2. The measured bonds run diagonally (upper-left to lower-right), while the candidate's phenanthrene lies horizontally. There is a blue patch at A2/B2 where the simulation is too bright.\",\"change\":\"Reorient the core so the ring axis follows the measured diagonal from A1 to C3, with rings fused in a zigzag down-right.\",\"confidence\":0.45},{\"region\":\"B3\",\"kind\":\"size\",\"evidence\":\"Overall the measured ridge length is 85.9 \u00c5 versus 43.1 \u00c5 simulated, and footprint overlap is 0.66. Ridges also run along the B3 edge of the central dark pocket (3.8 \u00c5 missing).\",\"change\":\"Use a larger candidate with roughly 6 rings (e.g. a C26-C30 PAH) that wraps around the dark pocket at B3.\",\"confidence\":0.45},{\"region\":\"A1\",\"kind\":\"side group\",\"evidence\":\"Measured shows a bright knob at the top left with 3.8 \u00c5 of ridge missing and red in the difference map. The candidate's methyl gives only a weak feature there.\",\"change\":\"Keep a substituent or an extra ring corner at A1, but place the methyl at the outermost top-left position, or replace it with a ring edge.\",\"confidence\":0.3}]}",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input": 3203,
+  "output": 1846,
+  "cache_read": 0,
+  "cache_write": 0,
+  "requests": 1,
+  "cost_usd": 0.04973,
+  "seconds": 37.7,
+  "finish_reason": "stop",
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "raw": {
+   "input_tokens": 3203,
+   "output_tokens": 1846,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "thinking_tokens": 728
+  },
+  "retries": []
+ }
+}

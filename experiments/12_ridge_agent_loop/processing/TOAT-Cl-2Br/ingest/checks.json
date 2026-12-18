@@ -1,0 +1,168 @@
+{
+ "checks": {
+  "at_least_5_heights": true,
+  "single_height": true,
+  "height_steps_positive": true,
+  "centres_consistent": true,
+  "square_pixels": true,
+  "registered_residual_le_1px": true,
+  "footprint_found": true,
+  "footprint_inside_window": true
+ },
+ "passed": true,
+ "used": [
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/TOAT-Cl-2Br/scans/420/Au111-TOAT-CL-2BR420-Xp-McBSP-Freq.nc",
+   "scan": 420,
+   "bias": 0.002,
+   "dx": 0.10022271714922049,
+   "dy": 0.10022271714922049,
+   "frame": [
+    450,
+    450
+   ],
+   "box": [
+    127,
+    265,
+    153,
+    279
+   ],
+   "centre": [
+    196.0,
+    216.0
+   ],
+   "crop_shape": [
+    219,
+    207
+   ],
+   "z": 14.5,
+   "z_frac": 1.0
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/TOAT-Cl-2Br/scans/419/Au111-TOAT-CL-2BR419-Xp-McBSP-Freq.nc",
+   "scan": 419,
+   "bias": 0.002,
+   "dx": 0.10022271714922049,
+   "dy": 0.10022271714922049,
+   "frame": [
+    450,
+    450
+   ],
+   "box": [
+    126,
+    265,
+    153,
+    278
+   ],
+   "centre": [
+    195.5,
+    215.5
+   ],
+   "crop_shape": [
+    220,
+    206
+   ],
+   "z": 14.4,
+   "z_frac": 1.0
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/TOAT-Cl-2Br/scans/417/Au111-TOAT-CL-2BR417-Xp-McBSP-Freq.nc",
+   "scan": 417,
+   "bias": 0.002,
+   "dx": 0.10022271714922049,
+   "dy": 0.10022271714922049,
+   "frame": [
+    450,
+    450
+   ],
+   "box": [
+    126,
+    265,
+    152,
+    278
+   ],
+   "centre": [
+    195.5,
+    215.0
+   ],
+   "crop_shape": [
+    220,
+    207
+   ],
+   "z": 14.35,
+   "z_frac": 0.9853096179183136
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/TOAT-Cl-2Br/scans/415/Au111-TOAT-CL-2BR415-Xp-McBSP-Freq.nc",
+   "scan": 415,
+   "bias": 0.002,
+   "dx": 0.10022271714922049,
+   "dy": 0.10022271714922049,
+   "frame": [
+    450,
+    450
+   ],
+   "box": [
+    126,
+    264,
+    152,
+    278
+   ],
+   "centre": [
+    195.0,
+    215.0
+   ],
+   "crop_shape": [
+    219,
+    207
+   ],
+   "z": 14.2,
+   "z_frac": 1.0
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/TOAT-Cl-2Br/scans/411/Au111-TOAT-CL-2BR411-Xp-McBSP-Freq.nc",
+   "scan": 411,
+   "bias": 0.002,
+   "dx": 0.10022271714922049,
+   "dy": 0.10022271714922049,
+   "frame": [
+    450,
+    450
+   ],
+   "box": [
+    124,
+    263,
+    151,
+    277
+   ],
+   "centre": [
+    193.5,
+    214.0
+   ],
+   "crop_shape": [
+    220,
+    207
+   ],
+   "z": 14.1,
+   "z_frac": 1.0
+  }
+ ],
+ "skipped": [
+  {
+   "scan": 30,
+   "why": "no Topo or current partner"
+  },
+  {
+   "scan": 421,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 422,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 412,
+   "why": "same height as another scan"
+  }
+ ]
+}

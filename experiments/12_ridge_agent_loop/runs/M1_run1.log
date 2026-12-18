@@ -1,0 +1,58 @@
+generation 0: design agent
+  g0c1 V0 0.5287 V4 0.5254 C22H14 c1ccc2c(c1)ccc1c2ccc2c3ccccc3ccc21
+  g0c2 V0 0.5640 V4 0.5590 C22H14 c1ccc2c(c1)ccc1cc3c(ccc4ccccc43)cc12
+  g0c3 V0 0.5193 V4 0.5302 C20H12O c1ccc2c(c1)ccc1oc3ccc4ccccc4c3c12
+  g0c4 V0 0.5231 V4 0.5357 C20H13N c1ccc2c(c1)ccc1[nH]c3ccc4ccccc4c3c12
+  g0c5 V0 0.5273 V4 0.5169 C21H12O O=C1c2ccc3ccccc3c2-c2ccc3ccccc3c21
+gen 0: best g0c2 V0 0.5640 cost $0.35
+  g1c1 V0 0.6323 V4 0.6297 C27H18O COc1ccc2c(ccc3cc4c(ccc5c6ccccc6ccc45)cc32)c1
+  g1c2 V0 0.5927 V4 0.6071 C24H14O c1ccc2c(c1)ccc1c2ccc2oc3ccc4ccccc4c3c21
+  g1c3 V0 0.5903 V4 0.5978 C25H17N Cc1ccc2c(ccc3[nH]c4ccc5c6ccccc6ccc5c4c32)c1
+  g1c1 V0 0.5923 V4 0.5861 C27H18O Cc1cccc2ccc3c4cc5ccc6cc(O)ccc6c5cc4ccc3c12
+Traceback (most recent call last):
+  File "scripts/exp12_run.py", line 399, in <module>
+    main()
+  File "scripts/exp12_run.py", line 376, in main
+    hist, stop = asyncio.run(L.run())
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.16-macos-aarch64-none/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.16-macos-aarch64-none/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.16-macos-aarch64-none/lib/python3.11/asyncio/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "src/exp12/loop.py", line 325, in run
+    await asyncio.gather(*(self.compare_one(c) for c in new))
+  File "src/exp12/loop.py", line 217, in compare_one
+    r = self.pop[cid]
+        ~~~~~~~~^^^^^
+KeyError: 'g1c1'
+resume: generation 1 from the saved review
+  g1c1 V0 0.6323 V4 0.6297 C27H18O COc1ccc2c(ccc3cc4c(ccc5c6ccccc6ccc45)cc32)c1
+  g1c2 V0 0.5927 V4 0.6071 C24H14O c1ccc2c(c1)ccc1c2ccc2oc3ccc4ccccc4c3c21
+  g1c3 V0 0.5903 V4 0.5978 C25H17N Cc1ccc2c(ccc3[nH]c4ccc5c6ccccc6ccc5c4c32)c1
+  g1c4 V0 0.5923 V4 0.5861 C27H18O Cc1cccc2ccc3c4cc5ccc6cc(O)ccc6c5cc4ccc3c12
+resume: generation 1 from the saved review
+  g1c1 V0 0.6323 V4 0.6297 C27H18O COc1ccc2c(ccc3cc4c(ccc5c6ccccc6ccc45)cc32)c1
+  g1c2 V0 0.5927 V4 0.6071 C24H14O c1ccc2c(c1)ccc1c2ccc2oc3ccc4ccccc4c3c21
+  g1c3 V0 0.5903 V4 0.5978 C25H17N Cc1ccc2c(ccc3[nH]c4ccc5c6ccccc6ccc5c4c32)c1
+  g1c4 V0 0.5923 V4 0.5861 C27H18O Cc1cccc2ccc3c4cc5ccc6cc(O)ccc6c5cc4ccc3c12
+gen 1: best g1c1 V0 0.6323 cost $0.70
+  g2c1 V0 0.6122 V4 0.6210 C31H20O Cc1cccc2c1ccc1c3cc4ccc5c6ccc(O)cc6ccc5c4cc3ccc21
+  g2c2 V0 0.5378 V4 0.5800 C29H18O Cc1cccc2c1ccc1c2ccc2oc3ccc4ccc5ccccc5c4c3c21
+  g2c3 V0 0.5399 V4 0.5857 C25H17N Cc1ccc2c(ccc3[nH]c4ccc5cc6ccccc6cc5c4c32)c1
+  g2c4 V0 0.5226 V4 0.5270 C25H16O Cc1ccc2c(c1)cc1ccc3c4ccc(O)cc4cc4ccc2c1c43
+gen 2: best g1c1 V0 0.6323 cost $1.16
+  g3c1 V0 0.6535 V4 0.6485 C27H18O COc1ccc2c(ccc3cc4ccc5c6ccccc6ccc5c4cc32)c1
+  g3c2 V0 0.5694 V4 0.5726 C23H16O COc1ccc2c(ccc3cc4ccc5ccccc5c4cc32)c1
+  g3c3 V0 0.6233 V4 0.6414 C25H17NO COc1ccc2c(ccc3[nH]c4ccc5c6ccccc6ccc5c4c32)c1
+  g3c4 V0 0.5871 V4 0.5741 C23H16O Cc1cccc2c1ccc1cc3ccc4cc(O)ccc4c3cc12
+gen 3: best g3c1 V0 0.6535 cost $1.52
+  g4c1 V0 0.5898 V4 0.6268 C30H18O Oc1cccc2c1ccc1ccc3cc4ccc5c6ccccc6ccc5c4cc3c12
+  g4c2 V0 0.6077 V4 0.6422 C29H19N Cc1cccc2c1ccc1c2ccc2[nH]c3ccc4c5ccccc5ccc4c3c21
+  g4c3 V0 0.6597 V4 0.6602 C28H20O COc1ccc2c(ccc3c4cc5c(ccc6c(C)cccc65)cc4ccc23)c1
+  g4c4 V0 0.5464 V4 0.5693 C22H16O COc1ccc2c3c(ccc2c1)-c1ccc2ccccc2c1C3
+gen 4: best g4c3 V0 0.6597 cost $1.94

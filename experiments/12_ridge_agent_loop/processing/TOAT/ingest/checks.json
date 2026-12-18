@@ -1,0 +1,151 @@
+{
+ "checks": {
+  "at_least_5_heights": true,
+  "single_height": true,
+  "height_steps_positive": true,
+  "centres_consistent": true,
+  "square_pixels": true,
+  "registered_residual_le_1px": true,
+  "footprint_found": true,
+  "footprint_inside_window": true
+ },
+ "passed": true,
+ "used": [
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/TOAT/scans/187/Au111-COR-TOAT187-Xp-McBSP-Freq.nc",
+   "scan": 187,
+   "bias": 0.001,
+   "dx": 0.10022271714922049,
+   "dy": 0.10022271714922049,
+   "frame": [
+    450,
+    450
+   ],
+   "box": [
+    147,
+    302,
+    139,
+    287
+   ],
+   "centre": [
+    224.5,
+    213.0
+   ],
+   "crop_shape": [
+    236,
+    229
+   ],
+   "z": 14.35,
+   "z_frac": 1.0
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/TOAT/scans/186/Au111-COR-TOAT186-Xp-McBSP-Freq.nc",
+   "scan": 186,
+   "bias": 0.001,
+   "dx": 0.10022271714922049,
+   "dy": 0.10022271714922049,
+   "frame": [
+    450,
+    450
+   ],
+   "box": [
+    149,
+    300,
+    142,
+    287
+   ],
+   "centre": [
+    224.5,
+    214.5
+   ],
+   "crop_shape": [
+    232,
+    226
+   ],
+   "z": 14.25,
+   "z_frac": 1.0
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/TOAT/scans/184/Au111-COR-TOAT184-Xp-McBSP-Freq.nc",
+   "scan": 184,
+   "bias": 0.001,
+   "dx": 0.10022271714922049,
+   "dy": 0.10022271714922049,
+   "frame": [
+    450,
+    450
+   ],
+   "box": [
+    169,
+    269,
+    165,
+    263
+   ],
+   "centre": [
+    219.0,
+    214.0
+   ],
+   "crop_shape": [
+    181,
+    179
+   ],
+   "z": 14.05,
+   "z_frac": 1.0
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/TOAT/scans/183/Au111-COR-TOAT183-Xp-McBSP-Freq.nc",
+   "scan": 183,
+   "bias": 0.001,
+   "dx": 0.10022271714922049,
+   "dy": 0.10022271714922049,
+   "frame": [
+    450,
+    450
+   ],
+   "box": [
+    169,
+    269,
+    166,
+    265
+   ],
+   "centre": [
+    219.0,
+    215.5
+   ],
+   "crop_shape": [
+    181,
+    180
+   ],
+   "z": 13.95,
+   "z_frac": 1.0
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/known/TOAT/scans/182/Au111-COR-TOAT182-Xp-McBSP-Freq.nc",
+   "scan": 182,
+   "bias": 0.001,
+   "dx": 0.10022271714922049,
+   "dy": 0.10022271714922049,
+   "frame": [
+    450,
+    450
+   ],
+   "box": [
+    169,
+    270,
+    167,
+    266
+   ],
+   "centre": [
+    219.5,
+    216.5
+   ],
+   "crop_shape": [
+    182,
+    180
+   ],
+   "z": 13.85,
+   "z_frac": 1.0
+  }
+ ],
+ "skipped": []
+}

@@ -1,0 +1,240 @@
+{
+ "checks": {
+  "at_least_5_heights": true,
+  "single_height": true,
+  "height_steps_positive": true,
+  "centres_consistent": false,
+  "square_pixels": true,
+  "registered_residual_le_1px": true,
+  "footprint_found": true,
+  "footprint_inside_window": true
+ },
+ "passed": false,
+ "used": [
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M2/scans/649/Cu111-Ar5x-649-Xp-McBSP-Freq.nc",
+   "scan": 649,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    76,
+    204,
+    168,
+    265
+   ],
+   "centre": [
+    167.5,
+    216.5
+   ],
+   "crop_shape": [
+    187,
+    156
+   ],
+   "z": 35.1,
+   "z_frac": 1.0,
+   "centre_found": [
+    140.0,
+    216.5
+   ]
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M2/scans/648/Cu111-Ar5x-648-Xp-McBSP-Freq.nc",
+   "scan": 648,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    72,
+    205,
+    169,
+    269
+   ],
+   "centre": [
+    167.5,
+    216.5
+   ],
+   "crop_shape": [
+    192,
+    159
+   ],
+   "z": 34.9,
+   "z_frac": 1.0,
+   "centre_found": [
+    138.5,
+    219.0
+   ]
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M2/scans/647/Cu111-Ar5x-647-Xp-McBSP-Freq.nc",
+   "scan": 647,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    173,
+    212,
+    136,
+    256
+   ],
+   "centre": [
+    167.5,
+    216.5
+   ],
+   "crop_shape": [
+    98,
+    179
+   ],
+   "z": 34.7,
+   "z_frac": 1.0,
+   "centre_found": [
+    192.5,
+    196.0
+   ]
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M2/scans/646/Cu111-Ar5x-646-Xp-McBSP-Freq.nc",
+   "scan": 646,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    173,
+    255,
+    7,
+    266
+   ],
+   "centre": [
+    167.5,
+    216.5
+   ],
+   "crop_shape": [
+    141,
+    318
+   ],
+   "z": 34.6,
+   "z_frac": 1.0,
+   "centre_found": [
+    214.0,
+    136.5
+   ]
+  },
+  {
+   "path": "experiments/12_ridge_agent_loop/input/unknown/M2/scans/645/Cu111-Ar5x-645-Xp-McBSP-Freq.nc",
+   "scan": 645,
+   "bias": 0.02,
+   "dx": 0.13677811550151975,
+   "dy": 0.13677811550151975,
+   "frame": [
+    330,
+    330
+   ],
+   "box": [
+    102,
+    233,
+    203,
+    322
+   ],
+   "centre": [
+    167.5,
+    216.5
+   ],
+   "crop_shape": [
+    190,
+    178
+   ],
+   "z": 34.5,
+   "z_frac": 1.0,
+   "centre_found": [
+    167.5,
+    262.5
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "scan": 638,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 640,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 642,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 643,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 644,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 665,
+   "why": "the authors cropped other scans of this molecule (09 scan set)"
+  },
+  {
+   "scan": 652,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 654,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 656,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 657,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 658,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 659,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 660,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 661,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 662,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 663,
+   "why": "same height as another scan"
+  },
+  {
+   "scan": 664,
+   "why": "same height as another scan"
+  }
+ ]
+}
