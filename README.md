@@ -3,8 +3,8 @@
 Microscopy Hackathon 3, Challenge 1.4, "Molecular Structure Determination by High-resolution SPM" (Eric Altman, Yale;
 Percy Zahl, BNL). Team: Nishant Kumar, Ankit Bansal, Mikhail Petrov.
 
-The model reads atoms and bonds from a stack of CO-tip frequency-shift (Δf) and current maps, turns them into a first
-guess, and lets three Claude agents evolve candidate molecules. Code builds, relaxes and simulates every candidate and
+The model reads atoms and bonds from a stack of CO-tip frequency-shift (Δf) maps at many heights, turns them into a
+first guess, and lets three Claude agents evolve candidate molecules. Code builds, relaxes and simulates every candidate and
 scores it against the measurement at four tip heights, so the agents only ever write SMILES. The simulation leaves out
 point-charge electrostatics, and with that choice the score ranks the true structure first on all three reference
 molecules we tested.
@@ -21,11 +21,11 @@ model weights and paper figures are not included.
 | The score ranks the true structure first on every reference molecule | TOAT 0.853, TOAT-Cl-2Br 0.824, H2Pc 0.842, each first in its pool of loop candidates |
 | Told only "C, H, N, O", the loop proposes TOAT in its first generation and ranks it first | [TOAT best vs truth](experiments/12_ridge_agent_loop/runs/TOAT/xhigh1_noq/best_vs_truth.png) |
 | On TOAT-Cl-2Br the loop finds the right core with halogens on the right three sites | best seed is TOAT with three Br, where the truth has two Br and one Cl |
-| Bold "jump" proposals get the search out of small edits | on meteorite molecule M4 the first jump generation raised the best score from 0.599 to 0.644; after ten generations the best is 0.648 |
+| Bold "jump" proposals get the search out of small edits | on meteorite molecule M4 the first jump generation raised the best score from 0.599 to 0.644; after twelve generations the best is 0.657 |
 | On meteorite molecule M1 the loop improves over generations and proposes linked ring units, like the published potential structure | best score 0.60 to 0.70 over four runs |
 
-No meteorite candidate here is claimed as an identification. The M1 and M3 runs, and an extension of M4 to
-generation 12, were still going when this was pushed.
+No meteorite candidate here is claimed as an identification. The M1 and M3 runs were still going when this was
+pushed.
 
 ## Architecture
 
@@ -67,6 +67,15 @@ guess.
 - **Bond-ridge map.** Bonds show as bright lines in close-height Δf images. For each height we compute the
   scale-normalised Hessian ridge strength, scale it inside the molecule mask and average over heights.
 - **Bonds.** Two atoms 1.1 to 1.8 Å apart are bonded when the line between them is bright on the ridge map.
+
+**Current maps as a density image.** The tunnelling current follows the electronic density of states near the Fermi
+level, so the first design fused the Δf heights with the current maps into one density image before tracing bonds
+(`src/exp12/fuse.py`, image F2). Compared with the Δf heights alone (F1), adding the current raised bond recall at
+fixed thresholds from 0.57 to 0.70 on TOAT and from 0.44 to 0.46 on H2Pc, and lowered it from 0.61 to 0.58 on
+TOAT-Cl-2Br, with precision about the same (`processing/T2.json`). The final first guess, ASD-AFM atoms with bonds checked on the Δf
+ridge map, found more atoms and bonds on all three molecules than the ridge graph of the fused image (TOAT bonds 29 of
+30 against 8), so it uses Δf only. The current
+maps stay registered with every height in `stack.npz`.
 
 The first guess goes to the design agent as a drawing on the measured image, never as SMILES.
 
@@ -136,10 +145,12 @@ with adaptive thinking and the server-side refusal fallback.
   comparisons show missing contrast. A jump is a new ring skeleton, not an edit of any earlier candidate, with at
   least two more rings than the best, laid out to cover the whole outline. Before simulation, code rejects a jump
   whose Morgan fingerprint similarity (Tanimoto, radius 2) to any earlier candidate is above 0.6, and a grow above
-  0.75 or one that adds no ring. The agent gets one retry call with the reasons for the rejected children. Without
+  0.75 or one that adds no ring. The jump limit is a setting (`EXP12_JUMP_SIM`); M3, whose large candidates share
+  pyrene and perylene arms, uses 0.7. The agent gets one retry call with the reasons for the rejected children. Without
   the setting, the agent writes two edits, one crossover and one mutation, as in the earlier runs.
 - **Code checks** every SMILES with RDKit, removes repeats, and flags formulas that are not on the FT-ICR list. If
-  fewer than four valid children come back, code fills up with neighbours from the experiment 09 edit generator.
+  fewer than four valid children come back, code fills up with neighbours from the experiment 09 edit generator,
+  skipping any with an O–O or N–O bond.
 - The loop stops after the set number of generations or at the cost cap. A stopped run resumes from its last finished
   generation. A run resumed with a different simulation setting is first rescored in full, and the old scores are kept.
 
@@ -184,14 +195,24 @@ to +0.028, TOAT-Cl-2Br +0.016 to +0.025, H2Pc +0.184 to +0.223).*
 generations adding OH, ketone or phenyl groups to cores of the same size, and its best fitted only part of the bright
 region. In the first generation with jumps, an eight-ring fused fan raised the best from 0.599 to 0.644 and its
 overlap with the measured outline from 0.66 to 0.78. The 0.6 similarity limit was set on that run: adding one OH to
-the best gives 0.69, while the earlier mutations sit at 0.36 to 0.56. Its best after ten generations is that fan
-with a phenyl, C32H18O, at 0.648. The grow step sits between an edit and a jump. It was added for generation 9,
-where its child (one extra ring) scored 0.575, so one generation does not yet show whether it helps.
+the best gives 0.69, while the earlier mutations sit at 0.36 to 0.56. After twelve generations the best is that fan
+with NH2, two OH and a methyl, C31H19NO2, at 0.657, with an outline overlap of 0.82. The grow step sits between an
+edit and a jump. Its children from generations 9 and 11 scored 0.575 and 0.647, so it has not yet beaten an edit or
+a crossover.
 
 ![M4: best score per generation, with jumps from generation 5](experiments/12_ridge_agent_loop/runs/M4/run1_noq/evolution.png)
 
 *M4, best score so far per generation (blue) and every candidate (grey). Generations 0 to 4 used two edits, a
 crossover and a mutation; jumps start at generation 5 and grow at generation 9.*
+
+![M4: every candidate of generations 0 to 12 drawn by generation, best of each generation boxed](experiments/12_ridge_agent_loop/runs/M4/run1_noq/evolution_structures.png)
+
+*M4, every candidate by generation with its score and operator; a box marks a new best. The jump in generation 5
+brings the eight-ring fused fan, and later edits and crossovers add NH2, OH and a methyl to it.*
+
+On M3, the largest molecule, every generation keeps a three-armed layout like the published potential structure:
+a central ring with three polycyclic arms. The best after six generations scores 0.38, because the relaxed third arm
+twists out of plane and leaves part of the molecule uncovered.
 
 **Flat, but not only fused.** The 0.2 eV/Å² wall keeps rings joined by single bonds close to one plane, so the loop can
 test linked units against a flat-lying measurement as well as fused plates.
@@ -223,12 +244,12 @@ so the loop needs later generations there; these reference runs stopped after ge
 *(a) Best V0 so far per generation. (b) Best structure of each run at its fitted pose on the closest Δf height. These
 runs were scored with point charges on; the table gives the best structures rescored with the final model.*
 
-| Run | Model | Generations | Best structure | V0, final model | Cost |
-|---|---|---|---|---|---|
-| 1 | Opus 5.5 | 5 | fused C28H20O | 0.661 | $2.12 |
-| 2 | Opus 5.5 | 5 | linked C22H18 | 0.592 | $1.62 |
-| 3 | Opus 5.5 | 10 (generation 9 running with the final model, jumps and grow) | linked C30H19N | 0.667 | $3.80 so far |
-| 4 | Fable 5.2 | 10 | bent fused plate with a furan ring, C29H22O | 0.698 | $11.11 |
+| Run | Model | Generations | Best structure | V0, final model |
+|---|---|---|---|---|
+| 1 | Opus 5.5 | 5 | fused C28H20O | 0.661 |
+| 2 | Opus 5.5 | 5 | linked C22H18 | 0.592 |
+| 3 | Opus 5.5 | 10 (generation 9 running with the final model, jumps and grow) | linked C30H19N | 0.667 |
+| 4 | Fable 5.2 | 10 | bent fused plate with a furan ring, C29H22O | 0.698 |
 
 Once the agents were allowed rings joined by single bonds, runs 2 and 3 proposed phenyl or carbazole units linked to
 fused cores, the kind of linking in the published potential structure for M1 (Frye-Jones et al. 2026). M1 is not a
@@ -264,6 +285,8 @@ Each setting below was replaced by the one described above, after the test named
   reference molecules (T2, `processing/T2.json`). The atoms now come from ASD-AFM, and the ridge map only checks bonds.
 - **A weak wall (0.05 eV/Å²) and the word "flat" in the prompt** gave only fused rings on M1, and linked rings
   twisted 53°. The 0.2 eV/Å² wall keeps them near 9°, and the prompt now allows linked units.
+- **Current maps fused with Δf as a density image** helped bond recall on TOAT and H2Pc but not on TOAT-Cl-2Br, and
+  the final first guess on Δf alone did better on all three (section 2).
 - **The current-map outline and a 40-carbon cap.** The current outline (104 Å²) was smaller than the bright Δf region
   (164 Å²) on M1. The loop now uses the Δf outline and no carbon cap.
 
@@ -290,7 +313,7 @@ EXP12_RUN=run1 EXP12_MODEL=claude-opus-5-5 EXP12_CAP=10 EXP12_MAXGEN=10 EXP12_NO
 Loop settings come from the environment: `EXP12_MODEL`, `EXP12_EFFORT`, `EXP12_CAP` (USD), `EXP12_MAXGEN`,
 `EXP12_WALL` (eV/Å²), `EXP12_LINKED=1` (allow rings joined by single bonds), `EXP12_V3=1` (Δf outline, no carbon cap),
 `EXP12_NOQ=1` (simulation without point charges, the final model), `EXP12_JUMPS=1` (one edit, one crossover, one grow
-and one jump per generation), `EXP12_NOSTOP=1` and `EXP12_RUN` (run name).
+and one jump per generation), `EXP12_JUMP_SIM` (jump similarity limit, default 0.6), `EXP12_NOSTOP=1` and `EXP12_RUN` (run name).
 
 The raw scans come from the challenge organisers: the BNL data share given in the challenge description (expected under
 `eval_dataset/raw/bnlbox_KYHRaHm9jJLqWpr/`) and Zenodo record 18891055 (Frye-Jones et al.), expected under

@@ -1,14 +1,58 @@
 {
  "molecule": "M4",
  "run": "run1_noq",
- "cost_usd": 5.897,
- "n_candidates": 41,
- "n_agent_calls": 52,
+ "cost_usd": 8.452,
+ "n_candidates": 53,
+ "n_agent_calls": 70,
  "stop": "max generations",
- "minutes": 5.5,
+ "minutes": 5.9,
  "leakage_hits": [],
  "paper_smiles_checked": 0,
  "top5": [
+  {
+   "id": "g12c2",
+   "V0": 0.65699,
+   "V4": 0.66291,
+   "held_out": -0.2427,
+   "iou": 0.8157,
+   "on_list": true,
+   "formula": "C31H19NO2",
+   "smiles": "Cc1ccc2c(c1)c1ccc3c4ccc(O)cc4c4cccc5c6c(N)c(O)cc2c6c1c3c45",
+   "operator": "crossover"
+  },
+  {
+   "id": "g11c2",
+   "V0": 0.65579,
+   "V4": 0.65799,
+   "held_out": -0.309,
+   "iou": 0.7239,
+   "on_list": true,
+   "formula": "C36H21NO2",
+   "smiles": "Nc1c(O)cc2c3ccc(-c4ccc(O)cc4)cc3c3ccc4c5ccccc5c5cccc6c1c2c3c4c56",
+   "operator": "crossover"
+  },
+  {
+   "id": "g12c1",
+   "V0": 0.65497,
+   "V4": 0.68005,
+   "held_out": -0.1313,
+   "iou": 0.7633,
+   "on_list": true,
+   "formula": "C30H17NO2",
+   "smiles": "Nc1c(O)cc2c3ccc(O)cc3c3ccc4c5ccccc5c5cccc6c1c2c3c4c56",
+   "operator": "edit"
+  },
+  {
+   "id": "g10c2",
+   "V0": 0.654,
+   "V4": 0.66834,
+   "held_out": -0.1255,
+   "iou": 0.7567,
+   "on_list": true,
+   "formula": "C31H19NO",
+   "smiles": "Cc1ccc2c(c1)c1ccc3c4ccccc4c4cccc5c6c(N)c(O)cc2c6c1c3c45",
+   "operator": "crossover"
+  },
   {
    "id": "g7c1",
    "V0": 0.64827,
@@ -18,50 +62,6 @@
    "on_list": true,
    "formula": "C32H18O",
    "smiles": "Oc1cc2c3ccc(-c4ccccc4)cc3c3ccc4ccc5cccc6c(c1)c2c3c4c56",
-   "operator": "edit"
-  },
-  {
-   "id": "g9c2",
-   "V0": 0.64737,
-   "V4": 0.63688,
-   "held_out": -0.2426,
-   "iou": 0.6824,
-   "on_list": true,
-   "formula": "C33H20O",
-   "smiles": "Cc1ccc(-c2ccc3c(c2)c2ccc4ccc5cccc6c7cc(O)cc3c7c2c4c56)cc1",
-   "operator": "crossover"
-  },
-  {
-   "id": "g8c2",
-   "V0": 0.64635,
-   "V4": 0.66604,
-   "held_out": -0.1341,
-   "iou": 0.7788,
-   "on_list": true,
-   "formula": "C30H17NO",
-   "smiles": "Nc1c(O)cc2c3ccccc3c3ccc4c5ccccc5c5cccc6c1c2c3c4c56",
-   "operator": "crossover"
-  },
-  {
-   "id": "g5c3",
-   "V0": 0.6436,
-   "V4": 0.63678,
-   "held_out": -0.0879,
-   "iou": 0.7773,
-   "on_list": true,
-   "formula": "C30H16O",
-   "smiles": "Oc1cc2c3ccccc3c3ccc4c5ccccc5c5cccc6c(c1)c2c3c4c56",
-   "operator": "jump"
-  },
-  {
-   "id": "g8c1",
-   "V0": 0.63916,
-   "V4": 0.6285,
-   "held_out": -0.1179,
-   "iou": 0.7543,
-   "on_list": true,
-   "formula": "C31H18O",
-   "smiles": "Cc1ccc2c(c1)c1cccc3c4cc(O)cc5c6ccccc6c6ccc2c(c13)c6c54",
    "operator": "edit"
   }
  ]

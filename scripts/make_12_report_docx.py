@@ -169,7 +169,7 @@ para("Nishant Kumar, Ankit Bansal, Mikhail Petrov", align=WD_ALIGN_PARAGRAPH.CEN
 para("Hackathon challenge 1.4, December 17, 2026" + (f" ({STATUS})" if STATUS else "")
      + ", github.com/sciankit/afm_to_structure_submission", align=WD_ALIGN_PARAGRAPH.CENTER, size=10.5, after=8)
 
-para("Our workflow reads atoms and bonds off multi-height CO-tip frequency-shift (Δf) and current maps, turns them "
+para("Our workflow reads atoms and bonds off CO-tip frequency-shift (Δf) maps at many heights, turns them "
      "into a first guess, and lets three Claude agents evolve candidate structures that code simulates and scores "
      "against the measurement. On the reference molecule TOAT the first guess finds all 25 heavy atoms and 29 of its "
      "30 bonds. With the simulation run without point-charge electrostatics, the score ranks the true structure first "
@@ -190,7 +190,9 @@ para("Code does the image analysis and the physics. Claude agents (Opus 5.5 or F
 numbered([
     ("First guess.", "After the heights are registered, ASD-AFM (Alldritt et al. 2020), a 3D network trained on "
                      "simulated CO-tip stacks, runs on ten heights and gives the atom positions. A bond-ridge map "
-                     "(Hessian ridge strength averaged over heights) decides which atom pairs are bonded."),
+                     "(Hessian ridge strength averaged over heights) decides which atom pairs are bonded. Fusing the "
+                     "tunnelling-current maps in as a density image raised TOAT bond recall (0.57 to 0.70) but "
+                     "lowered it on TOAT-Cl-2Br, so the final first guess uses Δf only."),
     ("Seeds.", "A design agent reads the images, the first guess and the formula list and returns five SMILES."),
     ("Forward pass and score.", "RDKit builds 3D structures, MACE-OFF23 relaxes them under a soft wall that holds the "
                                 "heavy atoms near a plane, and ppafm simulates the CO-tip Δf at the measured heights "
@@ -222,7 +224,7 @@ para([("Why the score works without point charges. ", "b"),
       ("At these tip heights the measured contrast follows the rings and bonds. Point charges add "
        "sharp features at the oxygens and halogens that the measurement does not show. Without them the true "
        "structure's correlation rises at every height on all three molecules, most at the farthest (TOAT 0.26 to "
-       "0.50), and its lead over the best seed grows (TOAT −0.071 to +0.028). With charges on, the TOAT truth ranked "
+       "0.50). With charges on, the TOAT truth ranked "
        "fourth of five; without them it ranks first (Table 1).", "")])
 para([("Loop on the reference molecules. ", "b"),
       ("Told only the elements, Opus 5.5 at xhigh effort proposed the exact TOAT structure among its five seeds, and "
@@ -236,30 +238,22 @@ figure(FIG / "fig_toat_found.png", 5.6, "Figure 2:",
 para([("Jumps on M4. ", "b"),
       ("With two edits and one mutation per generation, four generations on the meteorite molecule M4 added small "
        "groups to cores of the same size and reached 0.599. The first generation with jumps raised the best to 0.644 "
-       "with an eight-ring fused fan that covers more of the molecule. After ten "
-       "generations the best was this fan with a phenyl, C32H18O, at 0.648.", "")])
+       "with an eight-ring fused fan that covers more of the molecule. After twelve "
+       "generations the best was this fan with NH2, two OH and a methyl, C31H19NO2, at 0.657.", "")])
 
 para([("Agent loop on M1. ", "b"),
       ("Once the prompt allowed rings joined by single bonds and a wall of 0.2 eV/Å² kept them flat, runs 2 and "
        "3 proposed phenyl or carbazole units joined to fused cores, the linking of the paper's potential "
        "structure for M1 (their #13). Fable's run 4 scores highest with a bent fused plate that contains a furan "
        "ring. M1 is not a blind test for runs 2 to 4: we had seen the paper's structure before allowing linked "
-       "units, although no paper structure entered any prompt.", "")])
-table([
-    ["Run", "Model", "Gen.", "Best structure", "V0, charges on", "V0, final model", "Cost"],
-    ["1", "Opus 5.5", "5", "fused C28H20O", "0.660", fmt("run1"), "$2.12"],
-    ["2", "Opus 5.5", "5", "linked C22H18", "0.601", fmt("run2"), "$1.62"],
-    ["3", "Opus 5.5", "10*", "linked C30H19N", "0.668", fmt("run3"), "$3.80*"],
-    ["4", "Fable 5.2", "10", "fused C29H22O", "0.698", fmt("run4"), "$11.11"],
-], [0.4, 0.75, 0.45, 1.6, 1.05, 1.1, 0.7],
-    note=[("Table 2: ", "b"), ("Agent-loop runs on M1, searched with point charges on; the best structure of each run "
-                               "rescored with the final model. * Run 3 continues with the final model, jumps and grow.", "")])
+       "units, although no paper structure entered any prompt. Rescored with the final model, the best structures of the "
+       "four runs score 0.59 to 0.70.", "")])
 heading("Limits and next steps")
 para([("Limits. ", "b"),
       ("The ranking test uses pools of five and six candidates on the molecules the settings were chosen on. Each "
        "setting and each model ran once, and the reference runs stopped after generation 0.", "")])
 para([("Next steps. ", "b"),
-      ("(1) Finish the runs with jumps and grow on M1, M3 and M4, and run the reference molecules the same way. "
+      ("(1) Finish the runs with jumps and grow on M1 and M3, and run the reference molecules the same way. "
        "(2) Test the score on larger candidate pools. (3) Pass the best cores to our team's hrafm-search "
        "(github.com/mpetro03/hrafm-search), which fits side groups site by site.", "")])
 para([("Code and data. ", "b"),
@@ -267,8 +261,7 @@ para([("Code and data. ", "b"),
        "raw scans belong to the challenge organisers and are not redistributed. ", ""),
       ("References. ", "b"),
       ("J. W. Frye-Jones et al., Planet. Sci. J. 7, 213 (2026); B. Alldritt et al., Sci. Adv. 6, eaay6913 (2020); "
-       "D. P. Kovács et al., J. Am. Chem. Soc. 147, 17598 (2025); P. Hapala et al., Phys. Rev. B 90, 085421 (2014) (ppafm); M. Ellner, P. Pou, "
-       "R. Pérez, ACS Nano 13, 786 (2019).", "")], size=9.5)
+       "D. P. Kovács et al., J. Am. Chem. Soc. 147, 17598 (2025); P. Hapala et al., Phys. Rev. B 90, 085421 (2014) (ppafm).", "")], size=9.5)
 
 for z in doc.settings.element.findall(qn("w:zoom")):      # the default template omits the required percent
     z.set(qn("w:percent"), "100")

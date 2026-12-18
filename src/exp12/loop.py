@@ -153,7 +153,7 @@ class Loop:
     def __init__(self, name: str, run: str, backend: str = "api", fake: dict | None = None,
                  wall_k: float | None = None, linked: bool = False, v3: bool = False,
                  model: str | None = None, cost_cap: float = COST_CAP, early_stop: bool = True,
-                 effort: str = "high", noq: bool = False, jumps: bool = False):
+                 effort: str = "high", noq: bool = False, jumps: bool = False, jump_sim: float = 0.6):
         self.name, self.backend, self.fake = name, backend, fake or {}
         self.cost_cap, self.early_stop, self.effort = cost_cap, early_stop, effort
         self.known = known_truth(name)            # None for a meteorite molecule
@@ -176,7 +176,9 @@ class Loop:
         # middle ground (user, 17 Dec about 20:55: "is there a middle ground in jump", chose "1 jump + 1 grow"): with
         # jumps on, a generation is elite + 1 edit + 1 crossover + 1 grow + 1 jump; a child rejected by the checks
         # below gets one retry from the review agent with the reason, before the code fill-up.
-        self.sim_limit = {"jump": 0.6, "grow": 0.75}
+        # jump_sim (user, 17 Dec about 21:50): 0.7 for M3, whose C52-C58 candidates share large pyrene and
+        # perylene arms, so every M3 jump came back at 0.66 to 0.75 against the default 0.6.
+        self.sim_limit = {"jump": jump_sim, "grow": 0.75}
         self.sim_rejects: list[dict] = []
         self._last_review: str | None = None
         self.F = Forward(name, wall_k, df_outline=v3, noq=noq)
@@ -399,7 +401,7 @@ The best so far, {best['id']}, is kept as the elite. Plan the other 4 children o
                 "linked, where the mismatch reports show missing contrast, and 1 jump (operator 'jump', parents "
                 f"['{best['id']}']). A jump is a new ring skeleton, not an edit of any candidate above, with at least "
                 f"{nr + 2} rings ({best['id']} has {nr}), laid out to cover the whole outline; make it bold. Code rejects "
-                "a jump with Morgan similarity above 0.6 and a grow above 0.75 to any candidate above, and a grow that "
+                f"a jump with Morgan similarity above {self.sim_limit['jump']} and a grow above {self.sim_limit['grow']} to any candidate above, and a grow that "
                 "adds no ring.")
 
     def check_child(self, ch: dict, smi: str) -> str | None:
@@ -470,9 +472,13 @@ The best so far, {best['id']}, is kept as the elite. Plan the other 4 children o
 
     def fill_mutations(self, need: int, gen: int, start: int) -> list[str]:
         from afm2struct.edits import neighbors
+        from rdkit import Chem
         best = max(self.pop.values(), key=rank_key)
         seen = {r["smiles"] for r in self.pop.values()}
-        nb = [s for _, s in neighbors(best["smiles"]) if s not in seen]
+        # no O-O or N-O bond (user, 17 Dec about 21:50, after the fill-up gave a hydroperoxide g10c4 on M4)
+        bad = [Chem.MolFromSmarts(x) for x in ("[#8]~[#8]", "[#7]~[#8]")]
+        ok = lambda s: (m := Chem.MolFromSmiles(s)) is not None and not any(m.HasSubstructMatch(b) for b in bad)
+        nb = [s for _, s in neighbors(best["smiles"]) if s not in seen and ok(s)]
         random.Random(gen).shuffle(nb)
         kids = [dict(smiles=s, operator="mutation", parents=[best["id"]], reason="code fill: 09 neighbour") for s in nb[:need * 2]]
         out = []
