@@ -208,7 +208,7 @@ runs were scored with point charges on; the table gives the best structures resc
 | 1 | Opus 5.5 | 5 | fused C28H20O | 0.661 | $2.12 |
 | 2 | Opus 5.5 | 5 | linked C22H18 | 0.592 | $1.62 |
 | 3 | Opus 5.5 | 8 of 10, continuing with the final model | linked C30H19N | rescoring in progress | $3.80 so far |
-| 4 | Fable 5.2 | 10 | bent fused plate with a furan ring, C29H22O | rescoring in progress | $11.11 |
+| 4 | Fable 5.2 | 10 | bent fused plate with a furan ring, C29H22O | 0.698 | $11.11 |
 
 Once the agents were allowed rings joined by single bonds, runs 2 and 3 proposed phenyl or carbazole units linked to
 fused cores, the kind of linking in the published potential structure for M1 (Frye-Jones et al. 2026). M1 is not a
